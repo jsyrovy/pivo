@@ -7346,6 +7346,11 @@
       "last_tried_at": "2026-08-13T19:15:13Z",
       "reason": "no_candidates_above_threshold"
     },
+    "beerstreet::Zlatá kráva & Kurnik Šopa::Juicy Pamela": {
+      "attempts": 1,
+      "last_tried_at": "2026-11-28T20:56:15Z",
+      "reason": "no_candidates_above_threshold"
+    },
     "beerstreet::Záhora::Silk Road": {
       "attempts": 1,
       "last_tried_at": "2026-05-29T20:25:52Z",

@@ -17388,6 +17388,50 @@
         "score": 1.0
       }
     },
+    "beerstreet::Zlatá kráva & Kurnik Šopa::Juicy Pamela": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Zlatá kráva & Kurnik Šopa",
+        "name": "Juicy Pamela",
+        "style": "NEIPA",
+        "degree_plato": 13.0
+      },
+      "captured_at": "2026-11-28T20:56:15Z",
+      "candidates": [
+        {
+          "name": "13 Juicy Pamela",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-13-juicy-pamela/7667853",
+          "rating": 3.86
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Juicy Pamela 13° Zlatá kráva & Kurnik Šopa",
+          "hits": []
+        },
+        {
+          "query": "Juicy Pamela Zlatá kráva & Kurnik Šopa",
+          "hits": []
+        },
+        {
+          "query": "Juicy Pamela 13°",
+          "hits": [
+            0
+          ]
+        },
+        {
+          "query": "Juicy Pamela",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
+      }
+    },
     "beerstreet::Záhora::American Pale Lager": {
       "beer": {
         "source": "beerstreet",
