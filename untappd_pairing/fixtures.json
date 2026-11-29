@@ -6113,6 +6113,36 @@
         "score": 1.0
       }
     },
+    "ambasada::Volt, Jablonec nad Nisou::Pojistka": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Volt, Jablonec nad Nisou",
+        "name": "Pojistka",
+        "style": "APA",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-11-29T21:17:52Z",
+      "candidates": [
+        {
+          "name": "Pojistka",
+          "brewery": "Pivovar Volt",
+          "url": "/b/pivovar-volt-pojistka/2178897",
+          "rating": 3.55
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Pojistka 12° Volt",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-volt-pojistka/2178897",
+        "score": 1.0
+      }
+    },
     "ambasada::Volt, Jablonec nad Nisou::Protinožec": {
       "beer": {
         "source": "ambasada",

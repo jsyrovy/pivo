@@ -1647,6 +1647,16 @@
       "query_used": "Krvavý Pomeranč Volt",
       "description": "Krvavý Pomeranč Gose od Pivovaru Volt je ovocný gose s 5 % alkoholu a 12° stupňovitosti, který nabízí osvěžující kyselou rovnováhu a lehkou ovocnou charakteristiku."
     },
+    "ambasada::Volt, Jablonec nad Nisou::Pojistka": {
+      "untappd_url": "https://untappd.com/b/pivovar-volt-pojistka/2178897",
+      "untappd_name": "Pojistka",
+      "untappd_brewery": "Pivovar Volt",
+      "rating": 3.55,
+      "match_score": 1.0,
+      "matched_at": "2026-11-29T21:17:52Z",
+      "query_used": "Pojistka 12° Volt",
+      "description": "Americká APA s výraznější plností danou stupňovitostí, středně silným sladovým základem a znatelnou chmelovou hořkostí. V aroma i chuti očekávej citrusové a pryskyřičné tóny, suchý až lehce nahořklý závěr."
+    },
     "ambasada::Volt, Jablonec nad Nisou::Protinožec": {
       "untappd_url": "https://untappd.com/b/pivovar-volt-protinozec/2566012",
       "untappd_name": "Protinožec",
