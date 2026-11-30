@@ -30403,6 +30403,39 @@
         "source": "llm"
       }
     },
+    "uzamastilu::Zichovec::Euphoria Vera Dry": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Zichovec",
+        "name": "Euphoria Vera Dry",
+        "style": "Hopped lager",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-11-30T03:27:16Z",
+      "candidates": [],
+      "attempts": [
+        {
+          "query": "Euphoria Vera Dry 12° Zichovec",
+          "hits": []
+        },
+        {
+          "query": "Euphoria Vera Dry Zichovec",
+          "hits": []
+        },
+        {
+          "query": "Euphoria Vera Dry 12°",
+          "hits": []
+        },
+        {
+          "query": "Euphoria Vera Dry",
+          "hits": []
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
+      }
+    },
     "uzamastilu::Zichovec::Flip Flop Academy": {
       "beer": {
         "source": "uzamastilu",
