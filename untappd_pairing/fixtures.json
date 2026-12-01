@@ -16806,6 +16806,61 @@
         "score": 1.0
       }
     },
+    "beerstreet::VIK::Small West": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "VIK",
+        "name": "Small West",
+        "style": "West coast IPA session",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-01T03:51:45Z",
+      "candidates": [
+        {
+          "name": "Small West",
+          "brewery": "Pivovar Vik",
+          "url": "/b/pivovar-vik-small-west/6811914",
+          "rating": 3.74
+        },
+        {
+          "name": "West Cork Small Batch Virgin Oak Cask Single Malt Irish Whiskey",
+          "brewery": "West Cork Distillers",
+          "url": "/b/west-cork-distillers-west-cork-small-batch-virgin-oak-cask-single-malt-irish-whiskey/7241933",
+          "rating": null
+        },
+        {
+          "name": "Imperial Valley West Stout - Small Batch",
+          "brewery": "Twisted Vine Brewery",
+          "url": "/b/twisted-vine-brewery-imperial-valley-west-stout-small-batch/2912973",
+          "rating": 3.96
+        },
+        {
+          "name": "Imperial Coffee Valley West Stout - Small Batch",
+          "brewery": "Twisted Vine Brewery",
+          "url": "/b/twisted-vine-brewery-imperial-coffee-valley-west-stout-small-batch/2912985",
+          "rating": 3.63
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Small West 12° VIK",
+          "hits": []
+        },
+        {
+          "query": "Small West VIK",
+          "hits": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-vik-small-west/6811914",
+        "score": 1.0
+      }
+    },
     "beerstreet::Varga Brothers::My Fair": {
       "beer": {
         "source": "beerstreet",
@@ -25807,6 +25862,86 @@
         "score": 1.0
       }
     },
+    "uzamastilu::Hoppy Dog::Galaxy & Sabro": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Hoppy Dog",
+        "name": "Galaxy & Sabro",
+        "style": "NEIPA",
+        "degree_plato": 15.0
+      },
+      "captured_at": "2026-12-01T03:51:58Z",
+      "candidates": [
+        {
+          "name": "New Dog On the Hop: Galaxy + Sabro",
+          "brewery": "Pivovar HoppyDog",
+          "url": "/b/pivovar-hoppydog-new-dog-on-the-hop-galaxy-sabro/7708515",
+          "rating": null
+        },
+        {
+          "name": "Galaxy / HBC 438 14°",
+          "brewery": "Pivovar Antoš  ",
+          "url": "/b/pivovar-antos-galaxy-hbc-438-14-deg/4730257",
+          "rating": 3.82
+        },
+        {
+          "name": "Sabro Galaxy DDH IPA",
+          "brewery": "BRULO®",
+          "url": "/b/brulo-sabro-galaxy-ddh-ipa/4079983",
+          "rating": 3.44
+        },
+        {
+          "name": "Space Junk (Sabro, Galaxy, Strata)",
+          "brewery": "Modist Brewing Co.",
+          "url": "/b/modist-brewing-co-space-junk-sabro-galaxy-strata/3979646",
+          "rating": 4.04
+        },
+        {
+          "name": "Double NEIPA 17 – Tiwanaku (Galaxy/Sabro)",
+          "brewery": "Pivovar Čestmír",
+          "url": "/b/pivovar-cestmir-double-neipa-17-tiwanaku-galaxy-sabro/3969070",
+          "rating": 3.99
+        },
+        {
+          "name": "Send It Series: Galaxy, Sabro, & Simcoe",
+          "brewery": "Humble Sea Brewing Co.",
+          "url": "/b/humble-sea-brewing-co-send-it-series-galaxy-sabro-and-simcoe/3839816",
+          "rating": 4.15
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Galaxy & Sabro 15° Hoppy Dog",
+          "hits": []
+        },
+        {
+          "query": "Galaxy & Sabro Hoppy Dog",
+          "hits": [
+            0
+          ]
+        },
+        {
+          "query": "Galaxy & Sabro 15°",
+          "hits": [
+            1
+          ]
+        },
+        {
+          "query": "Galaxy & Sabro",
+          "hits": [
+            2,
+            3,
+            4,
+            5,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-hoppydog-new-dog-on-the-hop-galaxy-sabro/7708515",
+        "source": "llm"
+      }
+    },
     "uzamastilu::Hoppy Dog::Poodle": {
       "beer": {
         "source": "uzamastilu",
@@ -30401,6 +30536,36 @@
       "outcome": {
         "matched": "/b/klasterni-pivovar-porta-coeli-vorkloster-india-pale-lager/4082895",
         "source": "llm"
+      }
+    },
+    "uzamastilu::Zichovec::Euphoria Vera": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Zichovec",
+        "name": "Euphoria Vera",
+        "style": "Dry hopped lager",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-01T03:52:02Z",
+      "candidates": [
+        {
+          "name": "Euphoria Vera 12",
+          "brewery": "Pivovar ZICHOVEC",
+          "url": "/b/pivovar-zichovec-euphoria-vera-12/7681408",
+          "rating": 3.6
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Euphoria Vera 12° Zichovec",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-zichovec-euphoria-vera-12/7681408",
+        "score": 1.0
       }
     },
     "uzamastilu::Zichovec::Euphoria Vera Dry": {

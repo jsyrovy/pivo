@@ -4205,6 +4205,16 @@
       "query_used": "Mind the pint VIK",
       "description": "Klasické anglické pale ale s výraznějším sladovým základem, notami karamelu, chleba a suchého ovoce, jemná zemitá chmelová hořkost a středně plné tělo."
     },
+    "beerstreet::VIK::Small West": {
+      "untappd_url": "https://untappd.com/b/pivovar-vik-small-west/6811914",
+      "untappd_name": "Small West",
+      "untappd_brewery": "Pivovar Vik",
+      "rating": 3.74,
+      "match_score": 1.0,
+      "matched_at": "2026-12-01T03:51:45Z",
+      "query_used": "Small West VIK",
+      "description_failed_at": "2026-12-01T03:52:02Z"
+    },
     "beerstreet::Varga Brothers::My Fair": {
       "untappd_url": "https://untappd.com/b/varga-brothers-brewing-company-my-fair-lezak/5613947",
       "untappd_name": "My Fair Ležák",
@@ -6154,6 +6164,16 @@
       "query_used": "H13 Cold Hendrych",
       "description": "H13 Cold IPA, 13°, 3.62 / 5 – silně chmelená IPA s intenzivním citrusovým a tropickým aroma, výraznou hořkostí a suchým, ostřejším závěrem, plnější tělo díky nízké teři."
     },
+    "uzamastilu::Hoppy Dog::Galaxy & Sabro": {
+      "untappd_url": "https://untappd.com/b/pivovar-hoppydog-new-dog-on-the-hop-galaxy-sabro/7708515",
+      "untappd_name": "New Dog On the Hop: Galaxy + Sabro",
+      "untappd_brewery": "Pivovar HoppyDog",
+      "rating": null,
+      "match_score": 1.0,
+      "matched_at": "2026-12-01T03:51:58Z",
+      "query_used": "<llm>",
+      "description": "NEIPA s vysokou plností a aromatickým profilem: Galaxy a Sabro přináší intenzivní tropické a citrusové aroma s jehličnatou chmelnou ostrostí, vysoce chmelená, sladký základ s nízkou hořkostí a hladkým, plným tělem."
+    },
     "uzamastilu::Hoppy Dog::Poodle": {
       "untappd_url": "https://untappd.com/b/pivovar-hoppydog-poodle/7675443",
       "untappd_name": "Poodle",
@@ -7003,6 +7023,16 @@
       "matched_at": "2026-09-29T18:31:49Z",
       "query_used": "<llm>",
       "description": "India pale lager kombinuje chmelový profil IPA s čistotou spodně kvašeného ležáku – středně plné tělo, výraznější hořkost a aroma citrusů, pryskyřice a tropického ovoce, typické pro chmelení za studena. Spodné kvašení zajišťuje čistý, suchý závěr bez esterních tónů svrchně kvašených piv."
+    },
+    "uzamastilu::Zichovec::Euphoria Vera": {
+      "untappd_url": "https://untappd.com/b/pivovar-zichovec-euphoria-vera-12/7681408",
+      "untappd_name": "Euphoria Vera 12",
+      "untappd_brewery": "Pivovar ZICHOVEC",
+      "rating": 3.6,
+      "match_score": 1.0,
+      "matched_at": "2026-12-01T03:52:02Z",
+      "query_used": "Euphoria Vera 12° Zichovec",
+      "description": "Lehce plný chmelený ležák s čistým spodně kvašeným základem, sladovým tělem a výrazným citrusovým až pryskyřičným aroma. Suché chmelení přidává svěží hořkost a suchý závěr."
     },
     "uzamastilu::Zichovec::Flip Flop Academy": {
       "untappd_url": "https://untappd.com/b/pivovar-zichovec-flip-flop-academy-11/6825451",
