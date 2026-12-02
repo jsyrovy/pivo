@@ -259,7 +259,7 @@
       "match_score": 1.0,
       "matched_at": "2026-05-06T20:19:51Z",
       "query_used": "Glee Clock",
-      "description_failed_at": "2026-11-06T19:57:33Z"
+      "description": "Gluten reduced pale ale s 11° stupňovitostí a 4,8 % alkoholu: sladová chmelová chuť s vyrovnanou hořkostí, lehkým tělem a čistým závěrem, bez chuti glutu."
     },
     "ambasada::Clock, Potštejn::Goldie": {
       "untappd_url": "https://untappd.com/b/pivovar-clock-goldie/778831",
@@ -973,7 +973,7 @@
       "match_score": 1.0,
       "matched_at": "2026-11-24T23:01:35Z",
       "query_used": "Spasitel 12° Mordýř",
-      "description_failed_at": "2026-11-24T23:01:47Z"
+      "description": "Světlý ležák s plnějším tělem a vyšším obsahem alkoholu, sladový základ, jemná chmelová hořkost a čistá chuť spodně kvašeného piva. Podprůměrně hodnocené."
     },
     "ambasada::Mordýř, Dolní Ředice::Svatomartinská": {
       "untappd_url": "https://untappd.com/b/pivovar-mordyr-svatomartinsky-lezak-2025/6500478",
@@ -6833,6 +6833,16 @@
       "matched_at": "2026-10-15T21:23:51Z",
       "query_used": "Tiki Stern",
       "description": "Hazy IPA s střední stupňovitostí nabízí jemné zakalení, tropické a citrusové aroma chmele s mírně sladkým sladovým podkladem a střední hořkostí, typickou pro tento styl. Tělo je plnější než u klasických IPA díky nižší filtraci a vyššímu podílu pšenice nebo ovsa."
+    },
+    "uzamastilu::Thrills::Monday To Sunday": {
+      "untappd_url": "https://untappd.com/b/pivovar-thrills-brewing-monday-to-sunday/7141659",
+      "untappd_name": "Monday To Sunday",
+      "untappd_brewery": "Pivovar Thrills Brewing",
+      "rating": 3.68,
+      "match_score": 1.0,
+      "matched_at": "2026-12-02T11:48:29Z",
+      "query_used": "Monday To Sunday Thrills",
+      "description": "Klasická IPA se střední plností a výraznou chmelovou hopnotou, kde dominují citrusová a tropská aroma doplněná jemnou pryskyřičností a čistou, suchou hořkostí ve finišu."
     },
     "uzamastilu::Trautenberk::APA": {
       "untappd_url": "https://untappd.com/b/pivovar-trautenberk-trautenberk-14-apa/1446943",

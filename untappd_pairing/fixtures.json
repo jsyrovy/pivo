@@ -29521,6 +29521,40 @@
         "score": 1.0
       }
     },
+    "uzamastilu::Thrills::Monday To Sunday": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Thrills",
+        "name": "Monday To Sunday",
+        "style": "IPA",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-02T11:48:29Z",
+      "candidates": [
+        {
+          "name": "Monday To Sunday",
+          "brewery": "Pivovar Thrills Brewing",
+          "url": "/b/pivovar-thrills-brewing-monday-to-sunday/7141659",
+          "rating": 3.68
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Monday To Sunday 11° Thrills",
+          "hits": []
+        },
+        {
+          "query": "Monday To Sunday Thrills",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-thrills-brewing-monday-to-sunday/7141659",
+        "score": 1.0
+      }
+    },
     "uzamastilu::Thrills::Samosebou W.Coast": {
       "beer": {
         "source": "uzamastilu",
