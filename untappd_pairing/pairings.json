@@ -444,6 +444,16 @@
       "matched_at": "2026-05-16T20:00:28Z",
       "query_used": "Oops, wrong hole! Haksna"
     },
+    "ambasada::Haksna, Ostrava::Plum Sacrament": {
+      "untappd_url": "https://untappd.com/b/haksna-brewery-plum-sacrament-14-deg/7697470",
+      "untappd_name": "Plum Sacrament 14°",
+      "untappd_brewery": "Haksna Brewery",
+      "rating": 3.43,
+      "match_score": 1.0,
+      "matched_at": "2026-12-03T15:53:27Z",
+      "query_used": "Plum Sacrament 14° Haksna",
+      "description": "Svrchně kvašené kyselé pivo s výrazným ovocným tónem trnek a švestek a jemnou čokoládovou sladostí; střední hořkost a lehce kyselá chuť, střední plnost a tělo s hladkým závěrem."
+    },
     "ambasada::Haksna, Ostrava::Step by Step": {
       "untappd_url": "https://untappd.com/b/haksna-brewery-step-by-step/6853283",
       "untappd_name": "Step By Step",
@@ -715,6 +725,16 @@
       "matched_at": "2026-11-19T21:34:38Z",
       "query_used": "Sváteční 15° Louka",
       "description": "Sváteční 15 je new england IPA s plným tělem, která kombinuje sladový základ s výraznou chmelovou hořkostí a jemnou pryskyřičnou a citrusovou vůní; 15° stupňovitost a 6% ABV jí dodávají sílu a plnost."
+    },
+    "ambasada::Louka::Winter Day": {
+      "untappd_url": "https://untappd.com/b/pivovar-louka-winter-day-ipa-12-deg/6078161",
+      "untappd_name": "Winter Day 12°",
+      "untappd_brewery": "Pivovar Louka",
+      "rating": 3.62,
+      "match_score": 1.0,
+      "matched_at": "2026-12-03T15:53:31Z",
+      "query_used": "Winter Day 12° Louka",
+      "description": "Lehké session IPA s nižším alkoholem a plným chmelovým charakterem: výrazné citrusové a tropické aroma, jemné sladové zádění a čistá, suchá hořkost v závěru."
     },
     "ambasada::Loutkář, Chrudim::13,4° Mozaika": {
       "untappd_url": "https://untappd.com/b/pivovar-loutkar-mozaika-13-single-hop/4242113",
@@ -2395,6 +2415,16 @@
       "query_used": "Ostružina Falkon",
       "description": "Kyselé svrchně kvašené pivo s ostrou ovocnou kyselinkou a lehkým tělem; ostružina přidává tmavě bobulový, sladkokyselý tón, který doplňuje přirozenou kyselost základního souru. Střední plnost odpovídá 11° stupňovitosti a 4,8 % alkoholu."
     },
+    "beerstreet::Falkon::Vzlet": {
+      "untappd_url": "https://untappd.com/b/falkon-vzlet/6023011",
+      "untappd_name": "VZLET",
+      "untappd_brewery": "FALKON",
+      "rating": 3.83,
+      "match_score": 1.0,
+      "matched_at": "2026-12-03T15:53:21Z",
+      "query_used": "Vzlet Falkon",
+      "description": "Chmelená americká APA se středním citrusovým a pryskyřičným aroma, bylinnou hořkostí a suchým, čistě kvašeným závěrem. Nižší stupňovitost dává lehčí až střední tělo a příjemnou pitelnost; nadprůměrné hodnocení."
+    },
     "beerstreet::Fenek::Fresh SAAZ": {
       "untappd_url": "https://untappd.com/b/fenek-craft-beer-fresh-saaz-2025/6438136",
       "untappd_name": "Fresh SAAZ",
@@ -3595,6 +3625,16 @@
       "query_used": "Pipka - černý rybíz Old Cock",
       "description": "Kyselé svrchně kvašené pivo s dominantním ovocným aroma černého rybízu, jemnou sladkostí a lehkou kyselinkou, středně plné tělo s mírnou kyselou a ovocnou chutí, málo hořké, dobře pitelné."
     },
+    "beerstreet::Old Cock::Trhan": {
+      "untappd_url": "https://untappd.com/b/old-cock-beer-trhan/6450046",
+      "untappd_name": "Trhan",
+      "untappd_brewery": "Old Cock Beer",
+      "rating": 3.69,
+      "match_score": 1.0,
+      "matched_at": "2026-12-03T15:53:17Z",
+      "query_used": "Trhan Old Cock",
+      "description": "Klasický světlý ležák se sladovým základem, jemnou chmelovou hořkostí a středně plným tělem, spodně kvašený a čistý v chuti."
+    },
     "beerstreet::Old Cock::Vývar": {
       "untappd_url": "https://untappd.com/b/old-cock-beer-vyvar/5433430",
       "untappd_name": "Vývar",
@@ -3839,6 +3879,16 @@
       "matched_at": "2026-10-15T17:46:54Z",
       "query_used": "Dvouplošník 11° Rotor",
       "description": "Klasický světlý ležák: sladový základ, jemná chmelová hořkost a lehčí tělo, spodně kvašený a čistý v chuti."
+    },
+    "beerstreet::SQBRU::Cherries Only": {
+      "untappd_url": "https://untappd.com/b/sqbru-skju-bru-cherries-only-fools/6836753",
+      "untappd_name": "Cherries Only Fools",
+      "untappd_brewery": "SQBRU [skjuːbru]",
+      "rating": 3.49,
+      "match_score": 1.0,
+      "matched_at": "2026-12-03T15:53:23Z",
+      "query_used": "Cherries Only SQBRU",
+      "description": "Kyselé svrchně kvašené pivo s nízkým alkoholem a lehkým tělem; třešně a višeň přinášejí výraznou ovocnou sladkost a jemnou mandlovou notu od jader, guava doplňuje tropickou kyselinkovitou vrstvu."
     },
     "beerstreet::Sibeeria::Fresh Hop Czech": {
       "untappd_url": "https://untappd.com/b/sibeeria-brewery-fresh-hop-czech-pale-ale-2025/6452540",
@@ -4765,6 +4815,16 @@
       "query_used": "Twist Clock",
       "description": "American red IPA kombinuje sladový charakter s karamelovými tóny a výraznou chmelovou hořkostí s citrusovými a pryskyřičnými aromaty, středně plné tělo a vyvážený profil mezi sladovou sladkostí a chmelovou ostrostí. Hodnocení 3,71 naznačuje nadprůměrně přijaté pivo."
     },
+    "toulavapipa::Elektrárna::GRIND IS NOT ENOUGH": {
+      "untappd_url": "https://untappd.com/b/elektrarna-grind-is-not-enough/6773429",
+      "untappd_name": "Grind Is Not Enough",
+      "untappd_brewery": "Elektrárna",
+      "rating": 3.36,
+      "match_score": 1.0,
+      "matched_at": "2026-12-03T15:53:34Z",
+      "query_used": "GRIND IS NOT ENOUGH Elektrárna",
+      "description": "Gluten-reduced světlý ležák s čistou, lehkou chutí a jemnou hořkostí. Snížený obsah lepku zajišťuje přístupnost, alkohol a stupňovitost nejsou uvedeny, ale typická lehkost lageru dává pivo osvěžující a pitelnou podobu. Untappd hodnocení 3,36."
+    },
     "toulavapipa::Fenek::FRESH SAAZ": {
       "untappd_url": "https://untappd.com/b/fenek-craft-beer-fresh-saaz-2025/6438136",
       "untappd_name": "Fresh SAAZ",
@@ -4994,6 +5054,16 @@
       "matched_at": "2026-08-10T09:31:48Z",
       "query_used": "Zajíc 11° Kynšperský",
       "description": "Kynšperský Zajíc 11° světlý ležák od Kynšperského pivovaru je středně silný ležák s průměrným hodnocením 3.42, vhodný na běžné posezení i letní osvěžení."
+    },
+    "toulavapipa::Lobau::JAHODOVÝ PORTER": {
+      "untappd_url": "https://untappd.com/b/bergquell-brauerei-lobau-erdbeer-porter/46157",
+      "untappd_name": "Erdbeer Porter",
+      "untappd_brewery": "Bergquell Brauerei Löbau",
+      "rating": 2.91,
+      "match_score": 0.5,
+      "matched_at": "2026-12-03T15:54:01Z",
+      "query_used": "JAHODOVÝ PORTER Lobau",
+      "description": "Jemný, sladový porter s výrazným aroma a chutí zralých jahod, které přináší ovocnou sladkost a lehkou kyselinku, která zmírňuje typickou sladkost a kávové tóny porteru. Tělo je středně plné a hladké, hořkost je nízká a zanechává příjemný, ovocně sladký závěr."
     },
     "toulavapipa::Loutkář::Bílá Dáma": {
       "untappd_url": "https://untappd.com/b/pivovar-loutkar-bila-dama-11/6389524",
@@ -5375,6 +5445,16 @@
       "query_used": "Summer ale Obora",
       "description": "Summer ale s mírnou sladkostí a ovocným aroma, lehkou hořkostí a středně plným tělem, typické pro letní styl."
     },
+    "toulavapipa::Permon::VÍDEŇSKÝ VÁNOČNÍ LEŽÁK": {
+      "untappd_url": "https://untappd.com/b/pivovar-permon-vanocni-vidensky-special/4061297",
+      "untappd_name": "Vánoční Vídeňský Speciál",
+      "untappd_brewery": "Pivovar Permon",
+      "rating": 3.31,
+      "match_score": 0.6842,
+      "matched_at": "2026-12-03T15:53:43Z",
+      "query_used": "VÍDEŇSKÝ VÁNOČNÍ Permon",
+      "description": "Vánoční Vídeňský Speciál je klasický sv. ležák s bohatým sladkým chodem, jemnou chmelovou hořkostí a vysoce kvašenou, čistou chutí, bez výrazných aromatických prvků."
+    },
     "toulavapipa::Pioneerbeer::DORA": {
       "untappd_url": "https://untappd.com/b/pioneer-beer-dora/6658224",
       "untappd_name": "Dora",
@@ -5715,6 +5795,16 @@
       "query_used": "Fiesta Zichovec",
       "description": "Fiesta 12 od Pivovaru Zichovec je osvěžující kyselý ale s mírnou kyselostí a lehkou pěnivostí. Vhodný na letní den nebo k odpočinku po práci."
     },
+    "toulavapipa::Zichovec::JEŽÍŠEK": {
+      "untappd_url": "https://untappd.com/b/pivovar-zichovec-jezisek-20/2438968",
+      "untappd_name": "Ježíšek 20",
+      "untappd_brewery": "Pivovar ZICHOVEC",
+      "rating": 3.85,
+      "match_score": 1.0,
+      "matched_at": "2026-12-03T15:53:58Z",
+      "query_used": "JEŽÍŠEK Zichovec",
+      "description": "Silně chmelené a silnější Double IPA s výraznou hořkostí, intenzivním citrusovým, tropským a pryskyřičným aroma a plným, sladově podloženým tělem; nadprůměrně hodnocené."
+    },
     "toulavapipa::Zichovec::Mosaic Ale": {
       "untappd_url": "https://untappd.com/b/pivovar-zichovec-mosaic-ale-12/1737004",
       "untappd_name": "Mosaic Ale 12",
@@ -5823,6 +5913,16 @@
       "matched_at": "2026-11-07T00:06:49Z",
       "query_used": "Ležák 12° Agent",
       "description": "Klasický český světlý ležák s vyváženým sladovým základem a středně intenzivní chmelovou hořkostí. Tělo je středně plné, aroma je čisté, s nádechem čerstvého chmele a lehkého pečiva, závěr je suchý a příjemně hořký. Pivo je podprůměrně hodnocené."
+    },
+    "uzamastilu::Albert Michler::Altvater": {
+      "untappd_url": "https://untappd.com/b/albert-michler-akciovy-pivovar-altvater-12-svetly-lezak/5543481",
+      "untappd_name": "Altvater 12 Světlý ležák",
+      "untappd_brewery": "Albert Michler akciový pivovar",
+      "rating": 3.38,
+      "match_score": 1.0,
+      "matched_at": "2026-12-03T15:54:01Z",
+      "query_used": "Altvater 12° Albert Michler",
+      "description": "Světlý ležák s jemnou sladkostí, nízkou hořkostí a čistou, lehkou chutí, charakteristický pro tradiční bavorskou produkci."
     },
     "uzamastilu::Albert Michler::Malina & Mojito": {
       "untappd_url": "https://untappd.com/b/albert-michler-akciovy-pivovar-12-malina-mojito-sour-ale/6299182",

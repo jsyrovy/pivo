@@ -1624,6 +1624,36 @@
         "score": 1.0
       }
     },
+    "ambasada::Haksna, Ostrava::Plum Sacrament": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Haksna, Ostrava",
+        "name": "Plum Sacrament",
+        "style": "Sour ale s trnkami, švestkami a čoko. boby",
+        "degree_plato": 14.0
+      },
+      "captured_at": "2026-12-03T15:53:27Z",
+      "candidates": [
+        {
+          "name": "Plum Sacrament 14°",
+          "brewery": "Haksna Brewery",
+          "url": "/b/haksna-brewery-plum-sacrament-14-deg/7697470",
+          "rating": 3.43
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Plum Sacrament 14° Haksna",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/haksna-brewery-plum-sacrament-14-deg/7697470",
+        "score": 1.0
+      }
+    },
     "ambasada::Haksna, Ostrava::Step by Step": {
       "beer": {
         "source": "ambasada",
@@ -2676,6 +2706,36 @@
       ],
       "outcome": {
         "matched": "/b/pivovar-louka-svatecni-15/6504652",
+        "score": 1.0
+      }
+    },
+    "ambasada::Louka::Winter Day": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Louka",
+        "name": "Winter Day",
+        "style": "Session IPA",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-03T15:53:31Z",
+      "candidates": [
+        {
+          "name": "Winter Day 12°",
+          "brewery": "Pivovar Louka",
+          "url": "/b/pivovar-louka-winter-day-ipa-12-deg/6078161",
+          "rating": 3.62
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Winter Day 12° Louka",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-louka-winter-day-ipa-12-deg/6078161",
         "score": 1.0
       }
     },
@@ -8933,6 +8993,40 @@
         "score": 1.0
       }
     },
+    "beerstreet::Falkon::Vzlet": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Falkon",
+        "name": "Vzlet",
+        "style": "American pale ale",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-03T15:53:21Z",
+      "candidates": [
+        {
+          "name": "VZLET",
+          "brewery": "FALKON",
+          "url": "/b/falkon-vzlet/6023011",
+          "rating": 3.83
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Vzlet 11° Falkon",
+          "hits": []
+        },
+        {
+          "query": "Vzlet Falkon",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/falkon-vzlet/6023011",
+        "score": 1.0
+      }
+    },
     "beerstreet::Fenek::Fresh SAAZ": {
       "beer": {
         "source": "beerstreet",
@@ -14412,6 +14506,40 @@
         "score": 1.0
       }
     },
+    "beerstreet::Old Cock::Trhan": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Old Cock",
+        "name": "Trhan",
+        "style": "Ležák světlý",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-03T15:53:17Z",
+      "candidates": [
+        {
+          "name": "Trhan",
+          "brewery": "Old Cock Beer",
+          "url": "/b/old-cock-beer-trhan/6450046",
+          "rating": 3.69
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Trhan 12° Old Cock",
+          "hits": []
+        },
+        {
+          "query": "Trhan Old Cock",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/old-cock-beer-trhan/6450046",
+        "score": 1.0
+      }
+    },
     "beerstreet::Old Cock::Vývar": {
       "beer": {
         "source": "beerstreet",
@@ -15495,6 +15623,40 @@
       ],
       "outcome": {
         "matched": "/b/pivovar-rotor-dvouplosnik-11/4155103",
+        "score": 1.0
+      }
+    },
+    "beerstreet::SQBRU::Cherries Only": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "SQBRU",
+        "name": "Cherries Only",
+        "style": "Sour - třešeň, višeň a guave",
+        "degree_plato": 10.0
+      },
+      "captured_at": "2026-12-03T15:53:23Z",
+      "candidates": [
+        {
+          "name": "Cherries Only Fools",
+          "brewery": "SQBRU [skjuːbru]",
+          "url": "/b/sqbru-skju-bru-cherries-only-fools/6836753",
+          "rating": 3.49
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Cherries Only 10° SQBRU",
+          "hits": []
+        },
+        {
+          "query": "Cherries Only SQBRU",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/sqbru-skju-bru-cherries-only-fools/6836753",
         "score": 1.0
       }
     },
@@ -19421,6 +19583,36 @@
         "reason": "no_candidates_above_threshold"
       }
     },
+    "toulavapipa::Elektrárna::GRIND IS NOT ENOUGH": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Elektrárna",
+        "name": "GRIND IS NOT ENOUGH",
+        "style": "Gluten reduced lager",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-03T15:53:34Z",
+      "candidates": [
+        {
+          "name": "Grind Is Not Enough",
+          "brewery": "Elektrárna",
+          "url": "/b/elektrarna-grind-is-not-enough/6773429",
+          "rating": 3.36
+        }
+      ],
+      "attempts": [
+        {
+          "query": "GRIND IS NOT ENOUGH Elektrárna",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/elektrarna-grind-is-not-enough/6773429",
+        "score": 1.0
+      }
+    },
     "toulavapipa::Fenek::FRESH SAAZ": {
       "beer": {
         "source": "toulavapipa",
@@ -20761,6 +20953,36 @@
       "outcome": {
         "matched": null,
         "reason": "no_candidates_above_threshold"
+      }
+    },
+    "toulavapipa::Lobau::JAHODOVÝ PORTER": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Lobau",
+        "name": "JAHODOVÝ PORTER",
+        "style": "Ochucený porter",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-03T15:54:01Z",
+      "candidates": [
+        {
+          "name": "Erdbeer Porter",
+          "brewery": "Bergquell Brauerei Löbau",
+          "url": "/b/bergquell-brauerei-lobau-erdbeer-porter/46157",
+          "rating": 2.91
+        }
+      ],
+      "attempts": [
+        {
+          "query": "JAHODOVÝ PORTER Lobau",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/bergquell-brauerei-lobau-erdbeer-porter/46157",
+        "score": 0.5
       }
     },
     "toulavapipa::Loutkář::Bílá Dáma": {
@@ -22407,6 +22629,52 @@
         "score": 1.0
       }
     },
+    "toulavapipa::Permon::VÍDEŇSKÝ VÁNOČNÍ LEŽÁK": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Permon",
+        "name": "VÍDEŇSKÝ VÁNOČNÍ LEŽÁK",
+        "style": "Sv. ležák",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-03T15:53:43Z",
+      "candidates": [
+        {
+          "name": "Vídeňský ležák 12",
+          "brewery": "Pivovar Ferdinand",
+          "url": "/b/pivovar-ferdinand-vidensky-lezak-12/2283872",
+          "rating": 3.23
+        },
+        {
+          "name": "Vánoční Vídeňský Speciál",
+          "brewery": "Pivovar Permon",
+          "url": "/b/pivovar-permon-vanocni-vidensky-special/4061297",
+          "rating": 3.31
+        }
+      ],
+      "attempts": [
+        {
+          "query": "VÍDEŇSKÝ VÁNOČNÍ LEŽÁK Permon",
+          "hits": []
+        },
+        {
+          "query": "VÍDEŇSKÝ VÁNOČNÍ LEŽÁK",
+          "hits": [
+            0
+          ]
+        },
+        {
+          "query": "VÍDEŇSKÝ VÁNOČNÍ Permon",
+          "hits": [
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-permon-vanocni-vidensky-special/4061297",
+        "score": 0.6842
+      }
+    },
     "toulavapipa::Pioneerbeer::DORA": {
       "beer": {
         "source": "toulavapipa",
@@ -23751,6 +24019,64 @@
         "score": 1.0
       }
     },
+    "toulavapipa::Zichovec::JEŽÍŠEK": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Zichovec",
+        "name": "JEŽÍŠEK",
+        "style": "Double IPA",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-03T15:53:58Z",
+      "candidates": [
+        {
+          "name": "Ježíšek 20",
+          "brewery": "Pivovar ZICHOVEC",
+          "url": "/b/pivovar-zichovec-jezisek-20/2438968",
+          "rating": 3.85
+        },
+        {
+          "name": "Malý Ježíšek 10",
+          "brewery": "Pivovar ZICHOVEC",
+          "url": "/b/pivovar-zichovec-maly-jezisek-10/5578077",
+          "rating": 3.6
+        },
+        {
+          "name": "Malý Ježíšek 10 (2026)",
+          "brewery": "Pivovar ZICHOVEC",
+          "url": "/b/pivovar-zichovec-maly-jezisek-10-2026/7609336",
+          "rating": 3.68
+        },
+        {
+          "name": "Ježíšek 18",
+          "brewery": "Pivovar ZICHOVEC",
+          "url": "/b/pivovar-zichovec-jezisek-18/7669777",
+          "rating": 3.72
+        },
+        {
+          "name": "Malý Ježíšek 10° (2025)",
+          "brewery": "Pivovar ZICHOVEC",
+          "url": "/b/pivovar-zichovec-maly-jezisek-10-2025/6488633",
+          "rating": 3.7
+        }
+      ],
+      "attempts": [
+        {
+          "query": "JEŽÍŠEK Zichovec",
+          "hits": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-zichovec-jezisek-20/2438968",
+        "score": 1.0
+      }
+    },
     "toulavapipa::Zichovec::Mosaic Ale": {
       "beer": {
         "source": "toulavapipa",
@@ -24433,6 +24759,50 @@
       "outcome": {
         "matched": null,
         "reason": "no_candidates_above_threshold"
+      }
+    },
+    "uzamastilu::Albert Michler::Altvater": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Albert Michler",
+        "name": "Altvater",
+        "style": "Ležák",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-03T15:54:01Z",
+      "candidates": [
+        {
+          "name": "Altvater 12 Světlý ležák",
+          "brewery": "Albert Michler akciový pivovar",
+          "url": "/b/albert-michler-akciovy-pivovar-altvater-12-svetly-lezak/5543481",
+          "rating": 3.38
+        },
+        {
+          "name": "Altvater 12 Vánoční Speciál",
+          "brewery": "Albert Michler akciový pivovar",
+          "url": "/b/albert-michler-akciovy-pivovar-altvater-12-vanocni-special/5656898",
+          "rating": 3.34
+        },
+        {
+          "name": "Alvater 12 Světlý Ležák Fresh Hop",
+          "brewery": "Albert Michler akciový pivovar",
+          "url": "/b/albert-michler-akciovy-pivovar-alvater-12-svetly-lezak-fresh-hop/7647722",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Altvater 12° Albert Michler",
+          "hits": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/albert-michler-akciovy-pivovar-altvater-12-svetly-lezak/5543481",
+        "score": 1.0
       }
     },
     "uzamastilu::Albert Michler::Malina & Mojito": {
