@@ -1035,6 +1035,16 @@
       "query_used": "California Obora",
       "description": "Session IPA s nižší stupňovitostí a středním alkoholem nabízí vyvážený profil s jemnou sladovou základnou a střední chmelovou hořkostí. Aroma i chuť nesou tóny citrusů a tropického ovoce typické pro kalifornské chmely, tělo je lehčí a pivo dobře pitelné. Hodnocení 3,65 není dostatečně extrémní pro zmínku."
     },
+    "ambasada::Obora, Malšice::Guava & Calamansi": {
+      "untappd_url": "https://untappd.com/b/pivovar-obora-guava-and-calamansi-sour/6915971",
+      "untappd_name": "Guava & Calamansi Sour",
+      "untappd_brewery": "Pivovar Obora",
+      "rating": 3.68,
+      "match_score": 1.0,
+      "matched_at": "2026-12-04T21:29:21Z",
+      "query_used": "Guava & Calamansi Obora",
+      "description": "Kyselé svrchně kvašené pivo s nízkým alkoholem a lehkým tělem, kde guava přináší tropickou sladkost a kalamansi ostrý citrusový šťavnatý tón."
+    },
     "ambasada::Obora, Malšice::IPA": {
       "untappd_url": "https://untappd.com/b/pivovar-obora-brut-ipa-15/3242671",
       "untappd_name": "Brut IPA 15",
@@ -1398,6 +1408,16 @@
       "query_used": "Radiant Noise Sibeeria",
       "description": "Svěží new englandská IPA s hustou pěnou a výrazným chmelovým aroma po citrusových plodech a tropickém ovoci, jemně zakulacená díky 17° stupňovitosti a 6,8 % alkoholu, s plným tělem a vyváženou hořkostí."
     },
+    "ambasada::Sibeeria, Praha::The Disappearer": {
+      "untappd_url": "https://untappd.com/b/sibeeria-brewery-the-disappearer/7616068",
+      "untappd_name": "The Disappearer",
+      "untappd_brewery": "Sibeeria Brewery",
+      "rating": 3.94,
+      "match_score": 1.0,
+      "matched_at": "2026-12-04T21:29:21Z",
+      "query_used": "The Disappearer Sibeeria",
+      "description": "Zářivě zakalená, silně chmelená NEIPA s hutným, sametově plným tělem a vyšší silou; dominuje šťavnaté tropické a citrusové aroma, výrazná, ale ne ostrá hořkost a měkký, ovocný závěr. Nadprůměrně hodnocené."
+    },
     "ambasada::Sibeeria, Praha::The Sock Giver": {
       "untappd_url": "https://untappd.com/b/sibeeria-brewery-the-sock-giver/7616237",
       "untappd_name": "The Sock Giver",
@@ -1407,6 +1427,16 @@
       "matched_at": "2026-11-27T21:58:35Z",
       "query_used": "The Sock Giver Sibeeria",
       "description": "Klasický porter s plným, sladově sladkým tělem a notami praženého sladu, kávy, čokolády a karamelu; 16 ° a 6 % dávají vyváženou plnost a mírnou teplotu alkoholu, hořkost je střední, vyrovnaná sladovým základem."
+    },
+    "ambasada::Sibeeria, Praha::The Toastmaster": {
+      "untappd_url": "https://untappd.com/b/sibeeria-brewery-the-toastmaster/7631323",
+      "untappd_name": "The Toastmaster",
+      "untappd_brewery": "Sibeeria Brewery",
+      "rating": 3.76,
+      "match_score": 1.0,
+      "matched_at": "2026-12-04T21:29:22Z",
+      "query_used": "The Toastmaster Sibeeria",
+      "description": "Silně chmelená west coast IPA s výraznou pryskyřičnou hořkostí, citrusovým aroma a suchým, řízným závěrem. Vyšší stupňovitost dává plnější sladový základ, alkohol zůstává středně silný."
     },
     "ambasada::Sibeeria, Praha::Timeless": {
       "untappd_url": "https://untappd.com/b/sibeeria-brewery-timeless/4299412",
@@ -4433,7 +4463,8 @@
       "rating": 3.733,
       "match_score": 1.0,
       "matched_at": "2026-05-15T20:14:33Z",
-      "query_used": "Česká jedenáctka Záhora"
+      "query_used": "Česká jedenáctka Záhora",
+      "description": "Klasický světlý ležák se sladovým základem, jemnou chmelovou hořkostí a lehčím tělem, spodně kvašený a čistý v chuti."
     },
     "beerstreet::Únětický pivovar::Únětice": {
       "untappd_url": "https://untappd.com/b/uneticky-pivovar-uneticke-pivo-10-deg-nefiltrovane/202474",
@@ -4519,6 +4550,16 @@
       "match_score": 1.0,
       "matched_at": "2026-04-22T17:58:12Z",
       "query_used": "Orion μ Černý potoka"
+    },
+    "beerstreet::Černý potoka::Plecháč": {
+      "untappd_url": "https://untappd.com/b/cerny-potoka-plechac-242/7644072",
+      "untappd_name": "Plecháč 242",
+      "untappd_brewery": "černý potoka",
+      "rating": 3.7,
+      "match_score": 1.0,
+      "matched_at": "2026-12-04T21:29:16Z",
+      "query_used": "Plecháč Černý potoka",
+      "description": "Svrchně kvašená session IPA s výraznějším chmelovým aroma, citrusovými a bylinnými tóny a střední hořkostí, která díky nižšímu alkoholu zůstává pitelná. Tělo je lehčí až středně plné, závěr relativně suchý."
     },
     "beerstreet::Čestmír::Koru": {
       "untappd_url": "https://untappd.com/b/pivovar-cestmir-nz-neipa-koru-riwaka-nelson-sauvin-motueka/6857928",
@@ -6924,6 +6965,16 @@
       "query_used": "Tryskáč 12° Rotor",
       "description": "Tryskáč je typický American Pale Ale s mírně hořkým profilem, citrusovým a tropickým aroma z chmele a lehkým sladovým těstem, středně plné až plné tělo odpovídá 12° stupňovitosti, hodnocení je průměrné."
     },
+    "uzamastilu::Sibeeria::The Toastmaster": {
+      "untappd_url": "https://untappd.com/b/sibeeria-brewery-the-toastmaster/7631323",
+      "untappd_name": "The Toastmaster",
+      "untappd_brewery": "Sibeeria Brewery",
+      "rating": 3.76,
+      "match_score": 1.0,
+      "matched_at": "2026-12-04T21:29:24Z",
+      "query_used": "The Toastmaster Sibeeria",
+      "description": "Silně chmelená IPA s výraznou hořkostí, citrusovým a pryskyřičným aroma a plnějším tělem daným vyšší stupňovitostí. Suchý, dlouhý chmelový dozvuk."
+    },
     "uzamastilu::Stern::Tiki": {
       "untappd_url": "https://untappd.com/b/pivovar-stern-tiki/6170206",
       "untappd_name": "Tiki",
@@ -7689,6 +7740,16 @@
     "uzamastilu::Rhap-Nectaron Čestmír::Stereo Lab": {
       "attempts": 1,
       "last_tried_at": "2026-08-27T22:53:52Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "uzamastilu::Thrills::Bully West Coast Pils": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-04T21:29:45Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "uzamastilu::Thrills::Freezin Cold": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-04T21:29:38Z",
       "reason": "no_candidates_above_threshold"
     },
     "uzamastilu::Thrills::Samosebou W.Coast": {

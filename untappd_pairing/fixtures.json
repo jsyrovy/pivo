@@ -3806,6 +3806,40 @@
         "score": 1.0
       }
     },
+    "ambasada::Obora, Malšice::Guava & Calamansi": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Obora, Malšice",
+        "name": "Guava & Calamansi",
+        "style": "Fruit sour ale",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-04T21:29:21Z",
+      "candidates": [
+        {
+          "name": "Guava & Calamansi Sour",
+          "brewery": "Pivovar Obora",
+          "url": "/b/pivovar-obora-guava-and-calamansi-sour/6915971",
+          "rating": 3.68
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Guava & Calamansi 11° Obora",
+          "hits": []
+        },
+        {
+          "query": "Guava & Calamansi Obora",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-obora-guava-and-calamansi-sour/6915971",
+        "score": 1.0
+      }
+    },
     "ambasada::Obora, Malšice::IPA": {
       "beer": {
         "source": "ambasada",
@@ -5033,6 +5067,40 @@
         "score": 1.0
       }
     },
+    "ambasada::Sibeeria, Praha::The Disappearer": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Sibeeria, Praha",
+        "name": "The Disappearer",
+        "style": "New england IPA",
+        "degree_plato": 17.0
+      },
+      "captured_at": "2026-12-04T21:29:21Z",
+      "candidates": [
+        {
+          "name": "The Disappearer",
+          "brewery": "Sibeeria Brewery",
+          "url": "/b/sibeeria-brewery-the-disappearer/7616068",
+          "rating": 3.94
+        }
+      ],
+      "attempts": [
+        {
+          "query": "The Disappearer 17° Sibeeria",
+          "hits": []
+        },
+        {
+          "query": "The Disappearer Sibeeria",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/sibeeria-brewery-the-disappearer/7616068",
+        "score": 1.0
+      }
+    },
     "ambasada::Sibeeria, Praha::The Sock Giver": {
       "beer": {
         "source": "ambasada",
@@ -5064,6 +5132,40 @@
       ],
       "outcome": {
         "matched": "/b/sibeeria-brewery-the-sock-giver/7616237",
+        "score": 1.0
+      }
+    },
+    "ambasada::Sibeeria, Praha::The Toastmaster": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Sibeeria, Praha",
+        "name": "The Toastmaster",
+        "style": "West coast IPA",
+        "degree_plato": 14.0
+      },
+      "captured_at": "2026-12-04T21:29:22Z",
+      "candidates": [
+        {
+          "name": "The Toastmaster",
+          "brewery": "Sibeeria Brewery",
+          "url": "/b/sibeeria-brewery-the-toastmaster/7631323",
+          "rating": 3.76
+        }
+      ],
+      "attempts": [
+        {
+          "query": "The Toastmaster 14° Sibeeria",
+          "hits": []
+        },
+        {
+          "query": "The Toastmaster Sibeeria",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/sibeeria-brewery-the-toastmaster/7631323",
         "score": 1.0
       }
     },
@@ -18283,6 +18385,40 @@
         "score": 1.0
       }
     },
+    "beerstreet::Černý potoka::Plecháč": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Černý potoka",
+        "name": "Plecháč",
+        "style": "IPA session",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-04T21:29:16Z",
+      "candidates": [
+        {
+          "name": "Plecháč 242",
+          "brewery": "černý potoka",
+          "url": "/b/cerny-potoka-plechac-242/7644072",
+          "rating": 3.7
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Plecháč 11° Černý potoka",
+          "hits": []
+        },
+        {
+          "query": "Plecháč Černý potoka",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/cerny-potoka-plechac-242/7644072",
+        "score": 1.0
+      }
+    },
     "beerstreet::Čestmír::Koru": {
       "beer": {
         "source": "beerstreet",
@@ -29857,6 +29993,40 @@
         "score": 1.0
       }
     },
+    "uzamastilu::Sibeeria::The Toastmaster": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Sibeeria",
+        "name": "The Toastmaster",
+        "style": "IPA",
+        "degree_plato": 14.0
+      },
+      "captured_at": "2026-12-04T21:29:24Z",
+      "candidates": [
+        {
+          "name": "The Toastmaster",
+          "brewery": "Sibeeria Brewery",
+          "url": "/b/sibeeria-brewery-the-toastmaster/7631323",
+          "rating": 3.76
+        }
+      ],
+      "attempts": [
+        {
+          "query": "The Toastmaster 14° Sibeeria",
+          "hits": []
+        },
+        {
+          "query": "The Toastmaster Sibeeria",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/sibeeria-brewery-the-toastmaster/7631323",
+        "score": 1.0
+      }
+    },
     "uzamastilu::Stern::Tiki": {
       "beer": {
         "source": "uzamastilu",
@@ -29889,6 +30059,109 @@
       "outcome": {
         "matched": "/b/pivovar-stern-tiki/6170206",
         "score": 1.0
+      }
+    },
+    "uzamastilu::Thrills::Bully West Coast Pils": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Thrills",
+        "name": "Bully West Coast Pils",
+        "style": "",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-04T21:29:45Z",
+      "candidates": [],
+      "attempts": [
+        {
+          "query": "Bully West Coast Pils 12° Thrills",
+          "hits": []
+        },
+        {
+          "query": "Bully West Coast Pils Thrills",
+          "hits": []
+        },
+        {
+          "query": "Bully West Coast Pils 12°",
+          "hits": []
+        },
+        {
+          "query": "Bully West Coast Pils",
+          "hits": []
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
+      }
+    },
+    "uzamastilu::Thrills::Freezin Cold": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Thrills",
+        "name": "Freezin Cold",
+        "style": "IPA",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-04T21:29:38Z",
+      "candidates": [
+        {
+          "name": "Freezin' the Juice - Cold IPA",
+          "brewery": "Grand Armory Brewing",
+          "url": "/b/grand-armory-brewing-freezin-the-juice-cold-ipa/5652362",
+          "rating": 3.8
+        },
+        {
+          "name": "Freezing Cold Apricot Blonde",
+          "brewery": "Boiler Brewing Co.",
+          "url": "/b/boiler-brewing-co-freezing-cold-apricot-blonde/2912710",
+          "rating": null
+        },
+        {
+          "name": "Freezing! Cold Double Thiol IPA",
+          "brewery": "East River Brewing (东河精酿)",
+          "url": "/b/east-river-brewing-freezing-cold-double-thiol-ipa/5806693",
+          "rating": null
+        },
+        {
+          "name": "Freezing Cold",
+          "brewery": "Hill Island Microbrewery",
+          "url": "/b/hill-island-microbrewery-freezing-cold/5724478",
+          "rating": null
+        },
+        {
+          "name": "A Cold Freezing Night",
+          "brewery": "Tired Hands Brewing Company",
+          "url": "/b/tired-hands-brewing-company-a-cold-freezing-night/315165",
+          "rating": 3.76
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Freezin Cold 12° Thrills",
+          "hits": []
+        },
+        {
+          "query": "Freezin Cold Thrills",
+          "hits": []
+        },
+        {
+          "query": "Freezin Cold 12°",
+          "hits": []
+        },
+        {
+          "query": "Freezin Cold",
+          "hits": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
       }
     },
     "uzamastilu::Thrills::Monday To Sunday": {
