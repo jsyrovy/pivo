@@ -18419,6 +18419,40 @@
         "score": 1.0
       }
     },
+    "beerstreet::Černý potoka::Plecháč 242": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Černý potoka",
+        "name": "Plecháč 242",
+        "style": "IPA session",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-05T03:39:11Z",
+      "candidates": [
+        {
+          "name": "Plecháč 242",
+          "brewery": "černý potoka",
+          "url": "/b/cerny-potoka-plechac-242/7644072",
+          "rating": 3.7
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Plecháč 242 11° Černý potoka",
+          "hits": []
+        },
+        {
+          "query": "Plecháč 242 Černý potoka",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/cerny-potoka-plechac-242/7644072",
+        "score": 1.0
+      }
+    },
     "beerstreet::Čestmír::Koru": {
       "beer": {
         "source": "beerstreet",

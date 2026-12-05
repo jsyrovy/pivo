@@ -4561,6 +4561,16 @@
       "query_used": "Plecháč Černý potoka",
       "description": "Svrchně kvašená session IPA s výraznějším chmelovým aroma, citrusovými a bylinnými tóny a střední hořkostí, která díky nižšímu alkoholu zůstává pitelná. Tělo je lehčí až středně plné, závěr relativně suchý."
     },
+    "beerstreet::Černý potoka::Plecháč 242": {
+      "untappd_url": "https://untappd.com/b/cerny-potoka-plechac-242/7644072",
+      "untappd_name": "Plecháč 242",
+      "untappd_brewery": "černý potoka",
+      "rating": 3.7,
+      "match_score": 1.0,
+      "matched_at": "2026-12-05T03:39:11Z",
+      "query_used": "Plecháč 242 Černý potoka",
+      "description": "IPA session s lehkým tělem, vysoce chmelenou vůní a jemnou hořkostí, kde citrusové a tropické tóny jsou vysoce vyjádřeny, ale vysoce pitelné díky nízkému obsahu alkoholu."
+    },
     "beerstreet::Čestmír::Koru": {
       "untappd_url": "https://untappd.com/b/pivovar-cestmir-nz-neipa-koru-riwaka-nelson-sauvin-motueka/6857928",
       "untappd_name": "NZ NEIPA  – KORU (Riwaka / Nelson Sauvin / Motueka)",
