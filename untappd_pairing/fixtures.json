@@ -12773,6 +12773,43 @@
         "score": 1.0
       }
     },
+    "beerstreet::Louka::Vánočka": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Louka",
+        "name": "Vánočka",
+        "style": "Speciál premium ležák",
+        "degree_plato": 13.0
+      },
+      "captured_at": "2026-12-06T21:17:27Z",
+      "candidates": [
+        {
+          "name": "Vánočka 13",
+          "brewery": "Pivovar Louka",
+          "url": "/b/pivovar-louka-vanocka-13/4113088",
+          "rating": 3.33
+        },
+        {
+          "name": "Vánoční Speciál 13°",
+          "brewery": "Pivovar Louka",
+          "url": "/b/pivovar-louka-vanocni-special-13-deg/6059805",
+          "rating": 3.23
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Vánočka 13° Louka",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-louka-vanocni-special-13-deg/6059805",
+        "score": 0.6667
+      }
+    },
     "beerstreet::Louka::sv. Martin": {
       "beer": {
         "source": "beerstreet",

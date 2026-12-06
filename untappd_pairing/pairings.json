@@ -3182,6 +3182,16 @@
       "matched_at": "2026-04-24T19:50:40Z",
       "query_used": "Verbuňk Louka"
     },
+    "beerstreet::Louka::Vánočka": {
+      "untappd_url": "https://untappd.com/b/pivovar-louka-vanocni-special-13-deg/6059805",
+      "untappd_name": "Vánoční Speciál 13°",
+      "untappd_brewery": "Pivovar Louka",
+      "rating": 3.23,
+      "match_score": 0.6667,
+      "matched_at": "2026-12-06T21:17:27Z",
+      "query_used": "Vánočka 13° Louka",
+      "description": "Tmavší prémiový ležák s plnějším tělem a vyšším obsahem alkoholu, sladový základ s jemnou chmelovou hořkostí a jemně sladkým, hřejivým závěrem. Podprůměrně hodnocené."
+    },
     "beerstreet::Louka::sv. Martin": {
       "untappd_url": "https://untappd.com/b/pivovar-louka-sv-martin-12/4048970",
       "untappd_name": "Sv. Martin 12",
