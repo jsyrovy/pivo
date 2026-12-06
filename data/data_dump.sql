@@ -2129,6 +2129,8 @@ INSERT INTO "archive" VALUES(1616472613,'2026-11-20 20:35:24.000000','sejrik','B
 INSERT INTO "archive" VALUES(1616724520,'2026-11-21 17:11:54.000000','sejrik','Ale Nic','Pivovar Obora','Leszczyniec');
 INSERT INTO "archive" VALUES(1616801111,'2026-11-21 19:29:09.000000','sejrik','14 Years of Megahappiness 20','Pivovar ZICHOVEC','Leszczyniec');
 INSERT INTO "archive" VALUES(1616835696,'2026-11-21 20:24:07.000000','sejrik','Punk IPA','Pivovar Obora','Leszczyniec');
+INSERT INTO "archive" VALUES(1619823610,'2026-12-05 21:27:55.000000','sejrik','The Toastmaster','Sibeeria Brewery','Pivní ambasáda');
+INSERT INTO "archive" VALUES(1619843727,'2026-12-05 22:03:30.000000','sejrik','The Disappearer','Sibeeria Brewery','Pivní ambasáda');
 CREATE TABLE [pivni_valka] (
 	[id] integer PRIMARY KEY,
 	[date] text,
