@@ -4926,6 +4926,16 @@
       "query_used": "Original ležák Fracek",
       "description": "Sladký sladový základ s mírnou chmelovou hořkostí, lehké tělo a čistý závěr typický pro klasické české ležáky."
     },
+    "toulavapipa::HŘEBEC::NEW ZEALAND PALE ALE": {
+      "untappd_url": "https://untappd.com/b/pivovar-hrebec-11-deg-new-zealand-pale-ale/6850395",
+      "untappd_name": "11° New Zealand Pale Ale",
+      "untappd_brewery": "Pivovar Hřebec",
+      "rating": 3.57,
+      "match_score": 1.0,
+      "matched_at": "2026-12-08T02:59:30Z",
+      "query_used": "NEW ZEALAND PALE ALE HŘEBEC",
+      "description": "Pale ale s novozélandským chmelem, který přináší výrazné aroma maracuje, citrusů a tropských ovoců, jemnou hořkost a lehčí až střední tělo."
+    },
     "toulavapipa::Hřebec::AMERICAN PALE ALE": {
       "untappd_url": "https://untappd.com/b/pivovar-hrebec-11-deg-american-pale-ale/6340678",
       "untappd_name": "11° American Pale Ale",
@@ -5436,6 +5446,16 @@
       "query_used": "MORDÝŘ 11° Mordýř",
       "description_failed_at": "2026-11-11T20:12:45Z"
     },
+    "toulavapipa::Mordýř::RED EAGLE": {
+      "untappd_url": "https://untappd.com/b/pivovar-mordyr-red-eagle/1625534",
+      "untappd_name": "Red Eagle",
+      "untappd_brewery": "Pivovar Mordýř",
+      "rating": 3.52,
+      "match_score": 1.0,
+      "matched_at": "2026-12-08T02:59:25Z",
+      "query_used": "RED EAGLE Mordýř",
+      "description": "Red APA s průměrným hodnocením: Klasická amberová APA s výrazným chmelovým aroma a střední hořkostí; sladovinu střídá s citrusovým a květinovým tónem, tělo je střední plnosti a pivo má příjemný suchý závěr."
+    },
     "toulavapipa::Mordýř::Red eagle": {
       "untappd_url": "https://untappd.com/b/pivovar-mordyr-red-eagle/1625534",
       "untappd_name": "Red Eagle",
@@ -5795,6 +5815,16 @@
       "matched_at": "2026-10-19T19:20:57Z",
       "query_used": "Radiant Noise Sibeeria",
       "description": "Jemně zakalená svrchně kvašená NEIPA s nízkou hořkostí, bohatým tropickým a ovocným aroma chmele a plným, sametovým tělem. Hodnocení 4,06 naznačuje nadprůměrné přijetí pivem mezi uživateli Untappd."
+    },
+    "toulavapipa::Sibeeria::THE REGIFTER": {
+      "untappd_url": "https://untappd.com/b/sibeeria-brewery-the-regifter/7631320",
+      "untappd_name": "The Regifter",
+      "untappd_brewery": "Sibeeria Brewery",
+      "rating": 3.82,
+      "match_score": 1.0,
+      "matched_at": "2026-12-08T02:59:27Z",
+      "query_used": "THE REGIFTER Sibeeria",
+      "description": "Nadprůměrně hodnocená session NEIPA s plným, hazy tělem a nízkým alkoholem: očekávej intenzivní tropické a citrusové aroma, jemnou sladkost, nízkou hořkost a hladký, almost creamy závěr."
     },
     "toulavapipa::U Vojtěchů::Artur": {
       "untappd_url": "https://untappd.com/b/pivovar-u-vojtechu-artur/6303126",
@@ -7652,6 +7682,11 @@
       "last_tried_at": "2026-08-29T20:45:43Z",
       "reason": "no_candidates_above_threshold"
     },
+    "toulavapipa::Raven::FRESH HOP LAGER": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-08T02:59:24Z",
+      "reason": "no_candidates_above_threshold"
+    },
     "toulavapipa::clock::summer affair": {
       "attempts": 1,
       "last_tried_at": "2026-08-20T15:38:38Z",
@@ -7775,6 +7810,11 @@
     "uzamastilu::Thrills::Samosebou W.Coast": {
       "attempts": 1,
       "last_tried_at": "2026-09-14T18:28:07Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "uzamastilu::Twinberg::Artur New Zealand": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-08T02:59:54Z",
       "reason": "no_candidates_above_threshold"
     },
     "uzamastilu::Twinberg::Brew Berrymode": {

@@ -19940,6 +19940,36 @@
         "score": 1.0
       }
     },
+    "toulavapipa::HŘEBEC::NEW ZEALAND PALE ALE": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "HŘEBEC",
+        "name": "NEW ZEALAND PALE ALE",
+        "style": "",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-08T02:59:30Z",
+      "candidates": [
+        {
+          "name": "11° New Zealand Pale Ale",
+          "brewery": "Pivovar Hřebec",
+          "url": "/b/pivovar-hrebec-11-deg-new-zealand-pale-ale/6850395",
+          "rating": 3.57
+        }
+      ],
+      "attempts": [
+        {
+          "query": "NEW ZEALAND PALE ALE HŘEBEC",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-hrebec-11-deg-new-zealand-pale-ale/6850395",
+        "score": 1.0
+      }
+    },
     "toulavapipa::Hřebec::AMERICAN PALE ALE": {
       "beer": {
         "source": "toulavapipa",
@@ -22469,6 +22499,36 @@
         "score": 0.0
       }
     },
+    "toulavapipa::Mordýř::RED EAGLE": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Mordýř",
+        "name": "RED EAGLE",
+        "style": "Red APA",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-08T02:59:25Z",
+      "candidates": [
+        {
+          "name": "Red Eagle",
+          "brewery": "Pivovar Mordýř",
+          "url": "/b/pivovar-mordyr-red-eagle/1625534",
+          "rating": 3.52
+        }
+      ],
+      "attempts": [
+        {
+          "query": "RED EAGLE Mordýř",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-mordyr-red-eagle/1625534",
+        "score": 1.0
+      }
+    },
     "toulavapipa::Mordýř::Red eagle": {
       "beer": {
         "source": "toulavapipa",
@@ -23135,6 +23195,76 @@
       "outcome": {
         "matched": "/b/pivovar-raven-drifter/2950687",
         "score": 1.0
+      }
+    },
+    "toulavapipa::Raven::FRESH HOP LAGER": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Raven",
+        "name": "FRESH HOP LAGER",
+        "style": "Sv. ležák s čerstvými chmely",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-08T02:59:24Z",
+      "candidates": [
+        {
+          "name": "Crispy Freshy (2022)",
+          "brewery": "Reuben's Brews",
+          "url": "/b/reuben-s-brews-crispy-freshy-2022/5012136",
+          "rating": 3.86
+        },
+        {
+          "name": "Happy Little Clouds",
+          "brewery": "Cloudburst Brewing",
+          "url": "/b/cloudburst-brewing-happy-little-clouds/1381662",
+          "rating": 3.78
+        },
+        {
+          "name": "Laurelfest Fresh Hop",
+          "brewery": "Laurelwood Brewing Co.",
+          "url": "/b/laurelwood-brewing-co-laurelfest-fresh-hop/79336",
+          "rating": 3.6
+        },
+        {
+          "name": "Fresh Hop Fresh Fest Lager (2025)",
+          "brewery": "Reuben's Brews",
+          "url": "/b/reuben-s-brews-fresh-hop-fresh-fest-lager-2025/6386359",
+          "rating": 3.85
+        },
+        {
+          "name": "Gumboot #3 Fresh Hop Lager",
+          "brewery": "Pivovar Vik",
+          "url": "/b/pivovar-vik-gumboot-3-fresh-hop-lager/6457759",
+          "rating": 3.7
+        },
+        {
+          "name": "Libertas 12% Bohemian Lager – FRESH HOP",
+          "brewery": "Akciový pivovar Libertas",
+          "url": "/b/akciovy-pivovar-libertas-libertas-12-bohemian-lager-fresh-hop/4582405",
+          "rating": 3.62
+        }
+      ],
+      "attempts": [
+        {
+          "query": "FRESH HOP LAGER Raven",
+          "hits": [
+            0
+          ]
+        },
+        {
+          "query": "FRESH HOP LAGER",
+          "hits": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
       }
     },
     "toulavapipa::Raven::Gunslinger": {
@@ -24032,6 +24162,36 @@
       ],
       "outcome": {
         "matched": "/b/sibeeria-brewery-radiant-noise/7219303",
+        "score": 1.0
+      }
+    },
+    "toulavapipa::Sibeeria::THE REGIFTER": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Sibeeria",
+        "name": "THE REGIFTER",
+        "style": "Session NEIPA",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-08T02:59:27Z",
+      "candidates": [
+        {
+          "name": "The Regifter",
+          "brewery": "Sibeeria Brewery",
+          "url": "/b/sibeeria-brewery-the-regifter/7631320",
+          "rating": 3.82
+        }
+      ],
+      "attempts": [
+        {
+          "query": "THE REGIFTER Sibeeria",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/sibeeria-brewery-the-regifter/7631320",
         "score": 1.0
       }
     },
@@ -30484,6 +30644,55 @@
       "outcome": {
         "matched": "/b/pivovar-trojan-telc-chmelova-brigada-11-deg/5599772",
         "score": 1.0
+      }
+    },
+    "uzamastilu::Twinberg::Artur New Zealand": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Twinberg",
+        "name": "Artur New Zealand",
+        "style": "Ale",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-08T02:59:54Z",
+      "candidates": [
+        {
+          "name": "New Zealand Hazy",
+          "brewery": "Antur Brew Co",
+          "url": "/b/antur-brew-co-new-zealand-hazy/6675417",
+          "rating": 3.75
+        },
+        {
+          "name": "NEW ZEALAND PILSNER",
+          "brewery": "Antur Brew Co",
+          "url": "/b/antur-brew-co-new-zealand-pilsner/6777764",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Artur New Zealand 12° Twinberg",
+          "hits": []
+        },
+        {
+          "query": "Artur New Zealand Twinberg",
+          "hits": []
+        },
+        {
+          "query": "Artur New Zealand 12°",
+          "hits": []
+        },
+        {
+          "query": "Artur New Zealand",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
       }
     },
     "uzamastilu::Twinberg::Brew Berrymode": {
