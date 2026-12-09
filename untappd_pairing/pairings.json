@@ -4303,7 +4303,7 @@
       "match_score": 1.0,
       "matched_at": "2026-12-01T03:51:45Z",
       "query_used": "Small West VIK",
-      "description_failed_at": "2026-12-01T03:52:02Z"
+      "description": "West coast IPA session s výraznou chmelenou hořkostí, citrusovým a pryskyřičným aroma a suchým závěrem. Lehčí tělo a osvěžující pití díky nižšímu obsahu alkoholu."
     },
     "beerstreet::Varga Brothers::My Fair": {
       "untappd_url": "https://untappd.com/b/varga-brothers-brewing-company-my-fair-lezak/5613947",
@@ -4401,6 +4401,16 @@
       "match_score": 1.0,
       "matched_at": "2026-06-13T17:27:51Z",
       "query_used": "Everyday Juice 12° Zichovec"
+    },
+    "beerstreet::Zichovec::Lil Freeze": {
+      "untappd_url": "https://untappd.com/b/pivovar-zichovec-lil-freeze-10/6691637",
+      "untappd_name": "Lil Freeze 10",
+      "untappd_brewery": "Pivovar ZICHOVEC",
+      "rating": 3.76,
+      "match_score": 1.0,
+      "matched_at": "2026-12-09T00:06:09Z",
+      "query_used": "Lil Freeze 10° Zichovec",
+      "description": "Svrchně kvašené ledové IPA s chutí chmele a lehkou sladovinou. Výrazná hořkost a plnější tělo pro nižší stupeň, suchý závěr. 3,76."
     },
     "beerstreet::Zichovec::Modern Hoplager": {
       "untappd_url": "https://untappd.com/b/rodinny-pivovar-zichovec-kartel-modern-hop-lager-12-leden-2026/6560775",
@@ -7135,6 +7145,16 @@
       "query_used": "Hoppy Whale 7 Twinberg",
       "description": "NEIPA s nižší stupňovitostí nabízí jemnější sladový základ, nižší plnost těla a méně výraznou hořkost než typické exempláře stylu, s důrazem na tropické a ovocné aroma z pozdního chmelového přídavku. Očekávejte zakalený vzhled, měkkou texturu a šťavnatý profil s tóny manga, marakuji nebo grepu, zakončený jemnou sladov…"
     },
+    "uzamastilu::Twinberg::Louskáček": {
+      "untappd_url": "https://untappd.com/b/twinberg-louskacek/7699466",
+      "untappd_name": "Louskáček",
+      "untappd_brewery": "Twinberg",
+      "rating": null,
+      "match_score": 1.0,
+      "matched_at": "2026-12-09T00:06:13Z",
+      "query_used": "Louskáček Twinberg",
+      "description": "Klasický světlý ležák: sladový základ, jemná chmelová hořkost a lehčí tělo, spodně kvašený a čistý v chuti."
+    },
     "uzamastilu::Twinberg::Moustache": {
       "untappd_url": "https://untappd.com/b/twinberg-moustache/6755650",
       "untappd_name": "Moustache",
@@ -7174,6 +7194,16 @@
       "matched_at": "2026-09-28T20:03:25Z",
       "query_used": "Podlipák 11° U Vojtěchů",
       "description": "Klasický český ležák: sladový základ s jemnou chmelovou hořkostí, středně plné tělo a čistá, vyvážená chuť typická pro spodně kvašená piva."
+    },
+    "uzamastilu::Varga Brothers::Azacca Single Hop": {
+      "untappd_url": "https://untappd.com/b/varga-brothers-brewing-company-single-hop-azacca-13-deg/7649922",
+      "untappd_name": "Single Hop Azacca 13°",
+      "untappd_brewery": "Varga Brothers Brewing Company ",
+      "rating": 3.61,
+      "match_score": 0.9286,
+      "matched_at": "2026-12-09T00:06:11Z",
+      "query_used": "Azacca Single Hop 13° Varga Brothers",
+      "description": "Silně chmelená ale s výraznou hořkostí a citrusovým, tropickým aroma; střední plnost a suchý závěr."
     },
     "uzamastilu::Varga Brothers::My Fair": {
       "untappd_url": "https://untappd.com/b/varga-brothers-brewing-company-my-fair-lezak/5613947",
