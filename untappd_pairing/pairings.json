@@ -657,6 +657,16 @@
       "matched_at": "2026-06-24T15:36:15Z",
       "query_used": "<llm>"
     },
+    "ambasada::Lobster, Wroclaw::Captain Nelson": {
+      "untappd_url": "https://untappd.com/b/lobster-capitan-nelson/7611176",
+      "untappd_name": "Capitan Nelson",
+      "untappd_brewery": "Lobster",
+      "rating": 3.84,
+      "match_score": 0.75,
+      "matched_at": "2026-12-10T04:10:12Z",
+      "query_used": "Captain Nelson Lobster",
+      "description": "Svrchně kvašené pale ale se středně plným tělem a jemnou sladovou základnou, typické pro novozélandský styl s ovocným a jemně bylinným chmelovým profilem. Nadprůměrně hodnocené."
+    },
     "ambasada::Louka::American IPA": {
       "untappd_url": "https://untappd.com/b/pivovar-louka-american-ipa-14/4237836",
       "untappd_name": "American IPA 14",
@@ -1418,6 +1428,16 @@
       "query_used": "The Disappearer Sibeeria",
       "description": "Zářivě zakalená, silně chmelená NEIPA s hutným, sametově plným tělem a vyšší silou; dominuje šťavnaté tropické a citrusové aroma, výrazná, ale ne ostrá hořkost a měkký, ovocný závěr. Nadprůměrně hodnocené."
     },
+    "ambasada::Sibeeria, Praha::The Napper": {
+      "untappd_url": "https://untappd.com/b/sibeeria-brewery-the-napper/7183293",
+      "untappd_name": "The Napper",
+      "untappd_brewery": "Sibeeria Brewery",
+      "rating": 3.63,
+      "match_score": 1.0,
+      "matched_at": "2026-12-10T04:09:16Z",
+      "query_used": "The Napper Sibeeria",
+      "description": "Klasický český pilsner se sladovým základem, výraznou ale jemnou chmelovou hořkostí a čistým, suchým závěrem; vyšší alkoholu dodává plnější tělo a větší sílu."
+    },
     "ambasada::Sibeeria, Praha::The Sock Giver": {
       "untappd_url": "https://untappd.com/b/sibeeria-brewery-the-sock-giver/7616237",
       "untappd_name": "The Sock Giver",
@@ -1910,6 +1930,16 @@
       "matched_at": "2026-10-07T19:16:24Z",
       "query_used": "14.SOUR.I1 Záhora",
       "description": "Curuba sour ale je kyselé svrchně kvašené pivo s výraznou ovocnou kyselinkou a středně plným tělem; ananas v názvu přidává tropicky sladký, šťavnatý tón, který kyselost doplňuje a vyvažuje. Hodnocení 3,87 naznačuje nadprůměrně přijaté pivo."
+    },
+    "ambasada::Záhora, Kněžičky::16.NEIPA.12": {
+      "untappd_url": "https://untappd.com/b/pivovar-zahora-neipa-16-neipa-i2/5020181",
+      "untappd_name": "NEIPA /// 16.NEIPA.I2",
+      "untappd_brewery": "Pivovar Záhora",
+      "rating": 3.64,
+      "match_score": 0.875,
+      "matched_at": "2026-12-10T04:10:06Z",
+      "query_used": "16.NEIPA.12 Záhora",
+      "description": "NEIPA s nízkou hořkostí, vysoce plným tělem a aromatem plodných tropických ovoce, jakož i jemnými sladovými tóny; nízký obsah alkoholu zajišťuje snadnou pitelnost."
     },
     "ambasada::Černý Potoka, Hořice::Cloud Scanner": {
       "untappd_url": "https://untappd.com/b/cerny-potoka-cloud-scanner-sabro/3279424",

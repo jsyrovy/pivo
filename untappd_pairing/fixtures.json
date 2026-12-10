@@ -2547,6 +2547,40 @@
         "source": "llm"
       }
     },
+    "ambasada::Lobster, Wroclaw::Captain Nelson": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Lobster, Wroclaw",
+        "name": "Captain Nelson",
+        "style": "Nez zeland pale ale",
+        "degree_plato": 13.0
+      },
+      "captured_at": "2026-12-10T04:10:12Z",
+      "candidates": [
+        {
+          "name": "Capitan Nelson",
+          "brewery": "Lobster",
+          "url": "/b/lobster-capitan-nelson/7611176",
+          "rating": 3.84
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Captain Nelson 13° Lobster",
+          "hits": []
+        },
+        {
+          "query": "Captain Nelson Lobster",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/lobster-capitan-nelson/7611176",
+        "score": 0.75
+      }
+    },
     "ambasada::Louka::American IPA": {
       "beer": {
         "source": "ambasada",
@@ -5101,6 +5135,47 @@
         "score": 1.0
       }
     },
+    "ambasada::Sibeeria, Praha::The Napper": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Sibeeria, Praha",
+        "name": "The Napper",
+        "style": "Czech pilsner",
+        "degree_plato": 13.0
+      },
+      "captured_at": "2026-12-10T04:09:16Z",
+      "candidates": [
+        {
+          "name": "The Napper",
+          "brewery": "Sibeeria Brewery",
+          "url": "/b/sibeeria-brewery-the-napper/7183293",
+          "rating": 3.63
+        },
+        {
+          "name": "The Oak Aged Napper",
+          "brewery": "Sibeeria Brewery",
+          "url": "/b/sibeeria-brewery-the-oak-aged-napper/7709464",
+          "rating": 3.6
+        }
+      ],
+      "attempts": [
+        {
+          "query": "The Napper 13° Sibeeria",
+          "hits": []
+        },
+        {
+          "query": "The Napper Sibeeria",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/sibeeria-brewery-the-napper/7183293",
+        "score": 1.0
+      }
+    },
     "ambasada::Sibeeria, Praha::The Sock Giver": {
       "beer": {
         "source": "ambasada",
@@ -6942,6 +7017,43 @@
       "outcome": {
         "matched": "/b/pivovar-zahora-pineapple-sour-14-bw-i1/6804599",
         "score": 0.7143
+      }
+    },
+    "ambasada::Záhora, Kněžičky::16.NEIPA.12": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Záhora, Kněžičky",
+        "name": "16.NEIPA.12",
+        "style": "NEIPA",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-10T04:10:06Z",
+      "candidates": [
+        {
+          "name": "NEIPA /// 16.NEIPA.I2",
+          "brewery": "Pivovar Záhora",
+          "url": "/b/pivovar-zahora-neipa-16-neipa-i2/5020181",
+          "rating": 3.64
+        },
+        {
+          "name": "NEIPA /// 16.NEIPA.I1",
+          "brewery": "Pivovar Záhora",
+          "url": "/b/pivovar-zahora-neipa-16-neipa-i1/3554821",
+          "rating": 3.6
+        }
+      ],
+      "attempts": [
+        {
+          "query": "16.NEIPA.12 Záhora",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-zahora-neipa-16-neipa-i2/5020181",
+        "score": 0.875
       }
     },
     "ambasada::Černý Potoka, Hořice::Cloud Scanner": {
