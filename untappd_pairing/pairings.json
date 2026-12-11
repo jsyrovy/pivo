@@ -877,7 +877,8 @@
       "rating": 3.4,
       "match_score": 1.0,
       "matched_at": "2026-07-13T15:44:50Z",
-      "query_used": "American Pale Ale 11° Malešov"
+      "query_used": "American Pale Ale 11° Malešov",
+      "description": "Americká pale ale s přízemní hořkostí a středně plným tělem, kde sladovinu střídá citrusové a květinové aroma chmelu. Lehce suchý závěr a příjemná pitná opilnost."
     },
     "ambasada::Malešov::India Pale Ale": {
       "untappd_url": "https://untappd.com/b/pratelsky-pivovar-malesov-rye-ipa-14/4133042",
@@ -4460,6 +4461,16 @@
       "matched_at": "2026-06-05T14:33:53Z",
       "query_used": "Shift the Pils 12° Zichovec"
     },
+    "beerstreet::Zlatá Kráva::Farm Apa": {
+      "untappd_url": "https://untappd.com/b/zlata-krava-11-farm-apa/2984687",
+      "untappd_name": "11 Farm APA",
+      "untappd_brewery": "Zlatá kráva",
+      "rating": 3.53,
+      "match_score": 1.0,
+      "matched_at": "2026-12-11T06:36:08Z",
+      "query_used": "Farm Apa 11° Zlatá Kráva",
+      "description": "Klasické americké pale ale s nižším alkoholem a lehkým až středním tělem, kde dominuje citrusové a tropské chmelové aroma s jemnou sladovou podkladovou sladkostí a čistou, mírně hořkou suchou koncovkou."
+    },
     "beerstreet::Záhora::American Pale Lager": {
       "untappd_url": "https://untappd.com/b/pivovar-zahora-american-pale-lager-10-apl-r1/3060264",
       "untappd_name": "American Pale Lager /// 10.APL.R1",
@@ -6045,6 +6056,16 @@
       "query_used": "Ležák 12° Agent",
       "description": "Klasický český světlý ležák s vyváženým sladovým základem a středně intenzivní chmelovou hořkostí. Tělo je středně plné, aroma je čisté, s nádechem čerstvého chmele a lehkého pečiva, závěr je suchý a příjemně hořký. Pivo je podprůměrně hodnocené."
     },
+    "uzamastilu::Agent::Marshmallow Cloud": {
+      "untappd_url": "https://untappd.com/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
+      "untappd_name": "Toasted Marshmallow Cloud",
+      "untappd_brewery": "Pivovar Agent",
+      "rating": null,
+      "match_score": 1.0,
+      "matched_at": "2026-12-11T06:36:16Z",
+      "query_used": "Marshmallow Cloud Agent",
+      "description": "Tmavé silné pivo s plným tělem a bohatou sladovou sladkostí, typické pro stout s jemnou hořkostí a kávovými či čokoládovými tóny."
+    },
     "uzamastilu::Albert Michler::Altvater": {
       "untappd_url": "https://untappd.com/b/albert-michler-akciovy-pivovar-altvater-12-svetly-lezak/5543481",
       "untappd_name": "Altvater 12 Světlý ležák",
@@ -7084,6 +7105,16 @@
       "matched_at": "2026-12-02T11:48:29Z",
       "query_used": "Monday To Sunday Thrills",
       "description": "Klasická IPA se střední plností a výraznou chmelovou hopnotou, kde dominují citrusová a tropská aroma doplněná jemnou pryskyřičností a čistou, suchou hořkostí ve finišu."
+    },
+    "uzamastilu::Thrills::Radio Trip": {
+      "untappd_url": "https://untappd.com/b/pivovar-thrills-brewing-radio-trip/7682986",
+      "untappd_name": "Radio Trip",
+      "untappd_brewery": "Pivovar Thrills Brewing",
+      "rating": 3.85,
+      "match_score": 1.0,
+      "matched_at": "2026-12-11T06:36:15Z",
+      "query_used": "Radio Trip Thrills",
+      "description": "Nadprůměrně hodnocená americká APA s výrazným chmelovým profilem: citrusová, tropická a pryskyřičná aroma, střední až vyšší hořkost, lehčí až střední tělo a suchý, čistý závěr."
     },
     "uzamastilu::Trautenberk::APA": {
       "untappd_url": "https://untappd.com/b/pivovar-trautenberk-trautenberk-14-apa/1446943",

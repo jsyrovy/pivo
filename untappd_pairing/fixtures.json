@@ -17916,6 +17916,43 @@
         "score": 1.0
       }
     },
+    "beerstreet::Zlatá Kráva::Farm Apa": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Zlatá Kráva",
+        "name": "Farm Apa",
+        "style": "American pale ale",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-11T06:36:08Z",
+      "candidates": [
+        {
+          "name": "11 Farm APA",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-11-farm-apa/2984687",
+          "rating": 3.53
+        },
+        {
+          "name": "11 Farm APA + Mango",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-11-farm-apa-mango/5606775",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Farm Apa 11° Zlatá Kráva",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/zlata-krava-11-farm-apa/2984687",
+        "score": 1.0
+      }
+    },
     "beerstreet::Zlatá kráva & Kurnik Šopa::Juicy Pamela": {
       "beer": {
         "source": "beerstreet",
@@ -25237,6 +25274,40 @@
         "score": 1.0
       }
     },
+    "uzamastilu::Agent::Marshmallow Cloud": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Agent",
+        "name": "Marshmallow Cloud",
+        "style": "Stout",
+        "degree_plato": 22.0
+      },
+      "captured_at": "2026-12-11T06:36:16Z",
+      "candidates": [
+        {
+          "name": "Toasted Marshmallow Cloud",
+          "brewery": "Pivovar Agent",
+          "url": "/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Marshmallow Cloud 22° Agent",
+          "hits": []
+        },
+        {
+          "query": "Marshmallow Cloud Agent",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
+        "score": 1.0
+      }
+    },
     "uzamastilu::Agent::Pětihvězda": {
       "beer": {
         "source": "uzamastilu",
@@ -30568,6 +30639,40 @@
       ],
       "outcome": {
         "matched": "/b/pivovar-thrills-brewing-monday-to-sunday/7141659",
+        "score": 1.0
+      }
+    },
+    "uzamastilu::Thrills::Radio Trip": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Thrills",
+        "name": "Radio Trip",
+        "style": "APA",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-11T06:36:15Z",
+      "candidates": [
+        {
+          "name": "Radio Trip",
+          "brewery": "Pivovar Thrills Brewing",
+          "url": "/b/pivovar-thrills-brewing-radio-trip/7682986",
+          "rating": 3.85
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Radio Trip 12° Thrills",
+          "hits": []
+        },
+        {
+          "query": "Radio Trip Thrills",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-thrills-brewing-radio-trip/7682986",
         "score": 1.0
       }
     },
