@@ -291,6 +291,16 @@
       "query_used": "Hex Clock",
       "description_failed_at": "2026-11-24T23:01:47Z"
     },
+    "ambasada::Clock, Potštejn::Jackpot": {
+      "untappd_url": "https://untappd.com/b/pivovar-clock-jackpot/6615382",
+      "untappd_name": "Jackpot",
+      "untappd_brewery": "Pivovar Clock",
+      "rating": 3.78,
+      "match_score": 1.0,
+      "matched_at": "2026-12-12T06:34:25Z",
+      "query_used": "Jackpot Clock",
+      "description": "Jackpot, Tangerine infused pale ale, 12°, 4.2 % ABV, POUŽITELNĚ POUZE 3,80 a vyšší -> Tmavě oranžové aroma s čerstvým tangerínem, sladký chmelový základ, lehká hořkost a střední plnost těla, svěží a ovocný závěr, bez výrazného alkoholu."
+    },
     "ambasada::Clock, Potštejn::Maracuja & Elderflower": {
       "untappd_url": "https://untappd.com/b/pivovar-clock-maracuja-elderflower/6270248",
       "untappd_name": "Maracuja & Elderflower",
@@ -2954,6 +2964,16 @@
       "matched_at": "2026-04-17T19:07:41Z",
       "query_used": "Kladenský ležák Kročehlavy"
     },
+    "beerstreet::Kynšperký zajíc::Kynšperký zajíc": {
+      "untappd_url": "https://untappd.com/b/kynspersky-pivovar-kynspersky-zajic-11-deg-svetly-lezak/1936006",
+      "untappd_name": "Kynšperský Zajíc 11° světlý ležák",
+      "untappd_brewery": "Kynšperský pivovar",
+      "rating": 3.41,
+      "match_score": 0.9166666666666666,
+      "matched_at": "2026-12-12T06:34:05Z",
+      "query_used": "<llm>",
+      "description": "Klasický světlý ležák: sladový základ, jemná chmelová hořkost a lehčí tělo, spodně kvašený a čistý v chuti. Mírně podprůměrné hodnocení."
+    },
     "beerstreet::Kynšperský Zajíc::Kynšperk": {
       "untappd_url": "https://untappd.com/b/kynspersky-pivovar-kynspersky-zajic-12-deg-svetly-lezak/850661",
       "untappd_name": "Kynšperský Zajíc 12° světlý ležák",
@@ -3203,6 +3223,16 @@
       "match_score": 1.0,
       "matched_at": "2026-05-07T20:23:31Z",
       "query_used": "Sv. Hubert Louka"
+    },
+    "beerstreet::Louka::Sváteční": {
+      "untappd_url": "https://untappd.com/b/pivovar-louka-svatecni-15/6504652",
+      "untappd_name": "Sváteční 15",
+      "untappd_brewery": "Pivovar Louka",
+      "rating": 3.5,
+      "match_score": 1.0,
+      "matched_at": "2026-12-12T06:34:14Z",
+      "query_used": "Sváteční 15° Louka",
+      "description": "Bohatě chmelená NEIPA s výrazným ovocným a tropickým aroma, které doplňuje jemná hořkost a hladké, plné tělo. Stupňovitost 15° a 6 % alkoholu přináší dostatečnou sílu a tělesnost bez přílišného těžkosti. Hodnocení 3,50 je podprůměrné."
     },
     "beerstreet::Louka::Verbuňk": {
       "untappd_url": "https://untappd.com/b/pivovar-louka-verbunk-11/4906127",
@@ -4231,6 +4261,16 @@
       "query_used": "Karel 11° Twinberg",
       "description": "Karel 11° od Twinbergu je světlý ležák s mírnou silou 4,2 % ABV, vhodný na běžné posezení i letní osvěžení."
     },
+    "beerstreet::Twinberg::Punk": {
+      "untappd_url": "https://untappd.com/b/twinberg-punk-ale/6861828",
+      "untappd_name": "Punk Ale",
+      "untappd_brewery": "Twinberg",
+      "rating": 3.47,
+      "match_score": 1.0,
+      "matched_at": "2026-12-12T06:34:06Z",
+      "query_used": "Punk Twinberg",
+      "description": "Klasická anglická session ale: lehce chmelově hořká, s příjemným sladovým základem a suchým závěrem. Lehké tělo a nízká alkoholová síla z ní dělají osvěžující a pitelnou volbu."
+    },
     "beerstreet::U Vojtěchů::Artur": {
       "untappd_url": "https://untappd.com/b/pivovar-u-vojtechu-artur/6303126",
       "untappd_name": "Artur",
@@ -4305,6 +4345,16 @@
       "matched_at": "2026-11-07T21:51:47Z",
       "query_used": "<llm>",
       "description_failed_at": "2026-11-07T21:51:47Z"
+    },
+    "beerstreet::VIK::Easy  Aussie": {
+      "untappd_url": "https://untappd.com/b/pivovar-vik-easy-aussie-gluten-reduced-session-australian-ipa/6373450",
+      "untappd_name": "EASY AUSSIE / Gluten Reduced SESSION AUSTRALIAN IPA",
+      "untappd_brewery": "Pivovar Vik",
+      "rating": 3.67,
+      "match_score": 1.0,
+      "matched_at": "2026-12-12T06:34:10Z",
+      "query_used": "Easy Aussie VIK",
+      "description": "Australian session IPA s lehkým tělem, vysoce kvašenou chutí a mírnou hořkostí, kde chmel přináší citrusové a tropické tóny bez dominující alkoholu."
     },
     "beerstreet::VIK::Jungle Juice - ananas + guava": {
       "untappd_url": "https://untappd.com/b/pivovar-vik-jungle-juice-ananas-and-marakuja-and-guava-and-pandan/6859092",
@@ -4470,6 +4520,16 @@
       "matched_at": "2026-12-11T06:36:08Z",
       "query_used": "Farm Apa 11° Zlatá Kráva",
       "description": "Klasické americké pale ale s nižším alkoholem a lehkým až středním tělem, kde dominuje citrusové a tropské chmelové aroma s jemnou sladovou podkladovou sladkostí a čistou, mírně hořkou suchou koncovkou."
+    },
+    "beerstreet::Zlatá kráva::Anděl": {
+      "untappd_url": "https://untappd.com/b/zlata-krava-andel-13-deg/7722540",
+      "untappd_name": "Anděl 13°",
+      "untappd_brewery": "Zlatá kráva",
+      "rating": null,
+      "match_score": 1.0,
+      "matched_at": "2026-12-12T06:33:54Z",
+      "query_used": "<llm>",
+      "description": "Sváteční ležák světiý s bohatou sladkostí, jemnou chmelovou hořkostí a střední plností těla, kde 13° stupňovitost zajišťuje výraznější chuťovou sílu než běžný ležák."
     },
     "beerstreet::Záhora::American Pale Lager": {
       "untappd_url": "https://untappd.com/b/pivovar-zahora-american-pale-lager-10-apl-r1/3060264",
@@ -7573,6 +7633,11 @@
       "last_tried_at": "2026-10-01T18:45:22Z",
       "reason": "no_candidates_above_threshold"
     },
+    "beerstreet::Agent::Moves třešeň  + banán": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-12T06:34:23Z",
+      "reason": "no_candidates_above_threshold"
+    },
     "beerstreet::Agent::Samurai - mandarinka": {
       "attempts": 1,
       "last_tried_at": "2026-11-26T22:21:53Z",
@@ -7791,6 +7856,11 @@
     "uzamastilu::::": {
       "attempts": 1,
       "last_tried_at": "2026-10-06T22:56:59Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "uzamastilu::Agent::Marshmallow Cloud Pastry": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-12T06:34:31Z",
       "reason": "no_candidates_above_threshold"
     },
     "uzamastilu::Agent::Pětihvězda": {

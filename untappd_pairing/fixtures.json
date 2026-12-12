@@ -1074,6 +1074,40 @@
         "score": 1.0
       }
     },
+    "ambasada::Clock, Potštejn::Jackpot": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Clock, Potštejn",
+        "name": "Jackpot",
+        "style": "Tangerine infused pale ale",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-12T06:34:25Z",
+      "candidates": [
+        {
+          "name": "Jackpot",
+          "brewery": "Pivovar Clock",
+          "url": "/b/pivovar-clock-jackpot/6615382",
+          "rating": 3.78
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Jackpot 12° Clock",
+          "hits": []
+        },
+        {
+          "query": "Jackpot Clock",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-clock-jackpot/6615382",
+        "score": 1.0
+      }
+    },
     "ambasada::Clock, Potštejn::Maracuja & Elderflower": {
       "beer": {
         "source": "ambasada",
@@ -7813,6 +7847,39 @@
         "score": 0.5385
       }
     },
+    "beerstreet::Agent::Moves třešeň  + banán": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Agent",
+        "name": "Moves třešeň  + banán",
+        "style": "Sour",
+        "degree_plato": 10.0
+      },
+      "captured_at": "2026-12-12T06:34:23Z",
+      "candidates": [],
+      "attempts": [
+        {
+          "query": "Moves třešeň + banán 10° Agent",
+          "hits": []
+        },
+        {
+          "query": "Moves třešeň + banán Agent",
+          "hits": []
+        },
+        {
+          "query": "Moves třešeň + banán 10°",
+          "hits": []
+        },
+        {
+          "query": "Moves třešeň + banán",
+          "hits": []
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
+      }
+    },
     "beerstreet::Agent::Moves-Exotic ananas & kiwi": {
       "beer": {
         "source": "beerstreet",
@@ -11729,6 +11796,124 @@
         "score": 1.0
       }
     },
+    "beerstreet::Kynšperký zajíc::Kynšperký zajíc": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Kynšperký zajíc",
+        "name": "Kynšperký zajíc",
+        "style": "Ležák světlý",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-12T06:34:05Z",
+      "candidates": [
+        {
+          "name": "Kynšperský Zajíc 11° světlý ležák",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-kynspersky-zajic-11-deg-svetly-lezak/1936006",
+          "rating": 3.41
+        },
+        {
+          "name": "Kynšperský Zajíc 11° medový ležák",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-kynspersky-zajic-11-deg-medovy-lezak/890985",
+          "rating": 3.29
+        },
+        {
+          "name": "Kynšperský Zajíc 12° světlý ležák",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-kynspersky-zajic-12-deg-svetly-lezak/850661",
+          "rating": 3.31
+        },
+        {
+          "name": "Kynšperský Zajíc 10° světlé výčepní",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-kynspersky-zajic-10-deg-svetle-vycepni/815388",
+          "rating": 3.2
+        },
+        {
+          "name": "Kynšperský Zajíc 12° polotmavý ležák",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-kynspersky-zajic-12-deg-polotmavy-lezak/813826",
+          "rating": 3.21
+        },
+        {
+          "name": "Kynšperský Zajíc 12° tmavý ležák",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-kynspersky-zajic-12-deg-tmavy-lezak/1113111",
+          "rating": 3.3
+        },
+        {
+          "name": "Kynšperský Zajíc 12° zelený ležák s kopřivou",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-kynspersky-zajic-12-deg-zeleny-lezak-s-koprivou/1036772",
+          "rating": 2.83
+        },
+        {
+          "name": "Císařský speciál 11°",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-cisarsky-special-11-deg/3205213",
+          "rating": 3.5
+        },
+        {
+          "name": "Red Ipl 11°",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-red-ipl-11-deg/4882805",
+          "rating": null
+        },
+        {
+          "name": "Dejvický šakal 11°",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-dejvicky-sakal-11-deg/923796",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Kynšperký zajíc 11° Kynšperký zajíc",
+          "hits": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "query": "Kynšperký zajíc Kynšperký zajíc",
+          "hits": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "query": "Kynšperký zajíc 11°",
+          "hits": [
+            0,
+            1,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "query": "Kynšperký zajíc",
+          "hits": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/kynspersky-pivovar-kynspersky-zajic-11-deg-svetly-lezak/1936006",
+        "source": "llm"
+      }
+    },
     "beerstreet::Kynšperský Zajíc::Kynšperk": {
       "beer": {
         "source": "beerstreet",
@@ -12882,6 +13067,43 @@
       ],
       "outcome": {
         "matched": "/b/pivovar-louka-session-cryo-11/5478053",
+        "score": 1.0
+      }
+    },
+    "beerstreet::Louka::Sváteční": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Louka",
+        "name": "Sváteční",
+        "style": "NEIPA -  bohatě chmelená",
+        "degree_plato": 15.0
+      },
+      "captured_at": "2026-12-12T06:34:14Z",
+      "candidates": [
+        {
+          "name": "Sváteční 15",
+          "brewery": "Pivovar Louka",
+          "url": "/b/pivovar-louka-svatecni-15/6504652",
+          "rating": 3.5
+        },
+        {
+          "name": "Sváteční 15 (2026)",
+          "brewery": "Pivovar Louka",
+          "url": "/b/pivovar-louka-svatecni-15-2026/7699541",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Sváteční 15° Louka",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-louka-svatecni-15/6504652",
         "score": 1.0
       }
     },
@@ -16878,6 +17100,61 @@
         "score": 1.0
       }
     },
+    "beerstreet::Twinberg::Punk": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Twinberg",
+        "name": "Punk",
+        "style": "Session ale",
+        "degree_plato": 10.0
+      },
+      "captured_at": "2026-12-12T06:34:06Z",
+      "candidates": [
+        {
+          "name": "Punk IPL",
+          "brewery": "Twinberg",
+          "url": "/b/twinberg-punk-ipl/6139176",
+          "rating": 3.76
+        },
+        {
+          "name": "Punk Session IPA",
+          "brewery": "Twinberg",
+          "url": "/b/twinberg-punk-session-ipa/6413337",
+          "rating": 3.73
+        },
+        {
+          "name": "Punk Ale",
+          "brewery": "Twinberg",
+          "url": "/b/twinberg-punk-ale/6861828",
+          "rating": 3.47
+        },
+        {
+          "name": "Pink Boots Blend Oat Cream IPA",
+          "brewery": "Pivovar Thrills Brewing",
+          "url": "/b/pivovar-thrills-brewing-pink-boots-blend-oat-cream-ipa/6699869",
+          "rating": 3.88
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Punk 10° Twinberg",
+          "hits": []
+        },
+        {
+          "query": "Punk Twinberg",
+          "hits": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/twinberg-punk-ale/6861828",
+        "score": 1.0
+      }
+    },
     "beerstreet::U Vojtěchů::Podlipák": {
       "beer": {
         "source": "beerstreet",
@@ -17149,6 +17426,40 @@
       "outcome": {
         "matched": null,
         "reason": "no_candidates_above_threshold"
+      }
+    },
+    "beerstreet::VIK::Easy  Aussie": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "VIK",
+        "name": "Easy  Aussie",
+        "style": "Australian session IPA",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-12T06:34:10Z",
+      "candidates": [
+        {
+          "name": "EASY AUSSIE / Gluten Reduced SESSION AUSTRALIAN IPA",
+          "brewery": "Pivovar Vik",
+          "url": "/b/pivovar-vik-easy-aussie-gluten-reduced-session-australian-ipa/6373450",
+          "rating": 3.67
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Easy Aussie 11° VIK",
+          "hits": []
+        },
+        {
+          "query": "Easy Aussie VIK",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-vik-easy-aussie-gluten-reduced-session-australian-ipa/6373450",
+        "score": 1.0
       }
     },
     "beerstreet::VIK::Jungle Juice - ananas + guava": {
@@ -17995,6 +18306,43 @@
       "outcome": {
         "matched": null,
         "reason": "no_candidates_above_threshold"
+      }
+    },
+    "beerstreet::Zlatá kráva::Anděl": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Zlatá kráva",
+        "name": "Anděl",
+        "style": "Sváteční ležák světiý",
+        "degree_plato": 13.0
+      },
+      "captured_at": "2026-12-12T06:33:54Z",
+      "candidates": [
+        {
+          "name": "Anděl 13°",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-andel-13-deg/7722540",
+          "rating": null
+        },
+        {
+          "name": "13 Anděl",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-13-andel/4599511",
+          "rating": 3.53
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Anděl 13° Zlatá kráva",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/zlata-krava-andel-13-deg/7722540",
+        "source": "llm"
       }
     },
     "beerstreet::Záhora::American Pale Lager": {
@@ -25306,6 +25654,39 @@
       "outcome": {
         "matched": "/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
         "score": 1.0
+      }
+    },
+    "uzamastilu::Agent::Marshmallow Cloud Pastry": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Agent",
+        "name": "Marshmallow Cloud Pastry",
+        "style": "Stout",
+        "degree_plato": 22.0
+      },
+      "captured_at": "2026-12-12T06:34:31Z",
+      "candidates": [],
+      "attempts": [
+        {
+          "query": "Marshmallow Cloud Pastry 22° Agent",
+          "hits": []
+        },
+        {
+          "query": "Marshmallow Cloud Pastry Agent",
+          "hits": []
+        },
+        {
+          "query": "Marshmallow Cloud Pastry 22°",
+          "hits": []
+        },
+        {
+          "query": "Marshmallow Cloud Pastry",
+          "hits": []
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
       }
     },
     "uzamastilu::Agent::Pětihvězda": {
