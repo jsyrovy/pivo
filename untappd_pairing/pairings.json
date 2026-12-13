@@ -3347,6 +3347,16 @@
       "matched_at": "2026-04-17T11:20:50Z",
       "query_used": "Mozaika Loutkář"
     },
+    "beerstreet::Loutkář::Pluto": {
+      "untappd_url": "https://untappd.com/b/pivovar-loutkar-pluto-12-ipl/5715767",
+      "untappd_name": "Pluto 12 IPL",
+      "untappd_brewery": "Pivovar Loutkář",
+      "rating": 3.53,
+      "match_score": 1.0,
+      "matched_at": "2026-12-13T05:13:50Z",
+      "query_used": "Pluto 12° Loutkář",
+      "description": "Světlý ležák v stylu IPA s příjemnou hořkostí a plným tělem pro svou sílu. Aroma i chuť jsou dominovány chmelovými tóny s citrusovými a květinovými nádechy, doplněnými jemnou sladovinou. Alkohol a stupňovitost přinášejí dostatečnou plnost a teplou tělesnost, přičemž hořkost je vyvážená a pivo zůstává přesto pitelným a…"
+    },
     "beerstreet::Loutkář::Sabro": {
       "untappd_url": "https://untappd.com/b/pivovar-loutkar-sabro-12-single-hop/4798619",
       "untappd_name": "Sabro 12 Single Hop",
@@ -5007,6 +5017,16 @@
       "query_used": "FRESH SAAZ Fenek",
       "description_failed_at": "2026-11-25T22:33:07Z"
     },
+    "toulavapipa::Fenek::MALINA": {
+      "untappd_url": "https://untappd.com/b/fenek-craft-beer-malina/7237835",
+      "untappd_name": "Malina",
+      "untappd_brewery": "Fenek Craft Beer",
+      "rating": 3.78,
+      "match_score": 1.0,
+      "matched_at": "2026-12-13T05:14:08Z",
+      "query_used": "MALINA Fenek",
+      "description": "Sour ale s ovocnou malinovou chutí, vysoce kvašené, s jemnou kyselinkou a vyrovnanou sladkostí, bez výrazné hořkosti, střední plnosti těla, hodnoceno nadprůměrně."
+    },
     "toulavapipa::Fenek::SCHRÖDINGERS CAT": {
       "untappd_url": "https://untappd.com/b/fenek-craft-beer-schrodinger-s-cat-12/6382777",
       "untappd_name": "Schrödinger’s Cat 12",
@@ -5017,6 +5037,16 @@
       "query_used": "SCHRÖDINGERS CAT Fenek",
       "description_failed_at": "2026-11-11T20:12:45Z"
     },
+    "toulavapipa::Fenek::SIDE EFFECT": {
+      "untappd_url": "https://untappd.com/b/fenek-craft-beer-side-effect-15-deg/7705381",
+      "untappd_name": "Side Effect 15°",
+      "untappd_brewery": "Fenek Craft Beer",
+      "rating": 3.8,
+      "match_score": 1.0,
+      "matched_at": "2026-12-13T05:14:08Z",
+      "query_used": "SIDE EFFECT Fenek",
+      "description": "Svrchně kvašená NEIPA s jemně zakalenou barvou, ovocným chmelovým aroma a nízkou hořkostí, plnější tělo a jemný sladový základ. Hodnocení 3,80 na Untappd signalizuje nadprůměrné přijetí."
+    },
     "toulavapipa::Fenek::THIS FEELING!": {
       "untappd_url": "https://untappd.com/b/fenek-craft-beer-this-feeling-14-deg-west-coast-ipa/5909544",
       "untappd_name": "This Feeling 14° West Coast IPA",
@@ -5026,6 +5056,16 @@
       "matched_at": "2026-11-11T20:12:39Z",
       "query_used": "THIS FEELING! Fenek",
       "description": "West Coast IPA s výraznou chmelovou hořkostí, citrusovým a pryskyřičným aroma a suchým závěrem. Tělo je středně plné s vyšším stupněm, alkohol je patrný ale vyvážený. Hodnocení je průměrné."
+    },
+    "toulavapipa::Fenek::TMAVÝ LEŽÁK": {
+      "untappd_url": "https://untappd.com/b/fenek-craft-beer-tmavy-lezak-12-deg/6458763",
+      "untappd_name": "Tmavý Ležák 12°",
+      "untappd_brewery": "Fenek Craft Beer",
+      "rating": 3.6,
+      "match_score": 1.0,
+      "matched_at": "2026-12-13T05:13:55Z",
+      "query_used": "TMAVÝ LEŽÁK Fenek",
+      "description": "Tmavý ležák s tmavým sladem, jemnou chmelovou hořkostí a plnějším tělem, spodně kvašený s čistou chutí."
     },
     "toulavapipa::Fracek::Original ležák": {
       "untappd_url": "https://untappd.com/b/fracek-original-lezak-lager-11/5384122",
@@ -5687,6 +5727,16 @@
       "query_used": "CITRAVAZANZA Raven",
       "description": "Session NEIPA s nízkým obsahem alkoholu a plnější tělo díky jemnému kalu, intenzivní tropické a citrusové aroma po odrůdě Citra, nízká hořkost a hladký, šťavnatý závěr. Nadprůměrně hodnocené."
     },
+    "toulavapipa::Raven::COLD CHRISTMAS": {
+      "untappd_url": "https://untappd.com/b/pivovar-raven-cold-christmas/5606551",
+      "untappd_name": "Cold Christmas",
+      "untappd_brewery": "Pivovar Raven",
+      "rating": 3.86,
+      "match_score": 1.0,
+      "matched_at": "2026-12-13T05:13:59Z",
+      "query_used": "COLD CHRISTMAS Raven",
+      "description": "Nadprůměrně hodnocená IPA s výrazným chmelovým profilem, očekávej citrusová, tropická a pryskyřičná aroma, solidní hořkost a suchý, čistý závěr."
+    },
     "toulavapipa::Raven::Cascadelicous": {
       "untappd_url": "https://untappd.com/b/pivovar-raven-cascadelicious/6792361",
       "untappd_name": "Cascadelicious",
@@ -5706,6 +5756,16 @@
       "matched_at": "2026-10-22T17:58:53Z",
       "query_used": "Drifter Raven",
       "description": "APA s vyváženou sladkostí a mírnou hořkostí, aroma chmelu a lehké sladkosti, střední tělo a suchý závěr."
+    },
+    "toulavapipa::Raven::GRINCH SHAKE": {
+      "untappd_url": "https://untappd.com/b/pivovar-raven-grinch-shake/6497845",
+      "untappd_name": "Grinch Shake",
+      "untappd_brewery": "Pivovar Raven",
+      "rating": 3.5,
+      "match_score": 1.0,
+      "matched_at": "2026-12-13T05:14:04Z",
+      "query_used": "GRINCH SHAKE Raven",
+      "description": "Grinch Shake, Milkshake IPA ochucená, má husté, krémové tělo s intenzivní chmelovou sladkostí, aromatem tropických ovoce a jemnou vanilkovou notou, střední hořkost a hladkou, krémovou texturu, hodnocení 3,50."
     },
     "toulavapipa::Raven::Gunslinger": {
       "untappd_url": "https://untappd.com/b/pivovar-raven-gunslinger/1614466",
@@ -5816,6 +5876,16 @@
       "matched_at": "2026-08-29T20:45:38Z",
       "query_used": "Summer Galaxy Raven",
       "description": "Session IPA s nižším obsahem alkoholu a lehčím tělem, chmelená výhradně jednou odrůdou Galaxy – tropické ovoce, marakuya a citrusy v aroma, střední hořkost a osvěžující, suchý závěr. Hodnocení 3,64 naznačuje nadprůměrné přijetí."
+    },
+    "toulavapipa::Raven::TROPIC EDGE": {
+      "untappd_url": "https://untappd.com/b/pivovar-raven-tropic-edge/3495180",
+      "untappd_name": "Tropic Edge",
+      "untappd_brewery": "Pivovar Raven",
+      "rating": 3.67,
+      "match_score": 1.0,
+      "matched_at": "2026-12-13T05:14:09Z",
+      "query_used": "TROPIC EDGE Raven",
+      "description": "Americká pale ale s chmelovým aroma po tropickém ovoci, střední hořkostí a lehčím až středním tělem."
     },
     "toulavapipa::Raven::UNICORN MIL": {
       "untappd_url": "https://untappd.com/b/pivovar-raven-unicorn-milk/5247783",
@@ -7793,6 +7863,11 @@
       "last_tried_at": "2026-08-29T20:45:35Z",
       "reason": "no_candidates_above_threshold"
     },
+    "toulavapipa::Fenek::AUSTRALIAN HEFEWEISSBIER": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-13T05:14:04Z",
+      "reason": "no_candidates_above_threshold"
+    },
     "toulavapipa::Hřebec::MadCat": {
       "attempts": 1,
       "last_tried_at": "2026-08-29T17:03:01Z",
@@ -7946,6 +8021,11 @@
     "uzamastilu::Pioneer Beer::Hopline N.Zealand": {
       "attempts": 1,
       "last_tried_at": "2026-09-18T17:00:53Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "uzamastilu::Pioneer Beer::Prskavka NZ": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-13T05:14:19Z",
       "reason": "no_candidates_above_threshold"
     },
     "uzamastilu::Raven::Aurora Northern": {
