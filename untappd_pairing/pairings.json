@@ -969,6 +969,16 @@
       "query_used": "Kurtizána 13° Mordýř",
       "description": "Mango Ale od Pivovaru Mordýř je lehký pale ale s mírnou sladkostí a ovocným profilem, 5,5 % alkoholu. Hodnocení 3,5/5 na Untappd ho řadí mezi průměrné, ale osvěžující letní pivo."
     },
+    "ambasada::Mordýř, Dolní Ředice::Líný Čert": {
+      "untappd_url": "https://untappd.com/b/pivovar-mordyr-liny-cert-12/557097",
+      "untappd_name": "Líný čert 12",
+      "untappd_brewery": "Pivovar Mordýř",
+      "rating": 3.44,
+      "match_score": 1.0,
+      "matched_at": "2026-12-14T04:24:40Z",
+      "query_used": "Líný Čert 12° Mordýř",
+      "description": "Tmavý ležák s plnějším tělem a sladovým základem s tóny kávy a čokolády, jemnou chmelovou hořkostí a středně silným alkoholem."
+    },
     "ambasada::Mordýř, Dolní Ředice::Masopustní": {
       "untappd_url": "https://untappd.com/b/pivovar-mordyr-masopust/3687038",
       "untappd_name": "Masopust",
@@ -7956,6 +7966,11 @@
     "uzamastilu::Chroust::Grepwaka Grapefruit": {
       "attempts": 1,
       "last_tried_at": "2026-11-27T21:58:47Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "uzamastilu::Chroust::Hesoyam Cold": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-14T04:24:50Z",
       "reason": "no_candidates_above_threshold"
     },
     "uzamastilu::Hoppydog::Karelian Cold": {

@@ -3644,6 +3644,36 @@
         "reason": "no_candidates_above_threshold"
       }
     },
+    "ambasada::Mordýř, Dolní Ředice::Líný Čert": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Mordýř, Dolní Ředice",
+        "name": "Líný Čert",
+        "style": "Tmavý ležák",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-14T04:24:40Z",
+      "candidates": [
+        {
+          "name": "Líný čert 12",
+          "brewery": "Pivovar Mordýř",
+          "url": "/b/pivovar-mordyr-liny-cert-12/557097",
+          "rating": 3.44
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Líný Čert 12° Mordýř",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-mordyr-liny-cert-12/557097",
+        "score": 1.0
+      }
+    },
     "ambasada::Mordýř, Dolní Ředice::Mordýř": {
       "beer": {
         "source": "ambasada",
@@ -26400,6 +26430,39 @@
         },
         {
           "query": "Grepwaka Grapefruit",
+          "hits": []
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
+      }
+    },
+    "uzamastilu::Chroust::Hesoyam Cold": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Chroust",
+        "name": "Hesoyam Cold",
+        "style": "IPA",
+        "degree_plato": 14.0
+      },
+      "captured_at": "2026-12-14T04:24:50Z",
+      "candidates": [],
+      "attempts": [
+        {
+          "query": "Hesoyam Cold 14° Chroust",
+          "hits": []
+        },
+        {
+          "query": "Hesoyam Cold Chroust",
+          "hits": []
+        },
+        {
+          "query": "Hesoyam Cold 14°",
+          "hits": []
+        },
+        {
+          "query": "Hesoyam Cold",
           "hits": []
         }
       ],
