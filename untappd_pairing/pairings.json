@@ -1459,6 +1459,16 @@
       "query_used": "The Napper Sibeeria",
       "description": "Klasický český pilsner se sladovým základem, výraznou ale jemnou chmelovou hořkostí a čistým, suchým závěrem; vyšší alkoholu dodává plnější tělo a větší sílu."
     },
+    "ambasada::Sibeeria, Praha::The Regifter": {
+      "untappd_url": "https://untappd.com/b/sibeeria-brewery-the-regifter/7631320",
+      "untappd_name": "The Regifter",
+      "untappd_brewery": "Sibeeria Brewery",
+      "rating": 3.79,
+      "match_score": 1.0,
+      "matched_at": "2026-12-15T10:49:12Z",
+      "query_used": "The Regifter Sibeeria",
+      "description": "Svrchně kvašené session pivo s jemně zakaleným vzhledem, ovocným chmelovým aroma a nízkou hořkostí. Tělo je lehčí, plnost střední, v chuti převažují tropické a citrusové tóny s jemnou sladovou základnou."
+    },
     "ambasada::Sibeeria, Praha::The Sock Giver": {
       "untappd_url": "https://untappd.com/b/sibeeria-brewery-the-sock-giver/7616237",
       "untappd_name": "The Sock Giver",
@@ -1932,6 +1942,16 @@
       "matched_at": "2026-11-13T20:29:59Z",
       "query_used": "Plnotučná 12° Zlatá Kráva",
       "description": "Světlý ležák s 12° stupňovitostí a 4,5 % alkoholu: sladký, jemně chmelový chléb s vyváženou hořkostí, lehkým tělem a čistým, nezakaleným závěrem, hodnocený nadprůměrně."
+    },
+    "ambasada::Zlatá Kráva::Sv. Jana Nepomuckého": {
+      "untappd_url": "https://untappd.com/b/zlata-krava-12-sv-jana-nepomuckeho/3271784",
+      "untappd_name": "12 sv. Jana Nepomuckého",
+      "untappd_brewery": "Zlatá kráva",
+      "rating": 3.5,
+      "match_score": 1.0,
+      "matched_at": "2026-12-15T10:49:15Z",
+      "query_used": "Sv. Jana Nepomuckého 12° Zlatá Kráva",
+      "description": "Weizen s 12° stupňovitostí a 5 % alkoholu: sladová, jemně kvasná chuť s charakteristickou banánovou a hrozinkovou vůní, lehce kvasnou a hladkou texturou, bez výrazné hořkosti, středně plné těla."
     },
     "ambasada::Záhora, Kněžičky::08.BRUTIPA.I2": {
       "untappd_url": "https://untappd.com/b/pivovar-zahora-australia-brut-8-abi-i2/5559645",
@@ -7506,6 +7526,16 @@
       "query_used": "Farm 11° Zlatá Kráva",
       "description": "Klasická americká pale ale se sladovým základem, střední hořkostí a citrusovo-květinovým chmelovým aroma, středně plné tělo a vyvážený profil. Hodnocení na Untappd je průměrné."
     },
+    "uzamastilu::Zlatá Kráva::Plnotučná": {
+      "untappd_url": "https://untappd.com/b/zlata-krava-12-plnotucna/2974788",
+      "untappd_name": "12 Plnotučná",
+      "untappd_brewery": "Zlatá kráva",
+      "rating": 3.54,
+      "match_score": 1.0,
+      "matched_at": "2026-12-15T10:49:43Z",
+      "query_used": "Plnotučná 12° Zlatá Kráva",
+      "description": "Sladově bohatý ležák s plným tělem a jemnou chmelovou hořkostí, který nabízí vyváženou chuť s náznaky pečiva a kvasinkových tónů."
+    },
     "uzamastilu::Záhora::Curuba": {
       "untappd_url": "https://untappd.com/b/pivovar-zahora-curuba-sour/7019385",
       "untappd_name": "Curuba Sour",
@@ -7696,6 +7726,11 @@
     "ambasada::JungBerg, Hořice::Hasta la Vista": {
       "attempts": 2,
       "last_tried_at": "2026-09-01T20:52:12Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "ambasada::Klenot, HK::Hruška a Hřebíček": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-15T10:49:24Z",
       "reason": "no_candidates_above_threshold"
     },
     "ambasada::Maisel & Friends, Bayreuth, Bavorsko::13,7° Artbeer #8": {
@@ -7961,6 +7996,11 @@
     "uzamastilu::Brewnicorn::Predátor W.Coast": {
       "attempts": 1,
       "last_tried_at": "2026-09-24T21:21:57Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "uzamastilu::CZ Edition Fenek::Bonaventura": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-15T10:49:43Z",
       "reason": "no_candidates_above_threshold"
     },
     "uzamastilu::Chroust::Grepwaka Grapefruit": {

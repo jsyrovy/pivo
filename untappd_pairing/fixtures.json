@@ -2395,6 +2395,48 @@
         "score": 1.0
       }
     },
+    "ambasada::Klenot, HK::Hruška a Hřebíček": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Klenot, HK",
+        "name": "Hruška a Hřebíček",
+        "style": "Fruit sour ale",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-15T10:49:24Z",
+      "candidates": [
+        {
+          "name": "Vánoční IPA s hruškou a hřebíčkem",
+          "brewery": "Rodinný pivovar Rampušák",
+          "url": "/b/rodinny-pivovar-rampusak-vanocni-ipa-s-hruskou-a-hrebickem/5634158",
+          "rating": 3.48
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Hruška a Hřebíček 12° Klenot",
+          "hits": []
+        },
+        {
+          "query": "Hruška a Hřebíček Klenot",
+          "hits": []
+        },
+        {
+          "query": "Hruška a Hřebíček 12°",
+          "hits": []
+        },
+        {
+          "query": "Hruška a Hřebíček",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
+      }
+    },
     "ambasada::Klenot, Hradec Králové::Fleur de Lorien": {
       "beer": {
         "source": "ambasada",
@@ -5240,6 +5282,40 @@
         "score": 1.0
       }
     },
+    "ambasada::Sibeeria, Praha::The Regifter": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Sibeeria, Praha",
+        "name": "The Regifter",
+        "style": "Session NEIPA",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-15T10:49:12Z",
+      "candidates": [
+        {
+          "name": "The Regifter",
+          "brewery": "Sibeeria Brewery",
+          "url": "/b/sibeeria-brewery-the-regifter/7631320",
+          "rating": 3.79
+        }
+      ],
+      "attempts": [
+        {
+          "query": "The Regifter 12° Sibeeria",
+          "hits": []
+        },
+        {
+          "query": "The Regifter Sibeeria",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/sibeeria-brewery-the-regifter/7631320",
+        "score": 1.0
+      }
+    },
     "ambasada::Sibeeria, Praha::The Sock Giver": {
       "beer": {
         "source": "ambasada",
@@ -7050,6 +7126,36 @@
       ],
       "outcome": {
         "matched": "/b/zlata-krava-12-plnotucna/2974788",
+        "score": 1.0
+      }
+    },
+    "ambasada::Zlatá Kráva::Sv. Jana Nepomuckého": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Zlatá Kráva",
+        "name": "Sv. Jana Nepomuckého",
+        "style": "Weizen",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-15T10:49:15Z",
+      "candidates": [
+        {
+          "name": "12 sv. Jana Nepomuckého",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-12-sv-jana-nepomuckeho/3271784",
+          "rating": 3.5
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Sv. Jana Nepomuckého 12° Zlatá Kráva",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/zlata-krava-12-sv-jana-nepomuckeho/3271784",
         "score": 1.0
       }
     },
@@ -26364,6 +26470,80 @@
         "score": 1.0
       }
     },
+    "uzamastilu::CZ Edition Fenek::Bonaventura": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "CZ Edition Fenek",
+        "name": "Bonaventura",
+        "style": "Session IPA",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-15T10:49:43Z",
+      "candidates": [
+        {
+          "name": "Bonaventura CZ Edition",
+          "brewery": "Fenek Craft Beer",
+          "url": "/b/fenek-craft-beer-bonaventura-cz-edition/7659130",
+          "rating": null
+        },
+        {
+          "name": "Bonaventura 11",
+          "brewery": "Fenek Craft Beer",
+          "url": "/b/fenek-craft-beer-bonaventura-11/6212789",
+          "rating": 3.49
+        },
+        {
+          "name": "Bonaventura Brown Ale",
+          "brewery": "Landhaus Brauerei Borchert",
+          "url": "/b/landhaus-brauerei-borchert-bonaventura-brown-ale/1544179",
+          "rating": 3.29
+        },
+        {
+          "name": "Bonaventura",
+          "brewery": "Birrificio Dei Bardi",
+          "url": "/b/birrificio-dei-bardi-bonaventura/2773809",
+          "rating": 3.6
+        },
+        {
+          "name": "La Grappa 903 Barrique",
+          "brewery": "Bonaventura Maschio",
+          "url": "/b/distillaria-bunaventura-maschio-la-grappa-903-barrique/6614678",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Bonaventura 11° CZ Edition Fenek",
+          "hits": []
+        },
+        {
+          "query": "Bonaventura CZ Edition Fenek",
+          "hits": [
+            0
+          ]
+        },
+        {
+          "query": "Bonaventura 11°",
+          "hits": [
+            1
+          ]
+        },
+        {
+          "query": "Bonaventura",
+          "hits": [
+            2,
+            1,
+            3,
+            0,
+            4
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
+      }
+    },
     "uzamastilu::Chroust::Age of Krush": {
       "beer": {
         "source": "uzamastilu",
@@ -32682,6 +32862,50 @@
       ],
       "outcome": {
         "matched": "/b/zlata-krava-11-farm-apa/2984687",
+        "score": 1.0
+      }
+    },
+    "uzamastilu::Zlatá Kráva::Plnotučná": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Zlatá Kráva",
+        "name": "Plnotučná",
+        "style": "Ležák",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-15T10:49:43Z",
+      "candidates": [
+        {
+          "name": "12 Plnotučná",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-12-plnotucna/2974788",
+          "rating": 3.54
+        },
+        {
+          "name": "12 Strakatá Plnotučná",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-12-strakata-plnotucna/6447018",
+          "rating": 3.52
+        },
+        {
+          "name": "12 Plnotučná zelený chmel",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-12-plnotucna-zeleny-chmel/3508214",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Plnotučná 12° Zlatá Kráva",
+          "hits": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/zlata-krava-12-plnotucna/2974788",
         "score": 1.0
       }
     },
