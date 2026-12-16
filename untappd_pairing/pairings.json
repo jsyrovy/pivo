@@ -4571,6 +4571,16 @@
       "query_used": "<llm>",
       "description": "Sváteční ležák světiý s bohatou sladkostí, jemnou chmelovou hořkostí a střední plností těla, kde 13° stupňovitost zajišťuje výraznější chuťovou sílu než běžný ležák."
     },
+    "beerstreet::Zlatá kráva::Plnotučná": {
+      "untappd_url": "https://untappd.com/b/zlata-krava-12-plnotucna/2974788",
+      "untappd_name": "12 Plnotučná",
+      "untappd_brewery": "Zlatá kráva",
+      "rating": 3.54,
+      "match_score": 1.0,
+      "matched_at": "2026-12-16T06:33:42Z",
+      "query_used": "Plnotučná 12° Zlatá kráva",
+      "description": "Klasický světlý ležák: sladový základ, jemná chmelová hořkost a lehčí tělo, spodně kvašený a čistý v chuti."
+    },
     "beerstreet::Záhora::American Pale Lager": {
       "untappd_url": "https://untappd.com/b/pivovar-zahora-american-pale-lager-10-apl-r1/3060264",
       "untappd_name": "American Pale Lager /// 10.APL.R1",

@@ -18511,6 +18511,50 @@
         "source": "llm"
       }
     },
+    "beerstreet::Zlatá kráva::Plnotučná": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Zlatá kráva",
+        "name": "Plnotučná",
+        "style": "Ležák světiý",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-16T06:33:42Z",
+      "candidates": [
+        {
+          "name": "12 Plnotučná",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-12-plnotucna/2974788",
+          "rating": 3.54
+        },
+        {
+          "name": "12 Strakatá Plnotučná",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-12-strakata-plnotucna/6447018",
+          "rating": 3.52
+        },
+        {
+          "name": "12 Plnotučná zelený chmel",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-12-plnotucna-zeleny-chmel/3508214",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Plnotučná 12° Zlatá kráva",
+          "hits": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/zlata-krava-12-plnotucna/2974788",
+        "score": 1.0
+      }
+    },
     "beerstreet::Záhora::American Pale Lager": {
       "beer": {
         "source": "beerstreet",
