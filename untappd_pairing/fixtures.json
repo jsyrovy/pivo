@@ -9888,6 +9888,40 @@
         "reason": "no_candidates_above_threshold"
       }
     },
+    "beerstreet::Haksna::Step by step": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Haksna",
+        "name": "Step by step",
+        "style": "American pale ale",
+        "degree_plato": 10.0
+      },
+      "captured_at": "2026-12-16T21:44:32Z",
+      "candidates": [
+        {
+          "name": "Step By Step",
+          "brewery": "Haksna Brewery",
+          "url": "/b/haksna-brewery-step-by-step/6853283",
+          "rating": 3.68
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Step by step 10° Haksna",
+          "hits": []
+        },
+        {
+          "query": "Step by step Haksna",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/haksna-brewery-step-by-step/6853283",
+        "score": 1.0
+      }
+    },
     "beerstreet::Hauskrecht::Brněnská": {
       "beer": {
         "source": "beerstreet",
@@ -10663,6 +10697,64 @@
       "outcome": {
         "matched": "/b/pivovar-hoppydog-vojta-11/4841834",
         "source": "llm"
+      }
+    },
+    "beerstreet::Hřebec::Hřebec": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Hřebec",
+        "name": "Hřebec",
+        "style": "Ležák světlý",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-16T21:44:30Z",
+      "candidates": [
+        {
+          "name": "11° Ležák",
+          "brewery": "Pivovar Hřebec",
+          "url": "/b/pivovar-hrebec-11-deg-lezak/6340661",
+          "rating": 3.61
+        },
+        {
+          "name": "11° American Pale Ale",
+          "brewery": "Pivovar Hřebec",
+          "url": "/b/pivovar-hrebec-11-deg-american-pale-ale/6340678",
+          "rating": 3.5
+        },
+        {
+          "name": "11° Ležák Polotmavý",
+          "brewery": "Pivovar Hřebec",
+          "url": "/b/pivovar-hrebec-11-deg-lezak-polotmavy/6340675",
+          "rating": 3.34
+        },
+        {
+          "name": "11° New Zealand Pale Ale",
+          "brewery": "Pivovar Hřebec",
+          "url": "/b/pivovar-hrebec-11-deg-new-zealand-pale-ale/6850395",
+          "rating": 3.57
+        },
+        {
+          "name": "11° Svatováclavský žitný ležák ",
+          "brewery": "Pivovar Hřebec",
+          "url": "/b/pivovar-hrebec-11-deg-svatovaclavsky-zitny-lezak/6856415",
+          "rating": 3.59
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Hřebec 11° Hřebec",
+          "hits": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-hrebec-11-deg-lezak/6340661",
+        "score": 0.0
       }
     },
     "beerstreet::Hřebec::Ležák světlý": {
@@ -12583,6 +12675,39 @@
       "outcome": {
         "matched": "/b/pivovar-louka-fresh-breakfast-001/5368521",
         "score": 1.0
+      }
+    },
+    "beerstreet::Louka::Fresh breakfast #7": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Louka",
+        "name": "Fresh breakfast #7",
+        "style": "Sour - papaya + hruška + mirabelka",
+        "degree_plato": 13.0
+      },
+      "captured_at": "2026-12-16T21:44:46Z",
+      "candidates": [],
+      "attempts": [
+        {
+          "query": "Fresh breakfast #7 13° Louka",
+          "hits": []
+        },
+        {
+          "query": "Fresh breakfast #7 Louka",
+          "hits": []
+        },
+        {
+          "query": "Fresh breakfast #7 13°",
+          "hits": []
+        },
+        {
+          "query": "Fresh breakfast #7",
+          "hits": []
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
       }
     },
     "beerstreet::Louka::Freshbreakfast #001 - meruňka + mango + maracuja": {
@@ -15851,6 +15976,36 @@
         "score": 1.0
       }
     },
+    "beerstreet::Pivečka::Vánoční": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Pivečka",
+        "name": "Vánoční",
+        "style": "Cold IPA",
+        "degree_plato": 13.0
+      },
+      "captured_at": "2026-12-16T21:44:35Z",
+      "candidates": [
+        {
+          "name": "13° Vánoční Cold IPA",
+          "brewery": "Pivovar Pivečka",
+          "url": "/b/pivovar-pivecka-13-deg-vanocni-cold-ipa/6536354",
+          "rating": 3.71
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Vánoční 13° Pivečka",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-pivecka-13-deg-vanocni-cold-ipa/6536354",
+        "score": 1.0
+      }
+    },
     "beerstreet::Pivovar Pivečka::Pivečka": {
       "beer": {
         "source": "beerstreet",
@@ -16569,6 +16724,40 @@
       "outcome": {
         "matched": "/b/spaten-franziskaner-lowenbrau-gruppe-spaten-munchner-hell-premium-lager/1633",
         "source": "llm"
+      }
+    },
+    "beerstreet::Sqbru::Traffic jam": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Sqbru",
+        "name": "Traffic jam",
+        "style": "Hazy ale",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-16T21:44:38Z",
+      "candidates": [
+        {
+          "name": "Traffic Jam",
+          "brewery": "SQBRU [skjuːbru]",
+          "url": "/b/sqbru-skju-bru-traffic-jam/6911437",
+          "rating": 3.57
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Traffic jam 12° Sqbru",
+          "hits": []
+        },
+        {
+          "query": "Traffic jam Sqbru",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/sqbru-skju-bru-traffic-jam/6911437",
+        "score": 1.0
       }
     },
     "beerstreet::Stadioner::Indianhead": {
@@ -29964,6 +30153,47 @@
       "outcome": {
         "matched": "/b/nachmelena-opice-west-coast-ipa-15-vol-vi/5885245",
         "score": 0.9333
+      }
+    },
+    "uzamastilu::Nomu::Brook": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Nomu",
+        "name": "Brook",
+        "style": "West coast IPA",
+        "degree_plato": 14.0
+      },
+      "captured_at": "2026-12-16T21:44:54Z",
+      "candidates": [
+        {
+          "name": "brook",
+          "brewery": "nomu brew co.",
+          "url": "/b/nomu-brew-co-brook/7714291",
+          "rating": 3.91
+        },
+        {
+          "name": "Brook Road Stout",
+          "brewery": "Fearless Nomad Brewing",
+          "url": "/b/fearless-nomad-brewing-brook-road-stout/4079901",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Brook 14° Nomu",
+          "hits": []
+        },
+        {
+          "query": "Brook Nomu",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/nomu-brew-co-brook/7714291",
+        "score": 1.0
       }
     },
     "uzamastilu::Nozib::KAMØN#2 W.Coast": {

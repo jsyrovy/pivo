@@ -2650,6 +2650,16 @@
       "matched_at": "2026-04-28T20:13:51Z",
       "query_used": "Citra Session Haksna"
     },
+    "beerstreet::Haksna::Step by step": {
+      "untappd_url": "https://untappd.com/b/haksna-brewery-step-by-step/6853283",
+      "untappd_name": "Step By Step",
+      "untappd_brewery": "Haksna Brewery",
+      "rating": 3.68,
+      "match_score": 1.0,
+      "matched_at": "2026-12-16T21:44:32Z",
+      "query_used": "Step by step Haksna",
+      "description": "Svrchně kvašené pivo s chmelovým aroma, jemnou sladovou sladkostí a střední hořkostí, lehčí tělo a osvěžující charakter."
+    },
     "beerstreet::Hauskrecht::Hauskrecht": {
       "untappd_url": "https://untappd.com/b/brnenska-pivovarnicka-spolecnost-hauskrecht-brnenska-12/924325",
       "untappd_name": "Hauskrecht Brněnská 12",
@@ -2726,6 +2736,16 @@
       "match_score": 1.0,
       "matched_at": "2026-04-30T20:07:48Z",
       "query_used": "American Pale Ale Hřebec"
+    },
+    "beerstreet::Hřebec::Hřebec": {
+      "untappd_url": "https://untappd.com/b/pivovar-hrebec-11-deg-lezak/6340661",
+      "untappd_name": "11° Ležák",
+      "untappd_brewery": "Pivovar Hřebec",
+      "rating": 3.61,
+      "match_score": 0.0,
+      "matched_at": "2026-12-16T21:44:30Z",
+      "query_used": "Hřebec 11° Hřebec",
+      "description": "Klasický světlý ležák: sladový základ, jemná chmelová hořkost a lehčí tělo, spodně kvašený a čistý v chuti."
     },
     "beerstreet::Hřebec::Ležák světlý": {
       "untappd_url": "https://untappd.com/b/pivovar-hrebec-11deg-lezak/6340661",
@@ -3921,6 +3941,16 @@
       "query_used": "Rousínovská 11° Pivečka",
       "description_failed_at": "2026-10-25T17:04:56Z"
     },
+    "beerstreet::Pivečka::Vánoční": {
+      "untappd_url": "https://untappd.com/b/pivovar-pivecka-13-deg-vanocni-cold-ipa/6536354",
+      "untappd_name": "13° Vánoční Cold IPA",
+      "untappd_brewery": "Pivovar Pivečka",
+      "rating": 3.71,
+      "match_score": 1.0,
+      "matched_at": "2026-12-16T21:44:35Z",
+      "query_used": "Vánoční 13° Pivečka",
+      "description": "Cold IPA s vysokou stupňovitostí a 5,5 % alkoholu přináší jasnou, suchou chuť s výraznou hořkostí chmelu, citrusovými a tropickými fruity a lehkým, krémovým tělem."
+    },
     "beerstreet::Pivovar Pivečka::Pivečka": {
       "untappd_url": "https://untappd.com/b/pivovar-pivecka-bohemka-11-deg/1257128",
       "untappd_name": "Bohemka 11°",
@@ -4069,6 +4099,16 @@
       "match_score": 1.0,
       "matched_at": "2026-04-18T19:39:20Z",
       "query_used": "Sůl12 - Chilliout Sqbru"
+    },
+    "beerstreet::Sqbru::Traffic jam": {
+      "untappd_url": "https://untappd.com/b/sqbru-skju-bru-traffic-jam/6911437",
+      "untappd_name": "Traffic Jam",
+      "untappd_brewery": "SQBRU [skjuːbru]",
+      "rating": 3.57,
+      "match_score": 1.0,
+      "matched_at": "2026-12-16T21:44:38Z",
+      "query_used": "Traffic jam Sqbru",
+      "description": "Hazy IPA s výrazným mlžným vzhledem, sladkým ovocným aroma a nízkou hořkostí. Plné tělo s hladkou texturou a nízkou carbonizací."
     },
     "beerstreet::Sqbru::Vidle": {
       "untappd_url": "https://untappd.com/b/sqbru-skju-bru-vidle/6607626",
@@ -6956,6 +6996,16 @@
       "query_used": "West Coast Ipa Vol.VI 15° Nachmelená Opice",
       "description": "Silně chmelená hořká IPA s citrusovým a pryskyřičným aroma, plnějším tělem a suchým, hořkým závěrem."
     },
+    "uzamastilu::Nomu::Brook": {
+      "untappd_url": "https://untappd.com/b/nomu-brew-co-brook/7714291",
+      "untappd_name": "brook",
+      "untappd_brewery": "nomu brew co.",
+      "rating": 3.91,
+      "match_score": 1.0,
+      "matched_at": "2026-12-16T21:44:54Z",
+      "query_used": "Brook Nomu",
+      "description": "Silně chmelená západní IPA s výraznou hořkostí, citrusovým a pryskyřičným aroma a suchým závěrem. Vysoká stupňovitost a nadprůměrné hodnocení nasvědčují plné chuti a síle."
+    },
     "uzamastilu::Nozib::KAMØN#2 W.Coast": {
       "untappd_url": "https://untappd.com/b/nozib-special-brews-kamon-2-west-coast-ipa-nectaron-breeze/6845776",
       "untappd_name": "KAMØN #2 West Coast IPA Nectaron + Breeze",
@@ -7816,6 +7866,11 @@
     "beerstreet::Kynšperský zajíc::Summer Ale": {
       "attempts": 1,
       "last_tried_at": "2026-05-30T17:14:51Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "beerstreet::Louka::Fresh breakfast #7": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-16T21:44:46Z",
       "reason": "no_candidates_above_threshold"
     },
     "beerstreet::Louka::Martin - chmel Kazbek": {
