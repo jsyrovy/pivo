@@ -4351,6 +4351,16 @@
       "query_used": "Punk Twinberg",
       "description": "Klasická anglická session ale: lehce chmelově hořká, s příjemným sladovým základem a suchým závěrem. Lehké tělo a nízká alkoholová síla z ní dělají osvěžující a pitelnou volbu."
     },
+    "beerstreet::Twinberg::Živa": {
+      "untappd_url": "https://untappd.com/b/twinberg-ziva-12-deg/5542392",
+      "untappd_name": "Živa 12°",
+      "untappd_brewery": "Twinberg",
+      "rating": 3.54,
+      "match_score": 1.0,
+      "matched_at": "2026-12-17T22:48:54Z",
+      "query_used": "Živa 12° Twinberg",
+      "description": "Ležák světiý s 12° stupňovitostí a 5,1 % alkoholu: sladký, jemně chmelový chmel s vyváženou hořkostí, středně plné tělo a čistý, lehce nasládlý závěr, hodnoceno nadprůměrně."
+    },
     "beerstreet::U Vojtěchů::Artur": {
       "untappd_url": "https://untappd.com/b/pivovar-u-vojtechu-artur/6303126",
       "untappd_name": "Artur",

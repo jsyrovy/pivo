@@ -17510,6 +17510,36 @@
         "score": 1.0
       }
     },
+    "beerstreet::Twinberg::Živa": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Twinberg",
+        "name": "Živa",
+        "style": "Ležák světiý",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-17T22:48:54Z",
+      "candidates": [
+        {
+          "name": "Živa 12°",
+          "brewery": "Twinberg",
+          "url": "/b/twinberg-ziva-12-deg/5542392",
+          "rating": 3.54
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Živa 12° Twinberg",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/twinberg-ziva-12-deg/5542392",
+        "score": 1.0
+      }
+    },
     "beerstreet::U Vojtěchů::Podlipák": {
       "beer": {
         "source": "beerstreet",
