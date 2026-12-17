@@ -6676,6 +6676,16 @@
       "query_used": "Ležák 11° Hřebec",
       "description": "Klasický český ležák: sladový základ s jemnou chmelovou hořkostí, středně plné tělo a čistá, vyvážená chuť typická pro spodně kvašené pivo."
     },
+    "uzamastilu::Hřebec::Ležák ŽPČ": {
+      "untappd_url": "https://untappd.com/b/pivovar-hrebec-12-deg-lezak-zpc/7731213",
+      "untappd_name": "12° Ležák (ŽPČ)",
+      "untappd_brewery": "Pivovar Hřebec",
+      "rating": null,
+      "match_score": 1.0,
+      "matched_at": "2026-12-17T18:26:44Z",
+      "query_used": "Ležák ŽPČ 12° Hřebec",
+      "description": "Klasický český ležák: sladová sladovnost, jemná chmelová hořkost a středně plné tělo, spodně kvašený a čistý v chuti."
+    },
     "uzamastilu::Jungberg::Lucipa": {
       "untappd_url": "https://untappd.com/b/pivovar-jungberg-lucipa/2199010",
       "untappd_name": "Lucipa",
@@ -7506,6 +7516,16 @@
       "query_used": "Beach Club Vik",
       "description": "Pale ale s mírnou sladkostí a jemnou chmelovou hořkostí, lehkým tělem a ovocným aroma, typickým pro anglický pale ale."
     },
+    "uzamastilu::Vik::Pils with Benefits": {
+      "untappd_url": "https://untappd.com/b/pivovar-vik-pils-with-benefits-west-coast-pilsner-vik-and-piro/7628316",
+      "untappd_name": "PILS WITH BENEFITS / West Coast Pilsner Vik & PIRO",
+      "untappd_brewery": "Pivovar Vik",
+      "rating": 3.95,
+      "match_score": 1.0,
+      "matched_at": "2026-12-17T18:26:49Z",
+      "query_used": "Pils with Benefits Vik",
+      "description": "Světlý ležák inspirovaný západní IPA: sladový základ, výrazná chmelová hořkost, citrusové a pryskyřičné aroma, lehčí tělo a suchý, osvěžující závěr. Nadprůměrně hodnocené."
+    },
     "uzamastilu::Volt::Ampér": {
       "untappd_url": "https://untappd.com/b/pivovar-volt-amper-agnus/5209185",
       "untappd_name": "Ampér 11°",
@@ -7585,6 +7605,16 @@
       "matched_at": "2026-09-10T22:22:48Z",
       "query_used": "Farm 11° Zlatá Kráva",
       "description": "Klasická americká pale ale se sladovým základem, střední hořkostí a citrusovo-květinovým chmelovým aroma, středně plné tělo a vyvážený profil. Hodnocení na Untappd je průměrné."
+    },
+    "uzamastilu::Zlatá Kráva::Juicy Pamela": {
+      "untappd_url": "https://untappd.com/b/zlata-krava-13-juicy-pamela/7667853",
+      "untappd_name": "13 Juicy Pamela",
+      "untappd_brewery": "Zlatá kráva",
+      "rating": 3.84,
+      "match_score": 1.0,
+      "matched_at": "2026-12-17T18:26:41Z",
+      "query_used": "Juicy Pamela 13° Zlatá Kráva",
+      "description": "Výrazně chmelená NEIPA s hustou, mléčnou pěnou a neprůhlednou zlatavou barvou. Aroma i chutě dominují šťavnatými citrusovými plody, tropickým ovocem a jemnou mandarinkou, podpořené subtilním nádechem mandle. Plné, šťavnaté tělo s nízkou hořkostí a hladkým, téměř olejovitým ústním pocitem. POUZE díky hodnocení nad 3,80…"
     },
     "uzamastilu::Zlatá Kráva::Plnotučná": {
       "untappd_url": "https://untappd.com/b/zlata-krava-12-plnotucna/2974788",

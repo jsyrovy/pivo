@@ -28238,6 +28238,36 @@
         "score": 1.0
       }
     },
+    "uzamastilu::Hřebec::Ležák ŽPČ": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Hřebec",
+        "name": "Ležák ŽPČ",
+        "style": "",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-17T18:26:44Z",
+      "candidates": [
+        {
+          "name": "12° Ležák (ŽPČ)",
+          "brewery": "Pivovar Hřebec",
+          "url": "/b/pivovar-hrebec-12-deg-lezak-zpc/7731213",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Ležák ŽPČ 12° Hřebec",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-hrebec-12-deg-lezak-zpc/7731213",
+        "score": 1.0
+      }
+    },
     "uzamastilu::Jungberg::Lotus SH": {
       "beer": {
         "source": "uzamastilu",
@@ -32733,6 +32763,40 @@
         "score": 1.0
       }
     },
+    "uzamastilu::Vik::Pils with Benefits": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Vik",
+        "name": "Pils with Benefits",
+        "style": "West coast pilsner",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-17T18:26:49Z",
+      "candidates": [
+        {
+          "name": "PILS WITH BENEFITS / West Coast Pilsner Vik & PIRO",
+          "brewery": "Pivovar Vik",
+          "url": "/b/pivovar-vik-pils-with-benefits-west-coast-pilsner-vik-and-piro/7628316",
+          "rating": 3.95
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Pils with Benefits 12° Vik",
+          "hits": []
+        },
+        {
+          "query": "Pils with Benefits Vik",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-vik-pils-with-benefits-west-coast-pilsner-vik-and-piro/7628316",
+        "score": 1.0
+      }
+    },
     "uzamastilu::Volt::Ampér": {
       "beer": {
         "source": "uzamastilu",
@@ -33136,6 +33200,36 @@
       ],
       "outcome": {
         "matched": "/b/zlata-krava-11-farm-apa/2984687",
+        "score": 1.0
+      }
+    },
+    "uzamastilu::Zlatá Kráva::Juicy Pamela": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Zlatá Kráva",
+        "name": "Juicy Pamela",
+        "style": "NEIPA",
+        "degree_plato": 13.0
+      },
+      "captured_at": "2026-12-17T18:26:41Z",
+      "candidates": [
+        {
+          "name": "13 Juicy Pamela",
+          "brewery": "Zlatá kráva",
+          "url": "/b/zlata-krava-13-juicy-pamela/7667853",
+          "rating": 3.84
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Juicy Pamela 13° Zlatá Kráva",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/zlata-krava-13-juicy-pamela/7667853",
         "score": 1.0
       }
     },
