@@ -578,6 +578,40 @@
         "score": 1.0
       }
     },
+    "ambasada::Blud, Olomouc, Black Currant, Raspberry::Nebuď Kyselej": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Blud, Olomouc, Black Currant, Raspberry",
+        "name": "Nebuď Kyselej",
+        "style": "Blackberry sour ale",
+        "degree_plato": 13.0
+      },
+      "captured_at": "2026-12-18T18:07:26Z",
+      "candidates": [
+        {
+          "name": "Nebuď Kyselej",
+          "brewery": "BLUD",
+          "url": "/b/blud-nebud-kyselej/7693701",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Nebuď Kyselej 13° Blud",
+          "hits": []
+        },
+        {
+          "query": "Nebuď Kyselej Blud",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/blud-nebud-kyselej/7693701",
+        "score": 1.0
+      }
+    },
     "ambasada::Blud, Olomouc::EjPíEj": {
       "beer": {
         "source": "ambasada",
@@ -3533,6 +3567,36 @@
       "outcome": {
         "matched": null,
         "reason": "no_candidates_above_threshold"
+      }
+    },
+    "ambasada::Mordýř, Dolní Ředice::Ježibaba": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Mordýř, Dolní Ředice",
+        "name": "Ježibaba",
+        "style": "NEIPA",
+        "degree_plato": 14.0
+      },
+      "captured_at": "2026-12-18T18:07:29Z",
+      "candidates": [
+        {
+          "name": "Ježibaba",
+          "brewery": "Pivovar Mordýř",
+          "url": "/b/pivovar-mordyr-jezibaba/2811246",
+          "rating": 3.55
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Ježibaba 14° Mordýř",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-mordyr-jezibaba/2811246",
+        "score": 1.0
       }
     },
     "ambasada::Mordýř, Dolní Ředice::Krush Ale": {
@@ -32824,6 +32888,40 @@
       ],
       "outcome": {
         "matched": "/b/pivovar-vik-pils-with-benefits-west-coast-pilsner-vik-and-piro/7628316",
+        "score": 1.0
+      }
+    },
+    "uzamastilu::Vik::Southern Hemisphere Pacific": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Vik",
+        "name": "Southern Hemisphere Pacific",
+        "style": "IPA",
+        "degree_plato": 15.0
+      },
+      "captured_at": "2026-12-18T18:07:31Z",
+      "candidates": [
+        {
+          "name": "SOUTHERN HEMISPHERE / Pacific IPA",
+          "brewery": "Pivovar Vik",
+          "url": "/b/pivovar-vik-southern-hemisphere-pacific-ipa/7628324",
+          "rating": 3.87
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Southern Hemisphere Pacific 15° Vik",
+          "hits": []
+        },
+        {
+          "query": "Southern Hemisphere Pacific Vik",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-vik-southern-hemisphere-pacific-ipa/7628324",
         "score": 1.0
       }
     },

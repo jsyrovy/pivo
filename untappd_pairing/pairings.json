@@ -135,6 +135,16 @@
       "matched_at": "2026-05-27T17:24:06Z",
       "query_used": "Buzz Bevog"
     },
+    "ambasada::Blud, Olomouc, Black Currant, Raspberry::Nebuď Kyselej": {
+      "untappd_url": "https://untappd.com/b/blud-nebud-kyselej/7693701",
+      "untappd_name": "Nebuď Kyselej",
+      "untappd_brewery": "BLUD",
+      "rating": null,
+      "match_score": 1.0,
+      "matched_at": "2026-12-18T18:07:26Z",
+      "query_used": "Nebuď Kyselej Blud",
+      "description": "Blackberry sour ale: Kyselé pivní styl s černým ostruhovým ovocem, které přináší sladko-kyselé aroma a jemnou hořkost, vysoce plné tělo díky 13° stupňovitosti a 5,4% alkoholu, bez opakování názvu pivovaru nebo stylu."
+    },
     "ambasada::Blud, Olomouc::EjPíEj": {
       "untappd_url": "https://untappd.com/b/blud-ejpiej/6690566",
       "untappd_name": "EjPíEj",
@@ -948,6 +958,16 @@
       "matched_at": "2026-10-07T19:16:24Z",
       "query_used": "Blizard Mordýř",
       "description": "Zimní světlý ale s lehce vyšší plností díky 12° stupňovitosti a 5,1 % alkoholu – sladový základ s jemnou chmelovou hořkostí a čistým, osvěžujícím profilem typickým pro svrchně kvašená světlá piva. Hodnocení 3,53 naznačuje průměrné přijetí komunitou."
+    },
+    "ambasada::Mordýř, Dolní Ředice::Ježibaba": {
+      "untappd_url": "https://untappd.com/b/pivovar-mordyr-jezibaba/2811246",
+      "untappd_name": "Ježibaba",
+      "untappd_brewery": "Pivovar Mordýř",
+      "rating": 3.55,
+      "match_score": 1.0,
+      "matched_at": "2026-12-18T18:07:29Z",
+      "query_used": "Ježibaba 14° Mordýř",
+      "description": "Svrchně kvašená NEIPA s jemně zakalenou barvou, ovocným chmelovým aroma a nízkou hořkostí. Vyšší stupňovitost a 6,3 % alkoholu dodávají plnější tělo a jemnou sladovou sladost v pozadí."
     },
     "ambasada::Mordýř, Dolní Ředice::Krush Ale": {
       "untappd_url": "https://untappd.com/b/pivovar-mordyr-krush-smash-ale/6644094",
@@ -7535,6 +7555,16 @@
       "matched_at": "2026-12-17T18:26:49Z",
       "query_used": "Pils with Benefits Vik",
       "description": "Světlý ležák inspirovaný západní IPA: sladový základ, výrazná chmelová hořkost, citrusové a pryskyřičné aroma, lehčí tělo a suchý, osvěžující závěr. Nadprůměrně hodnocené."
+    },
+    "uzamastilu::Vik::Southern Hemisphere Pacific": {
+      "untappd_url": "https://untappd.com/b/pivovar-vik-southern-hemisphere-pacific-ipa/7628324",
+      "untappd_name": "SOUTHERN HEMISPHERE / Pacific IPA",
+      "untappd_brewery": "Pivovar Vik",
+      "rating": 3.87,
+      "match_score": 1.0,
+      "matched_at": "2026-12-18T18:07:31Z",
+      "query_used": "Southern Hemisphere Pacific Vik",
+      "description": "Silně chmelená IPA s výraznou hořkostí a citrusovým, tropickým aroma. Plné tělo a vysoká síla z 15° stupňovitosti. 3.87."
     },
     "uzamastilu::Volt::Ampér": {
       "untappd_url": "https://untappd.com/b/pivovar-volt-amper-agnus/5209185",
