@@ -1459,6 +1459,16 @@
       "query_used": "Radiant Noise Sibeeria",
       "description": "Svěží new englandská IPA s hustou pěnou a výrazným chmelovým aroma po citrusových plodech a tropickém ovoci, jemně zakulacená díky 17° stupňovitosti a 6,8 % alkoholu, s plným tělem a vyváženou hořkostí."
     },
+    "ambasada::Sibeeria, Praha::The Candle Keeper": {
+      "untappd_url": "https://untappd.com/b/sibeeria-brewery-the-candle-keeper/7616178",
+      "untappd_name": "The Candle Keeper",
+      "untappd_brewery": "Sibeeria Brewery",
+      "rating": 3.81,
+      "match_score": 1.0,
+      "matched_at": "2026-12-18T21:59:14Z",
+      "query_used": "The Candle Keeper Sibeeria",
+      "description": "Nadprůměrně hodnocené pastry sour ale s vysokou výtažkou a 6,8 % alkoholu, nabízející husté, sladké tělo a výraznou kyselost; černý rybíz přináší ovocnou kyselinku a temné bobulové tóny, datle karamelovou sladkost a vanilka jemnou krémovost."
+    },
     "ambasada::Sibeeria, Praha::The Disappearer": {
       "untappd_url": "https://untappd.com/b/sibeeria-brewery-the-disappearer/7616068",
       "untappd_name": "The Disappearer",
@@ -6875,6 +6885,16 @@
       "matched_at": "2026-08-18T17:31:57Z",
       "query_used": "Aurora Cold Mazák",
       "description": "Aurora Cold IPA je silně chmelená, aromatická IPA s citrusovými a tropickými tóny, suchým závěrem a lehkou až střední plností díky vyššímu stupňování, přesto osvěžující a dobře pitelné. POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE POUZE P…"
+    },
+    "uzamastilu::Mazák::Cryo Cascade": {
+      "untappd_url": "https://untappd.com/b/pivovar-mazak-cryo-cascade-12/7730047",
+      "untappd_name": "Cryo Cascade 12",
+      "untappd_brewery": "Pivovar Mazák",
+      "rating": null,
+      "match_score": 1.0,
+      "matched_at": "2026-12-18T21:59:17Z",
+      "query_used": "Cryo Cascade 12° Mazák",
+      "description": "Silně chmelená APA s výraznou hořkostí a citrusovým, květovým aroma. Plnější tělo a vyšší síla díky 12° stupňovitosti dávají chuti větší hloubku a trvanlivost."
     },
     "uzamastilu::Mazák::Cryo Elani": {
       "untappd_url": "https://untappd.com/b/pivovar-mazak-cryo-elani-12/6913197",

@@ -5271,6 +5271,40 @@
         "score": 1.0
       }
     },
+    "ambasada::Sibeeria, Praha::The Candle Keeper": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Sibeeria, Praha",
+        "name": "The Candle Keeper",
+        "style": "Pastry sour ale w/ blackcurrant, dates & vanilla",
+        "degree_plato": 19.0
+      },
+      "captured_at": "2026-12-18T21:59:14Z",
+      "candidates": [
+        {
+          "name": "The Candle Keeper",
+          "brewery": "Sibeeria Brewery",
+          "url": "/b/sibeeria-brewery-the-candle-keeper/7616178",
+          "rating": 3.81
+        }
+      ],
+      "attempts": [
+        {
+          "query": "The Candle Keeper 19° Sibeeria",
+          "hits": []
+        },
+        {
+          "query": "The Candle Keeper Sibeeria",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/sibeeria-brewery-the-candle-keeper/7616178",
+        "score": 1.0
+      }
+    },
     "ambasada::Sibeeria, Praha::The Disappearer": {
       "beer": {
         "source": "ambasada",
@@ -29522,6 +29556,36 @@
       ],
       "outcome": {
         "matched": "/b/pivovar-mazak-aurora-cold-ipa/6810130",
+        "score": 1.0
+      }
+    },
+    "uzamastilu::Mazák::Cryo Cascade": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Mazák",
+        "name": "Cryo Cascade",
+        "style": "APA",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-18T21:59:17Z",
+      "candidates": [
+        {
+          "name": "Cryo Cascade 12",
+          "brewery": "Pivovar Mazák",
+          "url": "/b/pivovar-mazak-cryo-cascade-12/7730047",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Cryo Cascade 12° Mazák",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-mazak-cryo-cascade-12/7730047",
         "score": 1.0
       }
     },
