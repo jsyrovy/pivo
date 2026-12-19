@@ -2167,6 +2167,16 @@
       "query_used": "Black Gun 15° Agent",
       "description": "Hustá, sladová stout s výraznou hořkostí kávy a hořkého čokolády, příjemným nádechem pražených obilí a jemným tělem. Sladovinu dobře kryje hladká hořkost a střední plnost."
     },
+    "beerstreet::Agent::Black gun": {
+      "untappd_url": "https://untappd.com/b/pivovar-agent-black-gun/3532293",
+      "untappd_name": "Black Gun",
+      "untappd_brewery": "Pivovar Agent",
+      "rating": 3.63,
+      "match_score": 1.0,
+      "matched_at": "2026-12-19T21:18:51Z",
+      "query_used": "Black gun 15° Agent",
+      "description": "Sváteční stout s bohatou sladovitou sladostí, tmavým čokoládovým a kávovým aroma a jemnou hořkostí. Plné, šmírující tělo a hladký závěr."
+    },
     "beerstreet::Agent::Essence of Summer": {
       "untappd_url": "https://untappd.com/b/pivovar-agent-essence-of-summer/5435243",
       "untappd_name": "Essence of Summer",
@@ -3562,6 +3572,16 @@
       "matched_at": "2026-11-01T18:26:16Z",
       "query_used": "<llm>",
       "description_failed_at": "2026-11-01T18:26:52Z"
+    },
+    "beerstreet::Mad Cat::Mango - Piña - Coco": {
+      "untappd_url": "https://untappd.com/b/madcat-mango-pina-coco/2990679",
+      "untappd_name": "Mango-Piña-Coco",
+      "untappd_brewery": "MadCat",
+      "rating": 3.8,
+      "match_score": 1.0,
+      "matched_at": "2026-12-19T21:20:31Z",
+      "query_used": "<llm>",
+      "description": "Kyselé svrchně kvašené pivo s lehkým tělem a nízkým obsahem alkoholu. Mango, ananas a kokos přidávají tropické ovocné aroma a chuť, která kyselost doplňuje o sladší exotický tón. Nadprůměrně hodnocené."
     },
     "beerstreet::Matuška::Florida": {
       "untappd_url": "https://untappd.com/b/pivovar-matuska-florida-10-deg/5808773",
@@ -7938,6 +7958,11 @@
       "last_tried_at": "2026-10-01T18:45:22Z",
       "reason": "no_candidates_above_threshold"
     },
+    "beerstreet::0::0": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-19T21:19:48Z",
+      "reason": "no_candidates_above_threshold"
+    },
     "beerstreet::Agent::Moves třešeň  + banán": {
       "attempts": 1,
       "last_tried_at": "2026-12-12T06:34:23Z",
@@ -7991,6 +8016,11 @@
     "beerstreet::Klenot::Výroční - zelený chmel Eris": {
       "attempts": 1,
       "last_tried_at": "2026-12-19T17:38:19Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "beerstreet::Klenot::Výroční ležák - zelený chmel Eris": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-19T21:18:48Z",
       "reason": "no_candidates_above_threshold"
     },
     "beerstreet::Klenot::Výroční ze zeleného chmele Art": {

@@ -7771,6 +7771,140 @@
         "score": 1.0
       }
     },
+    "beerstreet::0::0": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "0",
+        "name": "0",
+        "style": "0",
+        "degree_plato": 0.0
+      },
+      "captured_at": "2026-12-19T21:19:48Z",
+      "candidates": [
+        {
+          "name": "Pearl River Draft Beer 3.6% / 9.0°",
+          "brewery": "Pearl River Beer Group (珠江啤酒集团)",
+          "url": "/b/pearl-river-beer-group-pearl-river-draft-beer-3-6-9-0-deg/359545",
+          "rating": 2.6
+        },
+        {
+          "name": "Heimdall 0°",
+          "brewery": "Pivovar Panaczech",
+          "url": "/b/pivovar-panaczech-heimdall-0-deg/4437462",
+          "rating": 3.41
+        },
+        {
+          "name": "0° Plato IPA",
+          "brewery": "Siboire Microbrasserie",
+          "url": "/b/siboire-microbrasserie-0-deg-plato-ipa/2824177",
+          "rating": 3.74
+        },
+        {
+          "name": "0° Plato IPA | Seyval",
+          "brewery": "Siboire Microbrasserie",
+          "url": "/b/siboire-microbrasserie-0-deg-plato-ipa-seyval/2934640",
+          "rating": 3.63
+        },
+        {
+          "name": "Non Alcoholic APA 0°",
+          "brewery": "Pivovar Agent",
+          "url": "/b/pivovar-agent-non-alcoholic-apa-0-deg/5228559",
+          "rating": 2.95
+        },
+        {
+          "name": "Heineken 0.0",
+          "brewery": "Heineken",
+          "url": "/b/heineken-heineken-0-0/1977303",
+          "rating": 2.48
+        },
+        {
+          "name": "Krušovice Royal Pale Lager / Imperial 5.0%",
+          "brewery": "Heineken Česká Republika",
+          "url": "/b/heineken-ceska-republika-krusovice-royal-pale-lager-imperial-5-0/23580",
+          "rating": 3.17
+        },
+        {
+          "name": "Amstel Radler 2.0 Citroen",
+          "brewery": "Amstel Bier",
+          "url": "/b/amstel-bier-amstel-radler-2-0-citroen/329449",
+          "rating": 3.16
+        },
+        {
+          "name": "077XX",
+          "brewery": "Carton Brewing Company",
+          "url": "/b/carton-brewing-company-077xx/64854",
+          "rating": 3.99
+        },
+        {
+          "name": "Whirl Domination",
+          "brewery": "To Øl",
+          "url": "/b/to-ol-whirl-domination/3448881",
+          "rating": 3.77
+        },
+        {
+          "name": "-0°C",
+          "brewery": "Sapporo Breweries",
+          "url": "/b/sapporo-breweries-0-deg-c/1152505",
+          "rating": 2.32
+        },
+        {
+          "name": "Apple-Strawberry 0,0°",
+          "brewery": "Martin's Cider",
+          "url": "/b/martin-s-cider-apple-strawberry-0-0-deg/4125916",
+          "rating": 3.12
+        },
+        {
+          "name": "0° F",
+          "brewery": "Peekskill Brewery",
+          "url": "/b/peekskill-brewery-0-deg-f/1006691",
+          "rating": 3.13
+        }
+      ],
+      "attempts": [
+        {
+          "query": "0 0° 0",
+          "hits": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "query": "0 0",
+          "hits": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "query": "0 0°",
+          "hits": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "query": "0",
+          "hits": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
+      }
+    },
     "beerstreet::Agent::Black Gun": {
       "beer": {
         "source": "beerstreet",
@@ -7791,6 +7925,36 @@
       "attempts": [
         {
           "query": "Black Gun 15° Agent",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-agent-black-gun/3532293",
+        "score": 1.0
+      }
+    },
+    "beerstreet::Agent::Black gun": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Agent",
+        "name": "Black gun",
+        "style": "Stout - sváteční",
+        "degree_plato": 15.0
+      },
+      "captured_at": "2026-12-19T21:18:51Z",
+      "candidates": [
+        {
+          "name": "Black Gun",
+          "brewery": "Pivovar Agent",
+          "url": "/b/pivovar-agent-black-gun/3532293",
+          "rating": 3.63
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Black gun 15° Agent",
           "hits": [
             0
           ]
@@ -12153,6 +12317,39 @@
         "reason": "no_candidates_above_threshold"
       }
     },
+    "beerstreet::Klenot::Výroční ležák - zelený chmel Eris": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Klenot",
+        "name": "Výroční ležák - zelený chmel Eris",
+        "style": "Ležák světiý",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-19T21:18:48Z",
+      "candidates": [],
+      "attempts": [
+        {
+          "query": "Výroční ležák - zelený chmel Eris 12° Klenot",
+          "hits": []
+        },
+        {
+          "query": "Výroční ležák - zelený chmel Eris Klenot",
+          "hits": []
+        },
+        {
+          "query": "Výroční ležák - zelený chmel Eris 12°",
+          "hits": []
+        },
+        {
+          "query": "Výroční ležák - zelený chmel Eris",
+          "hits": []
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
+      }
+    },
     "beerstreet::Klenot::Výroční ze zeleného chmele Art": {
       "beer": {
         "source": "beerstreet",
@@ -14553,6 +14750,76 @@
       ],
       "outcome": {
         "matched": "/b/madcat-madcat-lezak-kamenicky-svetly-lezak/3619166",
+        "source": "llm"
+      }
+    },
+    "beerstreet::Mad Cat::Mango - Piña - Coco": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Mad Cat",
+        "name": "Mango - Piña - Coco",
+        "style": "Sour",
+        "degree_plato": 10.0
+      },
+      "captured_at": "2026-12-19T21:20:31Z",
+      "candidates": [
+        {
+          "name": "Mango-Piña-Coco",
+          "brewery": "MadCat",
+          "url": "/b/madcat-mango-pina-coco/2990679",
+          "rating": 3.8
+        },
+        {
+          "name": "Double Infused Mango-Piña-Coco",
+          "brewery": "MadCat",
+          "url": "/b/madcat-double-infused-mango-pina-coco/5293565",
+          "rating": 4.1
+        },
+        {
+          "name": "Humble Bumble Mango Pina Colada (v3):Coconut, Pineapple, Mango, Lime, Lily Flowers, Goldenrod Honey",
+          "brewery": "Humble Forager Brewery",
+          "url": "/b/humble-forager-brewery-humble-bumble-mango-pina-colada-v3-coconut-pineapple-mango-lime-lily-flowers-goldenrod-honey/4463796",
+          "rating": 4.09
+        },
+        {
+          "name": "SWIRL SOUR - Mango + Piña + Crema de Coco",
+          "brewery": "MALANDAR BREWING",
+          "url": "/b/malandar-brewing-swirl-sour-mango-pina-crema-de-coco/6753953",
+          "rating": 4.2
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Mango - Piña - Coco 10° Mad Cat",
+          "hits": [
+            0
+          ]
+        },
+        {
+          "query": "Mango - Piña - Coco Mad Cat",
+          "hits": [
+            0,
+            1
+          ]
+        },
+        {
+          "query": "Mango - Piña - Coco 10°",
+          "hits": [
+            0
+          ]
+        },
+        {
+          "query": "Mango - Piña - Coco",
+          "hits": [
+            0,
+            2,
+            3,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/madcat-mango-pina-coco/2990679",
         "source": "llm"
       }
     },
