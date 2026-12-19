@@ -694,6 +694,40 @@
         "score": 1.0
       }
     },
+    "ambasada::Blud, Olomouc::Nebuď Kyselej": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Blud, Olomouc",
+        "name": "Nebuď Kyselej",
+        "style": "Black currant, raspberry, blackberry sour ale",
+        "degree_plato": 13.0
+      },
+      "captured_at": "2026-12-19T17:38:30Z",
+      "candidates": [
+        {
+          "name": "Nebuď Kyselej",
+          "brewery": "BLUD",
+          "url": "/b/blud-nebud-kyselej/7693701",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Nebuď Kyselej 13° Blud",
+          "hits": []
+        },
+        {
+          "query": "Nebuď Kyselej Blud",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/blud-nebud-kyselej/7693701",
+        "score": 1.0
+      }
+    },
     "ambasada::Brewnicorn, Kročehlavy::Sunny Day": {
       "beer": {
         "source": "ambasada",
@@ -7737,6 +7771,36 @@
         "score": 1.0
       }
     },
+    "beerstreet::Agent::Black Gun": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Agent",
+        "name": "Black Gun",
+        "style": "Stout - sváteční",
+        "degree_plato": 15.0
+      },
+      "captured_at": "2026-12-19T17:38:20Z",
+      "candidates": [
+        {
+          "name": "Black Gun",
+          "brewery": "Pivovar Agent",
+          "url": "/b/pivovar-agent-black-gun/3532293",
+          "rating": 3.63
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Black Gun 15° Agent",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-agent-black-gun/3532293",
+        "score": 1.0
+      }
+    },
     "beerstreet::Agent::Essence of Summer": {
       "beer": {
         "source": "beerstreet",
@@ -8905,6 +8969,40 @@
       ],
       "outcome": {
         "matched": "/b/brewnicorn-pivorozec/6706555",
+        "score": 1.0
+      }
+    },
+    "beerstreet::Brewnicorn::Pohodale": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Brewnicorn",
+        "name": "Pohodale",
+        "style": "American pale ale",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-19T17:38:26Z",
+      "candidates": [
+        {
+          "name": "Pohodale",
+          "brewery": "Brewnicorn",
+          "url": "/b/brewnicorn-pohodale/7026599",
+          "rating": 3.46
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Pohodale 12° Brewnicorn",
+          "hits": []
+        },
+        {
+          "query": "Pohodale Brewnicorn",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/brewnicorn-pohodale/7026599",
         "score": 1.0
       }
     },
@@ -12020,6 +12118,39 @@
       "outcome": {
         "matched": "/b/hradecky-klenot-vera-and-mosaic-hazy-ale-12/6709729",
         "score": 1.0
+      }
+    },
+    "beerstreet::Klenot::Výroční - zelený chmel Eris": {
+      "beer": {
+        "source": "beerstreet",
+        "brewery": "Klenot",
+        "name": "Výroční - zelený chmel Eris",
+        "style": "Ležák světiý",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-19T17:38:19Z",
+      "candidates": [],
+      "attempts": [
+        {
+          "query": "Výroční - zelený chmel Eris 12° Klenot",
+          "hits": []
+        },
+        {
+          "query": "Výroční - zelený chmel Eris Klenot",
+          "hits": []
+        },
+        {
+          "query": "Výroční - zelený chmel Eris 12°",
+          "hits": []
+        },
+        {
+          "query": "Výroční - zelený chmel Eris",
+          "hits": []
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
       }
     },
     "beerstreet::Klenot::Výroční ze zeleného chmele Art": {

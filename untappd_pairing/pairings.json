@@ -165,6 +165,16 @@
       "query_used": "Hejz Blud",
       "description": "Hazy ale s nižší stupňovitostí: lehčí tělo, jemná sladovost a ovocné aroma s náznaky tropického ovoce, doplněné o jemnou chmelovou hořkost."
     },
+    "ambasada::Blud, Olomouc::Nebuď Kyselej": {
+      "untappd_url": "https://untappd.com/b/blud-nebud-kyselej/7693701",
+      "untappd_name": "Nebuď Kyselej",
+      "untappd_brewery": "BLUD",
+      "rating": null,
+      "match_score": 1.0,
+      "matched_at": "2026-12-19T17:38:30Z",
+      "query_used": "Nebuď Kyselej Blud",
+      "description": "Svrchně kvašené kyselé pivo s ostrou ovocnou kyselinkou a středně plným tělem. Rybíz, malina a ostružina přidávají tmavé bobulové aroma a sladší ovocný tón, který kyselost vyvažuje."
+    },
     "ambasada::Brewnicorn, Kročehlavy::Sunny Day": {
       "untappd_url": "https://untappd.com/b/brewnicorn-sunny-day/6689258",
       "untappd_name": "Sunny Day",
@@ -2147,6 +2157,16 @@
       "query_used": "Puk Malina/Granátové Jablko Švabín",
       "description": "Kyselé svrchně kvašené pivo s výraznou ovocnou kyselinkou a lehkým tělem; malina a granátové jablko přidávají sladkokyselé ovocné tóny, které doplňují přirozenou kyselost stylu. Spodně kvašený základ je zde nahrazen svrchným kvašením typickým pro fruit sour ale, což podporuje svěží a živý charakter."
     },
+    "beerstreet::Agent::Black Gun": {
+      "untappd_url": "https://untappd.com/b/pivovar-agent-black-gun/3532293",
+      "untappd_name": "Black Gun",
+      "untappd_brewery": "Pivovar Agent",
+      "rating": 3.63,
+      "match_score": 1.0,
+      "matched_at": "2026-12-19T17:38:20Z",
+      "query_used": "Black Gun 15° Agent",
+      "description": "Hustá, sladová stout s výraznou hořkostí kávy a hořkého čokolády, příjemným nádechem pražených obilí a jemným tělem. Sladovinu dobře kryje hladká hořkost a střední plnost."
+    },
     "beerstreet::Agent::Essence of Summer": {
       "untappd_url": "https://untappd.com/b/pivovar-agent-essence-of-summer/5435243",
       "untappd_name": "Essence of Summer",
@@ -2381,6 +2401,16 @@
       "matched_at": "2026-05-22T20:41:04Z",
       "query_used": "Pivorožec Brewnicorn",
       "description": "Lehký světlý ležák s jemným sladovým aroma, jemnou chmelovou hořkostí a čistou spodně kvašenou chutí, vyváženou středně plným tělem."
+    },
+    "beerstreet::Brewnicorn::Pohodale": {
+      "untappd_url": "https://untappd.com/b/brewnicorn-pohodale/7026599",
+      "untappd_name": "Pohodale",
+      "untappd_brewery": "Brewnicorn",
+      "rating": 3.46,
+      "match_score": 1.0,
+      "matched_at": "2026-12-19T17:38:26Z",
+      "query_used": "Pohodale Brewnicorn",
+      "description": "Klasická americká pale ale: výrazná chmelová hořkost, citrusové a květinové aroma a středně plné tělo. Stupňovitost a alkohol dávají pivo dostatečnou sílu a tělesnost."
     },
     "beerstreet::Brewnicorn::Sunny  Day": {
       "untappd_url": "https://untappd.com/b/brewnicorn-sunny-day/6689258",
@@ -7956,6 +7986,11 @@
     "beerstreet::Klenot::Hruška a skořice": {
       "attempts": 1,
       "last_tried_at": "2026-10-01T23:02:55Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "beerstreet::Klenot::Výroční - zelený chmel Eris": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-19T17:38:19Z",
       "reason": "no_candidates_above_threshold"
     },
     "beerstreet::Klenot::Výroční ze zeleného chmele Art": {
