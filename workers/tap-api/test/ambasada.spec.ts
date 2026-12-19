@@ -233,6 +233,23 @@ describe("parseDescription", () => {
     });
   });
 
+  it("keeps flavors listed ahead of the style out of the brewery (Nebuď Kyselej case)", () => {
+    expect(
+      parseDescription("5,4% alc. piv. Blud, Olomouc, Black Currant, Raspberry, Blackberry Sour Ale"),
+    ).toEqual({
+      abv: 5.4,
+      brewery: "Blud, Olomouc",
+      style: "Black Currant, Raspberry, Blackberry Sour Ale",
+    });
+  });
+
+  it("never takes the first part for a flavor, even when it names a fruit", () => {
+    expect(parseDescription("Mango, Raspberry, Sour Ale")).toMatchObject({
+      brewery: "Mango",
+      style: "Raspberry, Sour Ale",
+    });
+  });
+
   it("cuts a volume with a space after its decimal comma (Ename case)", () => {
     expect(parseDescription("5,5% alc. piv. Roman, Východní Flandry, Belgian Fruit Ale, 0, 33l")).toEqual({
       abv: 5.5,

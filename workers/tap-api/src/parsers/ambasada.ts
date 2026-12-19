@@ -108,6 +108,32 @@ function containsStyleKeyword(part: string): boolean {
   return words.some((w) => STYLE_KEYWORDS.has(w));
 }
 
+// Fruit and other adjuncts a pub lists ahead of the style ("Black Currant, Raspberry, Blackberry Sour
+// Ale"). Only the last item carries the style keyword, so without these the rest of the list would
+// land in the brewery.
+const FLAVOR_WORDS = new Set([
+  "currant", "blackcurrant", "redcurrant", "raspberry", "raspberries", "blackberry", "blackberries",
+  "strawberry", "strawberries", "blueberry", "blueberries", "cherry", "cherries", "cranberry",
+  "gooseberry", "elderberry", "elderflower", "fruit", "mango", "passionfruit", "peach", "apricot",
+  "plum", "pear", "apple", "banana", "pineapple", "coconut", "lime", "lemon", "orange", "grapefruit",
+  "yuzu", "guava", "lychee", "rhubarb", "pomegranate", "dates", "vanilla", "cinnamon", "coffee",
+  "cocoa", "cacao", "chocolate", "honey", "lactose", "maple", "hazelnut", "tonka",
+  "malina", "maliny", "malinami", "ostružiny", "ostružinami", "rybíz", "rybízem", "višně", "višněmi",
+  "třešně", "jahody", "jahodami", "borůvky", "borůvkami", "meruňky", "broskve", "švestky", "vanilka",
+  "vanilkou", "skořice", "skořicí", "káva", "kávou", "kakao", "med", "medem", "laktóza", "laktózou",
+]);
+
+// Words that only make sense next to a flavor ("Black Currant", "Passion Fruit", "mango & lime").
+const FLAVOR_FILLERS = new Set(["black", "red", "white", "blood", "passion", "&", "+", "and", "a", "s", "w/", "with"]);
+
+function isFlavorList(part: string): boolean {
+  const words = part.toLocaleLowerCase("cs-CZ").split(/\s+/);
+  return (
+    words.some((w) => FLAVOR_WORDS.has(w)) &&
+    words.every((w) => FLAVOR_WORDS.has(w) || FLAVOR_FILLERS.has(w))
+  );
+}
+
 export function parseDescription(raw: string): {
   abv: number | null;
   brewery: string;
@@ -133,10 +159,13 @@ export function parseDescription(raw: string): {
 
   for (let i = 1; i < parts.length; i++) {
     if (containsStyleKeyword(parts[i])) {
+      // The first part always stays: it is the brewery's name, even when that is a fruit.
+      let start = i;
+      while (start > 1 && isFlavorList(parts[start - 1])) start--;
       return {
         abv,
-        brewery: parts.slice(0, i).join(", "),
-        style: parts.slice(i).join(", "),
+        brewery: parts.slice(0, start).join(", "),
+        style: parts.slice(start).join(", "),
       };
     }
   }
