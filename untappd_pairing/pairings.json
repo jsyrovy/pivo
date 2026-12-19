@@ -929,6 +929,16 @@
       "matched_at": "2026-07-17T18:10:18Z",
       "query_used": "Letní Den 10° Mazák"
     },
+    "ambasada::Medvěd, Vrchlabí::Early Evening": {
+      "untappd_url": "https://untappd.com/b/krkonossky-medved-early-evening-ale-11/1794192",
+      "untappd_name": "Early Evening Ale 11",
+      "untappd_brewery": "Krkonošský medvěd",
+      "rating": 3.55,
+      "match_score": 1.0,
+      "matched_at": "2026-12-19T01:17:58Z",
+      "query_used": "Early Evening 11° Medvěd",
+      "description": "Klasický svrchně kvašený ale se sladovým základem, jemnou chmelovou hořkostí a středně lehkým tělem. Mírná sladovost a čistá, dobře vypjatá chuť."
+    },
     "ambasada::Medvěd, Vrchlabí::Intergalactic": {
       "untappd_url": "https://untappd.com/b/krkonossky-medved-intergalactic-pale-ale-15/1251727",
       "untappd_name": "Intergalactic Pale Ale 15",

@@ -3367,6 +3367,36 @@
         "score": 1.0
       }
     },
+    "ambasada::Medvěd, Vrchlabí::Early Evening": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Medvěd, Vrchlabí",
+        "name": "Early Evening",
+        "style": "Ale",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-19T01:17:58Z",
+      "candidates": [
+        {
+          "name": "Early Evening Ale 11",
+          "brewery": "Krkonošský medvěd",
+          "url": "/b/krkonossky-medved-early-evening-ale-11/1794192",
+          "rating": 3.55
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Early Evening 11° Medvěd",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/krkonossky-medved-early-evening-ale-11/1794192",
+        "score": 1.0
+      }
+    },
     "ambasada::Mikkeller, Copenhagen, Dánsko::Hop Shop": {
       "beer": {
         "source": "ambasada",
