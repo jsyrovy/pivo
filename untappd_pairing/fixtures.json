@@ -511,6 +511,47 @@
         "score": 1.0
       }
     },
+    "ambasada::Beskydský, Ostravice::Vánoční": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Beskydský, Ostravice",
+        "name": "Vánoční",
+        "style": "IPA",
+        "degree_plato": 14.0
+      },
+      "captured_at": "2026-12-20T21:37:11Z",
+      "candidates": [
+        {
+          "name": "Vánoční speciál pod stromeček",
+          "brewery": "Beskydský pivovárek",
+          "url": "/b/beskydsky-pivovarek-vanocni-special-pod-stromecek/542981",
+          "rating": 3.49
+        },
+        {
+          "name": "Vánoční speciál",
+          "brewery": "Beskydský pivovárek",
+          "url": "/b/beskydsky-pivovarek-vanocni-special/5171463",
+          "rating": 3.65
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Vánoční 14° Beskydský",
+          "hits": []
+        },
+        {
+          "query": "Vánoční Beskydský",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/beskydsky-pivovarek-vanocni-special/5171463",
+        "score": 1.0
+      }
+    },
     "ambasada::Bevog, Bad Radkersburg, Rakousko::Buzz": {
       "beer": {
         "source": "ambasada",

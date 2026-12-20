@@ -126,6 +126,16 @@
       "matched_at": "2026-06-04T21:45:33Z",
       "query_used": "Ginger & Lime Beskydský"
     },
+    "ambasada::Beskydský, Ostravice::Vánoční": {
+      "untappd_url": "https://untappd.com/b/beskydsky-pivovarek-vanocni-special/5171463",
+      "untappd_name": "Vánoční speciál",
+      "untappd_brewery": "Beskydský pivovárek",
+      "rating": 3.65,
+      "match_score": 1.0,
+      "matched_at": "2026-12-20T21:37:11Z",
+      "query_used": "Vánoční Beskydský",
+      "description": "Vánoční IPA s plným sladovým základem a výraznou chmelovou hořkostí. Sladost zvyšuje plnost a tělo, chmel přináší citrusové a květinové tóny s příjemným suchým závěrem."
+    },
     "ambasada::Bevog, Bad Radkersburg, Rakousko::Buzz": {
       "untappd_url": "https://untappd.com/b/bevog-brewery-buzz/4510503",
       "untappd_name": "Buzz",
