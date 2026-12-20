@@ -47,6 +47,19 @@ suite first and stops on red, and `tests.yml` runs it on every push regardless o
 branch -- but the gate lives in the deploy job itself, so keep it there: a suite
 that only runs in `tests.yml` cannot stop a deploy.
 
+#### Parser fixes move pairing keys
+
+Pairings, overrides and fixtures are keyed by the raw `source::brewery::name`
+(`untappd_pairing/store.py`, `pairingKey()` in `templates/nabidka.html`), which is
+why the Worker keeps `brewery` raw and puts normalization in a separate field
+(`breweries`). A parser fix that changes the raw `brewery` or `name` of a beer
+already in `untappd_pairing/pairings.json` orphans its pairing, override and fixture
+annotations: the next pairing run pairs it from scratch under the new key. Rewrite the
+stored keys the way `maintenance/rewrite_brewery_keys.py` did (an explicit
+old → new map over `pairings.json`, `overrides.json` and `fixtures.json`) and push the
+rewritten data together with the parser fix, so no pairing run sees one without the
+other.
+
 #### When workerd will not start
 
 `workerd` links against a tcmalloc that assumes a 48-bit virtual address space. On
