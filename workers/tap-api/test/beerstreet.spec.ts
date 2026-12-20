@@ -59,6 +59,25 @@ describe("parseBeerStreetJson", () => {
     expect(() => parseBeerStreetJson({ beers: "not an array" })).toThrow(TypeError);
   });
 
+  it("skips a free tap sent as a row of zeros and keeps tap numbers", () => {
+    const beers = parseBeerStreetJson({
+      beers: [
+        { nazev: "Pivečka", nazev_pivovaru: "Pivečka", styl: "Session IPA", avb: 4.7, epm: "11", cena04: 67 },
+        { nazev: "0", nazev_pivovaru: "0", styl: "0", avb: 0, epm: "0", cena04: 0, cena03: "" },
+        { nazev: "Black gun", nazev_pivovaru: "Agent", styl: "Stout", avb: 6.1, epm: "15", cena04: 73 },
+      ],
+    });
+    expect(beers.map((b) => [b.name, b.order])).toEqual([
+      ["Pivečka", 1],
+      ["Black gun", 3],
+    ]);
+  });
+
+  it("keeps a real beer whose name alone is 0", () => {
+    const beers = parseBeerStreetJson({ beers: [{ nazev: "0", nazev_pivovaru: "Klenot" }] });
+    expect(beers).toHaveLength(1);
+  });
+
   it("tolerates missing optional fields", () => {
     const beers = parseBeerStreetJson({
       beers: [{ nazev: "No details", poradi: "1" }],
