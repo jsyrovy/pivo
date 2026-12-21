@@ -2080,6 +2080,16 @@
       "matched_at": "2026-05-19T20:28:43Z",
       "query_used": "Frida Revolution Čestmír"
     },
+    "ambasada::Čestmír, Brandýs nad Labem::Harakore": {
+      "untappd_url": "https://untappd.com/b/pivovar-cestmir-harakore-12/6199918",
+      "untappd_name": "Harakore 12",
+      "untappd_brewery": "Pivovar Čestmír",
+      "rating": 3.72,
+      "match_score": 1.0,
+      "matched_at": "2026-12-21T21:40:22Z",
+      "query_used": "Harakore 12° Čestmír",
+      "description": "Svrchně kvašené pale ale inspirované novozélandskými chmely s ovocným a tropickým aroma, střední plností a jemnou hořkostí."
+    },
     "ambasada::Čestmír, Brandýs nad Labem::Pink Guava Maracuja": {
       "untappd_url": "https://untappd.com/b/pivovar-cestmir-sour-pink-guava-maracuja/6534373",
       "untappd_name": "Sour Pink Guava Maracuja",
@@ -8306,6 +8316,11 @@
     "uzamastilu::Modern Lager Zichovec::14 Years Of Tradition": {
       "attempts": 1,
       "last_tried_at": "2026-09-17T21:10:05Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "uzamastilu::Obora::Hruškový Koláč Pastry": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-21T21:40:31Z",
       "reason": "no_candidates_above_threshold"
     },
     "uzamastilu::Pioneer Beer::Dočesná 2025": {

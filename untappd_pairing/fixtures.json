@@ -7590,6 +7590,36 @@
         "score": 1.0
       }
     },
+    "ambasada::Čestmír, Brandýs nad Labem::Harakore": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Čestmír, Brandýs nad Labem",
+        "name": "Harakore",
+        "style": "New zeland pale ale",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-21T21:40:22Z",
+      "candidates": [
+        {
+          "name": "Harakore 12",
+          "brewery": "Pivovar Čestmír",
+          "url": "/b/pivovar-cestmir-harakore-12/6199918",
+          "rating": 3.72
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Harakore 12° Čestmír",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-cestmir-harakore-12/6199918",
+        "score": 1.0
+      }
+    },
     "ambasada::Čestmír, Brandýs nad Labem::Pink Guava Maracuja": {
       "beer": {
         "source": "ambasada",
@@ -30919,6 +30949,39 @@
       "outcome": {
         "matched": "/b/nozib-special-brews-kamon-2-west-coast-ipa-nectaron-breeze/6845776",
         "score": 0.8182
+      }
+    },
+    "uzamastilu::Obora::Hruškový Koláč Pastry": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Obora",
+        "name": "Hruškový Koláč Pastry",
+        "style": "Sour",
+        "degree_plato": 23.0
+      },
+      "captured_at": "2026-12-21T21:40:31Z",
+      "candidates": [],
+      "attempts": [
+        {
+          "query": "Hruškový Koláč Pastry 23° Obora",
+          "hits": []
+        },
+        {
+          "query": "Hruškový Koláč Pastry Obora",
+          "hits": []
+        },
+        {
+          "query": "Hruškový Koláč Pastry 23°",
+          "hits": []
+        },
+        {
+          "query": "Hruškový Koláč Pastry",
+          "hits": []
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
       }
     },
     "uzamastilu::Obora::Ježibaba": {
