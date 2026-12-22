@@ -1789,6 +1789,16 @@
       "matched_at": "2026-07-13T15:44:46Z",
       "query_used": "Ampér 11° Volt"
     },
+    "ambasada::Volt, Jablonec nad Nisou::Baterka": {
+      "untappd_url": "https://untappd.com/b/pivovar-volt-baterka/2566025",
+      "untappd_name": "Baterka",
+      "untappd_brewery": "Pivovar Volt",
+      "rating": 3.7,
+      "match_score": 1.0,
+      "matched_at": "2026-12-22T19:55:08Z",
+      "query_used": "Baterka 15° Volt",
+      "description": "IPA s vyšší stupňovitostí a 6,2 % alkoholu nabízí plnější tělo, výraznou chmelovou hořkost a ovocně-citrusové aroma se suchým závěrem."
+    },
     "ambasada::Volt, Jablonec nad Nisou::Flash Ale": {
       "untappd_url": "https://untappd.com/b/pivovar-volt-flash/2515817",
       "untappd_name": "Flash",
@@ -7645,6 +7655,16 @@
       "matched_at": "2026-08-13T19:15:20Z",
       "query_used": "Beach Club Vik",
       "description": "Pale ale s mírnou sladkostí a jemnou chmelovou hořkostí, lehkým tělem a ovocným aroma, typickým pro anglický pale ale."
+    },
+    "uzamastilu::Vik::Cloudy Session Hazy": {
+      "untappd_url": "https://untappd.com/b/pivovar-vik-cloudy-session-hazy-pale-ale/7708178",
+      "untappd_name": "CLOUDY SESSION / Hazy Pale Ale",
+      "untappd_brewery": "Pivovar Vik",
+      "rating": 3.87,
+      "match_score": 1.0,
+      "matched_at": "2026-12-22T19:55:13Z",
+      "query_used": "Cloudy Session Hazy Vik",
+      "description": "Hazy pale ale s nízkou hořkostí, bohatým sladkým těstem a citrusovo-fruktózním aroma; nízký obsah alkoholu zajišťuje lehkost a snadnou pitelnost, hodnocení POUZE 3,87."
     },
     "uzamastilu::Vik::Pils with Benefits": {
       "untappd_url": "https://untappd.com/b/pivovar-vik-pils-with-benefits-west-coast-pilsner-vik-and-piro/7628316",

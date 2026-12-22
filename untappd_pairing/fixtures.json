@@ -6629,6 +6629,36 @@
         "score": 1.0
       }
     },
+    "ambasada::Volt, Jablonec nad Nisou::Baterka": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Volt, Jablonec nad Nisou",
+        "name": "Baterka",
+        "style": "IPA",
+        "degree_plato": 15.0
+      },
+      "captured_at": "2026-12-22T19:55:08Z",
+      "candidates": [
+        {
+          "name": "Baterka",
+          "brewery": "Pivovar Volt",
+          "url": "/b/pivovar-volt-baterka/2566025",
+          "rating": 3.7
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Baterka 15° Volt",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-volt-baterka/2566025",
+        "score": 1.0
+      }
+    },
     "ambasada::Volt, Jablonec nad Nisou::Flash Ale": {
       "beer": {
         "source": "ambasada",
@@ -33450,6 +33480,40 @@
       ],
       "outcome": {
         "matched": "/b/pivovar-vik-beach-club/6822681",
+        "score": 1.0
+      }
+    },
+    "uzamastilu::Vik::Cloudy Session Hazy": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Vik",
+        "name": "Cloudy Session Hazy",
+        "style": "Pale ale",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-22T19:55:13Z",
+      "candidates": [
+        {
+          "name": "CLOUDY SESSION / Hazy Pale Ale",
+          "brewery": "Pivovar Vik",
+          "url": "/b/pivovar-vik-cloudy-session-hazy-pale-ale/7708178",
+          "rating": 3.87
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Cloudy Session Hazy 12° Vik",
+          "hits": []
+        },
+        {
+          "query": "Cloudy Session Hazy Vik",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-vik-cloudy-session-hazy-pale-ale/7708178",
         "score": 1.0
       }
     },
