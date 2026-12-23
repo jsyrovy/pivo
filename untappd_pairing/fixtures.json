@@ -4628,6 +4628,36 @@
         "score": 1.0
       }
     },
+    "ambasada::Pivečka, Rousínov::Grapefruit & Rosemary": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Pivečka, Rousínov",
+        "name": "Grapefruit & Rosemary",
+        "style": "Fruit sour ale",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-23T00:29:25Z",
+      "candidates": [
+        {
+          "name": "Sour Grapefruit Rosemary 11",
+          "brewery": "Pivovar Pivečka",
+          "url": "/b/pivovar-pivecka-sour-grapefruit-rosemary/7694684",
+          "rating": 3.63
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Grapefruit & Rosemary 11° Pivečka",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-pivecka-sour-grapefruit-rosemary/7694684",
+        "score": 1.0
+      }
+    },
     "ambasada::Pivečka, Rousínov::Grapefruit Infused Extra Brut IPA": {
       "beer": {
         "source": "ambasada",
@@ -30591,6 +30621,36 @@
         "reason": "no_candidates_above_threshold"
       }
     },
+    "uzamastilu::Mazák::Vánoční": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Mazák",
+        "name": "Vánoční",
+        "style": "IPA",
+        "degree_plato": 15.0
+      },
+      "captured_at": "2026-12-23T00:29:27Z",
+      "candidates": [
+        {
+          "name": "Vánoční IPA 15° (2023)",
+          "brewery": "Pivovar Mazák",
+          "url": "/b/pivovar-mazak-vanocni-ipa-15-deg-2023/5650590",
+          "rating": 3.77
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Vánoční 15° Mazák",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-mazak-vanocni-ipa-15-deg-2023/5650590",
+        "score": 1.0
+      }
+    },
     "uzamastilu::Mazák::Wai-Wai": {
       "beer": {
         "source": "uzamastilu",
@@ -33480,6 +33540,76 @@
       ],
       "outcome": {
         "matched": "/b/pivovar-vik-beach-club/6822681",
+        "score": 1.0
+      }
+    },
+    "uzamastilu::Vik::Cloudy": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Vik",
+        "name": "Cloudy",
+        "style": "Session hazy pale ale",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-23T00:29:30Z",
+      "candidates": [
+        {
+          "name": "Vídeňská 12°",
+          "brewery": "Minipivovar Domov",
+          "url": "/b/minipivovar-domov-videnska-12-deg/820807",
+          "rating": 3.0
+        },
+        {
+          "name": "CLOUDY SESSION / Hazy Pale Ale",
+          "brewery": "Pivovar Vik",
+          "url": "/b/pivovar-vik-cloudy-session-hazy-pale-ale/7708178",
+          "rating": 3.87
+        },
+        {
+          "name": "Vikings Cloudy Eyes",
+          "brewery": "SK Viking Brewing",
+          "url": "/b/sk-viking-brewing-vikings-cloudy-eyes/3790139",
+          "rating": null
+        },
+        {
+          "name": "Henry Westons Medium Dry Cloudy Vintage",
+          "brewery": "Westons Cider",
+          "url": "/b/westons-cider-henry-weston-s-medium-dry-cloudy-vintage/3970850",
+          "rating": 3.53
+        },
+        {
+          "name": "Cloudy With A Chance of Drizzle",
+          "brewery": "Ballast Point Brewing Company",
+          "url": "/b/ballast-point-brewing-company-cloudy-with-a-chance-of-drizzle/1337683",
+          "rating": 3.61
+        },
+        {
+          "name": "Cloudy Vision",
+          "brewery": "Zilker Brewing Company",
+          "url": "/b/zilker-brewing-company-cloudy-vision/5819490",
+          "rating": 4.04
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Cloudy 12° Vik",
+          "hits": [
+            0
+          ]
+        },
+        {
+          "query": "Cloudy Vik",
+          "hits": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-vik-cloudy-session-hazy-pale-ale/7708178",
         "score": 1.0
       }
     },

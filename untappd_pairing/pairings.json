@@ -1171,7 +1171,8 @@
       "rating": 3.661,
       "match_score": 1.0,
       "matched_at": "2026-06-24T15:36:21Z",
-      "query_used": "Sunny APA Obora"
+      "query_used": "Sunny APA Obora",
+      "description": "Jemně chmelená APA s příjemnou hořkostí a středním tělem. Citrusové a květinové aroma doplňuje lehká sladovost, což z něj dělá osvěžující a vyvážené pivo."
     },
     "ambasada::Ovipistán, Ledce::CHARGÉ D AFFAIRES": {
       "untappd_url": "https://untappd.com/b/pivovar-ovipistan-charge-d-affaires/5275494",
@@ -1239,6 +1240,16 @@
       "match_score": 1.0,
       "matched_at": "2026-07-09T18:52:31Z",
       "query_used": "Cherry & Hibiscus Pivečka"
+    },
+    "ambasada::Pivečka, Rousínov::Grapefruit & Rosemary": {
+      "untappd_url": "https://untappd.com/b/pivovar-pivecka-sour-grapefruit-rosemary/7694684",
+      "untappd_name": "Sour Grapefruit Rosemary 11",
+      "untappd_brewery": "Pivovar Pivečka",
+      "rating": 3.63,
+      "match_score": 1.0,
+      "matched_at": "2026-12-23T00:29:25Z",
+      "query_used": "Grapefruit & Rosemary 11° Pivečka",
+      "description": "Kyselé ovocné ale s výraznou citruskou kyselinkou grapefruitu a aromatickým, lehce lesklým tónem rozmarýnu; spodně kvašené, lehké tělo a suchý, osvěžující závěr."
     },
     "ambasada::Pivečka, Rousínov::Grapefruit Infused Extra Brut IPA": {
       "untappd_url": "https://untappd.com/b/pivovar-pivecka-grapefruit-infused-extra-brut-ipa/4347139",
@@ -7086,6 +7097,16 @@
       "query_used": "Taiheke IPL 11° Mazák",
       "description_failed_at": "2026-09-04T19:21:58Z"
     },
+    "uzamastilu::Mazák::Vánoční": {
+      "untappd_url": "https://untappd.com/b/pivovar-mazak-vanocni-ipa-15-deg-2023/5650590",
+      "untappd_name": "Vánoční IPA 15° (2023)",
+      "untappd_brewery": "Pivovar Mazák",
+      "rating": 3.77,
+      "match_score": 1.0,
+      "matched_at": "2026-12-23T00:29:27Z",
+      "query_used": "Vánoční 15° Mazák",
+      "description": "IPA s vyšší stupňovitostí nabízí plnější tělo a silnější sladový základ, doplněné typickou chmelovou hořkostí a ovocně-citrusovým aroma."
+    },
     "uzamastilu::Mazák::Wai-Wai": {
       "untappd_url": "https://untappd.com/b/pivovar-mazak-wai-wai/6776198",
       "untappd_name": "Wai-Wai 12",
@@ -7655,6 +7676,16 @@
       "matched_at": "2026-08-13T19:15:20Z",
       "query_used": "Beach Club Vik",
       "description": "Pale ale s mírnou sladkostí a jemnou chmelovou hořkostí, lehkým tělem a ovocným aroma, typickým pro anglický pale ale."
+    },
+    "uzamastilu::Vik::Cloudy": {
+      "untappd_url": "https://untappd.com/b/pivovar-vik-cloudy-session-hazy-pale-ale/7708178",
+      "untappd_name": "CLOUDY SESSION / Hazy Pale Ale",
+      "untappd_brewery": "Pivovar Vik",
+      "rating": 3.87,
+      "match_score": 1.0,
+      "matched_at": "2026-12-23T00:29:30Z",
+      "query_used": "Cloudy Vik",
+      "description": "Nadprůměrně hodnocené session hazy pale ale s nižším alkoholem a plným, jemně sladkovatým tělem od pšenice a ječmene; očekávej intenzivní tropické a citrusové aroma z suchého chmele, nízkou hořkost a hladký, suchý závěr."
     },
     "uzamastilu::Vik::Cloudy Session Hazy": {
       "untappd_url": "https://untappd.com/b/pivovar-vik-cloudy-session-hazy-pale-ale/7708178",
