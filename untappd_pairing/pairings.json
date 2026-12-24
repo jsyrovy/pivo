@@ -6407,6 +6407,16 @@
       "query_used": "Ležák 12° Agent",
       "description": "Klasický český světlý ležák s vyváženým sladovým základem a středně intenzivní chmelovou hořkostí. Tělo je středně plné, aroma je čisté, s nádechem čerstvého chmele a lehkého pečiva, závěr je suchý a příjemně hořký. Pivo je podprůměrně hodnocené."
     },
+    "uzamastilu::Agent::Maple Pecan Fudge": {
+      "untappd_url": "https://untappd.com/b/pivovar-agent-maple-pecan-fudge/7694346",
+      "untappd_name": "Maple Pecan Fudge",
+      "untappd_brewery": "Pivovar Agent",
+      "rating": null,
+      "match_score": 1.0,
+      "matched_at": "2026-12-24T00:22:00Z",
+      "query_used": "Maple Pecan Fudge Agent",
+      "description": "Sladce sladká, krémová tmavá ale s výrazným aroma a chutí sladkého javoru, ořechů a čokolády. Tlusté, bohaté tělo a příjemná sladkost, která je vyvážena jen lehkou hořkostí."
+    },
     "uzamastilu::Agent::Marshmallow Cloud": {
       "untappd_url": "https://untappd.com/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
       "untappd_name": "Toasted Marshmallow Cloud",

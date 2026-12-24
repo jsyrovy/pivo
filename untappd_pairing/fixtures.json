@@ -26913,6 +26913,40 @@
         "score": 1.0
       }
     },
+    "uzamastilu::Agent::Maple Pecan Fudge": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Agent",
+        "name": "Maple Pecan Fudge",
+        "style": "",
+        "degree_plato": 22.0
+      },
+      "captured_at": "2026-12-24T00:22:00Z",
+      "candidates": [
+        {
+          "name": "Maple Pecan Fudge",
+          "brewery": "Pivovar Agent",
+          "url": "/b/pivovar-agent-maple-pecan-fudge/7694346",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Maple Pecan Fudge 22° Agent",
+          "hits": []
+        },
+        {
+          "query": "Maple Pecan Fudge Agent",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-agent-maple-pecan-fudge/7694346",
+        "score": 1.0
+      }
+    },
     "uzamastilu::Agent::Marshmallow Cloud": {
       "beer": {
         "source": "uzamastilu",
