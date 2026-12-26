@@ -32179,6 +32179,48 @@
         "score": 0.8889
       }
     },
+    "uzamastilu::Raven::Choice Bro! NZ": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Raven",
+        "name": "Choice Bro! NZ",
+        "style": "IPA",
+        "degree_plato": 15.0
+      },
+      "captured_at": "2026-12-26T21:50:29Z",
+      "candidates": [
+        {
+          "name": "Redemption NZ IPA",
+          "brewery": "Choice Bros Brewing ",
+          "url": "/b/choice-bros-brewing-redemption-nz-ipa/5415718",
+          "rating": 3.59
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Choice Bro! NZ 15° Raven",
+          "hits": []
+        },
+        {
+          "query": "Choice Bro! NZ Raven",
+          "hits": []
+        },
+        {
+          "query": "Choice Bro! NZ 15°",
+          "hits": []
+        },
+        {
+          "query": "Choice Bro! NZ",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
+      }
+    },
     "uzamastilu::Raven::Cold as Buffalo": {
       "beer": {
         "source": "uzamastilu",
