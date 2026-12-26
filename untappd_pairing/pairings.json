@@ -1096,6 +1096,16 @@
       "query_used": "Svatováclavská 12° Mordýř",
       "description": "Světlý ležák s plnějším tělem a vyšší stupňovitostí nabízí vyvážený sladový základ s jemnou chmelovou hořkostí a čistým, dobře pitelným profilem typickým pro českou tradici. Spodní kvašení zajišťuje hladkou a osvěžující chuť s mírně nasládlým dozníváním."
     },
+    "ambasada::Mordýř, Dolní Ředice::Vánoční": {
+      "untappd_url": "https://untappd.com/b/pivovar-mordyr-vanocni-14/2407143",
+      "untappd_name": "Vánoční 14",
+      "untappd_brewery": "Pivovar Mordýř",
+      "rating": 3.51,
+      "match_score": 1.0,
+      "matched_at": "2026-12-26T18:05:08Z",
+      "query_used": "Vánoční 14° Mordýř",
+      "description": "Světlý ležák s plnějším tělem a vyšší alkoholem, sladový základ, jemná chmelová hořkost a čistá chuť spodně kvašeného piva."
+    },
     "ambasada::Nachmelená Opice, Krnov::Sun APA": {
       "untappd_url": "https://untappd.com/b/nachmelena-opice-sun-apa-12/1558059",
       "untappd_name": "Sun APA 12%",

@@ -4044,6 +4044,36 @@
         "score": 1.0
       }
     },
+    "ambasada::Mordýř, Dolní Ředice::Vánoční": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Mordýř, Dolní Ředice",
+        "name": "Vánoční",
+        "style": "Světlý ležák",
+        "degree_plato": 14.0
+      },
+      "captured_at": "2026-12-26T18:05:08Z",
+      "candidates": [
+        {
+          "name": "Vánoční 14",
+          "brewery": "Pivovar Mordýř",
+          "url": "/b/pivovar-mordyr-vanocni-14/2407143",
+          "rating": 3.51
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Vánoční 14° Mordýř",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-mordyr-vanocni-14/2407143",
+        "score": 1.0
+      }
+    },
     "ambasada::Nachmelená Opice, Krnov::Sun APA": {
       "beer": {
         "source": "ambasada",
