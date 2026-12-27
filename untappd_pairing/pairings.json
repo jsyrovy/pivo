@@ -7867,6 +7867,16 @@
       "query_used": "Silk Road Záhora",
       "description": "Kyselé a lehce solené pivo s ovocným aroma, jemnou chmelovou hořkostí a lehkým tělem typickým pro Gose, doplněné jemnou sladkostí a mineralitou."
     },
+    "uzamastilu::Únětický Pivovar::XPA": {
+      "untappd_url": "https://untappd.com/b/uneticky-pivovar-xpa-12/6804548",
+      "untappd_name": "Xpa 12°",
+      "untappd_brewery": "Únětický pivovar",
+      "rating": 3.6,
+      "match_score": 1.0,
+      "matched_at": "2026-12-27T01:30:16Z",
+      "query_used": "XPA 12° Únětický",
+      "description": "XPA je pale ale s jasnou sladovostí, vysoce chmelenou a hořkou chutí, s aromatem citrusů a tropických plodů, středně plné tělo a suchým závěrem; vysoká stupňovitost naznačuje výraznou plnost a sílu."
+    },
     "uzamastilu::Černý Potoka::Cloud Scanner": {
       "untappd_url": "https://untappd.com/b/cerny-potoka-cloud-scanner-sabro/3279424",
       "untappd_name": "Cloud Scanner (Sabro)",
@@ -8462,6 +8472,11 @@
     "uzamastilu::Volt::Hromosvod Gose Malina": {
       "attempts": 1,
       "last_tried_at": "2026-09-10T19:31:45Z",
+      "reason": "no_candidates_above_threshold"
+    },
+    "uzamastilu::Vorkloster::L'Empereur": {
+      "attempts": 1,
+      "last_tried_at": "2026-12-27T01:31:15Z",
       "reason": "no_candidates_above_threshold"
     },
     "uzamastilu::Zichovec::Euphoria Vera Dry": {

@@ -34060,6 +34060,88 @@
         "source": "llm"
       }
     },
+    "uzamastilu::Vorkloster::L'Empereur": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Vorkloster",
+        "name": "L'Empereur",
+        "style": "Ležák",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-27T01:31:15Z",
+      "candidates": [
+        {
+          "name": "L'Empereur 11",
+          "brewery": "Klášterní pivovar Porta Coeli",
+          "url": "/b/klasterni-pivovar-porta-coeli-l-empereur-11/7701180",
+          "rating": 3.39
+        },
+        {
+          "name": "Théorème de l'Empereur",
+          "brewery": "L'Ermitage",
+          "url": "/b/l-ermitage-theoreme-de-l-empereur/2238824",
+          "rating": 3.59
+        },
+        {
+          "name": "L'Empereur de Maestricht",
+          "brewery": "Brouwerij Bosch",
+          "url": "/b/brouwerij-bosch-l-empereur-de-maestricht/2538749",
+          "rating": 3.53
+        },
+        {
+          "name": "La Sour de l'Empereur",
+          "brewery": "L'Ermitage",
+          "url": "/b/l-ermitage-la-sour-de-l-empereur/5583554",
+          "rating": 3.71
+        },
+        {
+          "name": "Bière de L'Empereur",
+          "brewery": "Slavkovský pivovar",
+          "url": "/b/slavkovsky-pivovar-biere-de-l-empereur/1124861",
+          "rating": 3.36
+        },
+        {
+          "name": "La Nap' Bière De L'Empereur - IPA",
+          "brewery": "Brasserie du Marsouin",
+          "url": "/b/brasserie-du-marsouin-la-nap-biere-de-l-empereur-ipa/4050352",
+          "rating": 3.56
+        }
+      ],
+      "attempts": [
+        {
+          "query": "L'Empereur 11° Vorkloster",
+          "hits": [
+            0
+          ]
+        },
+        {
+          "query": "L'Empereur Vorkloster",
+          "hits": [
+            0
+          ]
+        },
+        {
+          "query": "L'Empereur 11°",
+          "hits": [
+            0
+          ]
+        },
+        {
+          "query": "L'Empereur",
+          "hits": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": null,
+        "reason": "no_candidates_above_threshold"
+      }
+    },
     "uzamastilu::Zichovec::Euphoria Vera": {
       "beer": {
         "source": "uzamastilu",
@@ -34496,6 +34578,36 @@
       ],
       "outcome": {
         "matched": "/b/pivovar-zahora-silk-road/6732360",
+        "score": 1.0
+      }
+    },
+    "uzamastilu::Únětický Pivovar::XPA": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Únětický Pivovar",
+        "name": "XPA",
+        "style": "Pale ale",
+        "degree_plato": 12.0
+      },
+      "captured_at": "2026-12-27T01:30:16Z",
+      "candidates": [
+        {
+          "name": "Xpa 12°",
+          "brewery": "Únětický pivovar",
+          "url": "/b/uneticky-pivovar-xpa-12/6804548",
+          "rating": 3.6
+        }
+      ],
+      "attempts": [
+        {
+          "query": "XPA 12° Únětický",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/uneticky-pivovar-xpa-12/6804548",
         "score": 1.0
       }
     },
