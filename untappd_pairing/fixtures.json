@@ -5436,6 +5436,40 @@
         "score": 1.0
       }
     },
+    "ambasada::Sibeeria, Praha::Snowtown": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Sibeeria, Praha",
+        "name": "Snowtown",
+        "style": "New england IPA",
+        "degree_plato": 16.0
+      },
+      "captured_at": "2026-12-27T22:53:20Z",
+      "candidates": [
+        {
+          "name": "Snowtown",
+          "brewery": "Sibeeria Brewery",
+          "url": "/b/sibeeria-brewery-snowtown/6513577",
+          "rating": 3.94
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Snowtown 16° Sibeeria",
+          "hits": []
+        },
+        {
+          "query": "Snowtown Sibeeria",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/sibeeria-brewery-snowtown/6513577",
+        "score": 1.0
+      }
+    },
     "ambasada::Sibeeria, Praha::The Candle Keeper": {
       "beer": {
         "source": "ambasada",
