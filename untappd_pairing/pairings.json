@@ -1,6 +1,16 @@
 {
   "version": 1,
   "pairings": {
+    "ambasada::10° alc. piv. Agent, Olešnice::Toasted Marshmallow Cloud": {
+      "untappd_url": "https://untappd.com/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
+      "untappd_name": "Toasted Marshmallow Cloud",
+      "untappd_brewery": "Pivovar Agent",
+      "rating": 4.03,
+      "match_score": 1.0,
+      "matched_at": "2026-12-28T23:23:31Z",
+      "query_used": "<llm>",
+      "description": "Silné svrchně kvašené stoutové pivo s plným, hustým tělem a vysokou sladovou sladkostí. Hodnocení 4,03 je nadprůměrné."
+    },
     "ambasada::Agent, Olešnice::Hněv Kremlu": {
       "untappd_url": "https://untappd.com/b/pivovar-agent-hnev-kremlu/4021343",
       "untappd_name": "Hněv Kremlu",
@@ -5128,6 +5138,16 @@
       "query_used": "Borůvkový ležák Beskydský pivovárek",
       "description": "Borovský ležák od Beskydského pivováreku je ochucený ležák s mírnou ovocnou charakteristikou, vhodný pro osvěžení v letních dnech."
     },
+    "toulavapipa::Beskydský pivovárek::VIŠŇOVÝ LEŽÁK": {
+      "untappd_url": "https://untappd.com/b/beskydsky-pivovarek-visnovy-lezak/650714",
+      "untappd_name": "Višňový ležák",
+      "untappd_brewery": "Beskydský pivovárek",
+      "rating": 3.41,
+      "match_score": 1.0,
+      "matched_at": "2026-12-28T23:23:51Z",
+      "query_used": "VIŠŇOVÝ LEŽÁK Beskydský pivovárek",
+      "description": "Višňový ležák: sladký, ovocně-karamelový základ s jemnou chmelovou hořkostí a lehkým ovocným aroma; višně přináší intenzivní sladkou chuť a ovocnou plnost, která se snoubí s klasickým ležáckým suchým závěrem."
+    },
     "toulavapipa::Bratři v pivu::Dark": {
       "untappd_url": "https://untappd.com/b/bratri-v-pivu-dark-polotmavy/6417783",
       "untappd_name": "Dark Polotmavý",
@@ -5307,6 +5327,16 @@
       "matched_at": "2026-12-13T05:13:55Z",
       "query_used": "TMAVÝ LEŽÁK Fenek",
       "description": "Tmavý ležák s tmavým sladem, jemnou chmelovou hořkostí a plnějším tělem, spodně kvašený s čistou chutí."
+    },
+    "toulavapipa::Fenek::VÁNOČNÍ POLOTMAVÝ LEŽÁK": {
+      "untappd_url": "https://untappd.com/b/fenek-craft-beer-fenek-polotmavy-vanocni-lezak/7738238",
+      "untappd_name": "Vánoční 12° Polotmavé",
+      "untappd_brewery": "Fenek Craft Beer",
+      "rating": 3.87,
+      "match_score": 0.7647,
+      "matched_at": "2026-12-28T23:23:34Z",
+      "query_used": "VÁNOČNÍ Fenek",
+      "description": "Polotmavý ležák s karamelovým sladovým základem, jemnou chmelovou hořkostí a středně plným tělem, spodně kvašený a čistý v chuti. Nadprůměrně hodnocené."
     },
     "toulavapipa::Fracek::Original ležák": {
       "untappd_url": "https://untappd.com/b/fracek-original-lezak-lager-11/5384122",
@@ -5498,6 +5528,16 @@
       "query_used": "Kynšperský Zajíc 11° Kynšperský",
       "description": "Kynšperský Zajíc 11° světlý ležák od Kynšperského pivovaru je středně silný ležák s mírnou sladkostí a čistým koncem, vhodný na běžné posezení i letní osvěžení."
     },
+    "toulavapipa::Kynšperský pivovar::ZAJIC": {
+      "untappd_url": "https://untappd.com/b/kynspersky-pivovar-kynspersky-zajic-11-deg-svetly-lezak/1936006",
+      "untappd_name": "Kynšperský Zajíc 11° světlý ležák",
+      "untappd_brewery": "Kynšperský pivovar",
+      "rating": 3.41,
+      "match_score": 1.0,
+      "matched_at": "2026-12-28T23:23:34Z",
+      "query_used": "ZAJIC 11° Kynšperský",
+      "description": "Klasický světlý ležák se sladovým základem, jemnou chmelovou hořkostí a lehčím tělem, spodně kvašený a čistý v chuti."
+    },
     "toulavapipa::Kynšperský pivovar::ZAJÍC": {
       "untappd_url": "https://untappd.com/b/kynspersky-pivovar-kynspersky-zajic-12-deg-svetly-lezak/850661",
       "untappd_name": "Kynšperský Zajíc 12° světlý ležák",
@@ -5547,6 +5587,16 @@
       "matched_at": "2026-10-08T19:12:51Z",
       "query_used": "Lodní šroub Loutkář",
       "description": "Klasická americká pale ale s vyváženým sladovým základem a střední chmelovou hořkostí, typicky s citrusovými a květinovými tóny, středně plné tělo a čistý dojem. Hodnocení 3,52 odpovídá průměrné úrovni."
+    },
+    "toulavapipa::Loutkář::MYDLÁŘOVA": {
+      "untappd_url": "https://untappd.com/b/pivovar-loutkar-mydlarova-13/4668220",
+      "untappd_name": "Mydlářova 13",
+      "untappd_brewery": "Pivovar Loutkář",
+      "rating": 3.53,
+      "match_score": 1.0,
+      "matched_at": "2026-12-28T23:23:39Z",
+      "query_used": "MYDLÁŘOVA 13° Loutkář",
+      "description": "Červené ale s karamelovým sladovým základem, jemnou chmelovou hořkostí a středně plným tělem."
     },
     "toulavapipa::Loutkář::PLUTO": {
       "untappd_url": "https://untappd.com/b/pivovar-loutkar-pluto-12-ipl/5715767",
@@ -5858,6 +5908,16 @@
       "query_used": "Red eagle Mordýř",
       "description": "Red Eagle, 3.51 / 5 -> Ovocné aroma s tóny grapefruitu a tropického ovoce doplněné mírnou karamelovou sladkostí, střední hořkost a lehké tělo charakteristické pro moderní American Pale Ale."
     },
+    "toulavapipa::Mordýř::SPASITEL": {
+      "untappd_url": "https://untappd.com/b/pivovar-mordyr-spasitel-12/2081039",
+      "untappd_name": "Spasitel 12",
+      "untappd_brewery": "Pivovar Mordýř",
+      "rating": 3.37,
+      "match_score": 1.0,
+      "matched_at": "2026-12-28T23:23:35Z",
+      "query_used": "SPASITEL Mordýř",
+      "description": "Světlý ležák s jemnou sladkostí, nízkou hořkostí a čistou, lehkou chutí, bez výrazných aromat."
+    },
     "toulavapipa::Mordýř::SVATOVÁCLAVSKÝ LEŽÁK": {
       "untappd_url": "https://untappd.com/b/pivovar-mordyr-svatovaclavsky-lezak-2023-blues-hop/5544071",
       "untappd_name": "Svatováclavský Ležák 2023 (blues Hop)",
@@ -5907,6 +5967,16 @@
       "matched_at": "2026-08-23T13:36:02Z",
       "query_used": "Ale NE Obora",
       "description": "Silně aromatické NEIPA s dominantními ovocnými tóny – mango, ananas a grapefruit – doplněné lehkou sladkostí a měkkou, krémovou plností těla, doplněnou mírnou hořkostí a svěžím, suchým závěrem. Pivo je vysoce hodnocené."
+    },
+    "toulavapipa::Obora::HRUŠKOVÝ KOLÁČ": {
+      "untappd_url": "https://untappd.com/b/pivovar-obora-hruskovy-kolac/7714774",
+      "untappd_name": "Hruškový Koláč",
+      "untappd_brewery": "Pivovar Obora",
+      "rating": 4.05,
+      "match_score": 1.0,
+      "matched_at": "2026-12-28T23:23:53Z",
+      "query_used": "HRUŠKOVÝ KOLÁČ Obora",
+      "description": "Kyselé svrchně kvašené pivo s lehkým tělem a ovocnou sladkostí hrušek, které připomínají pečený koláč. Nadprůměrně hodnocené."
     },
     "toulavapipa::Obora::Summer ale": {
       "untappd_url": "https://untappd.com/b/pivovar-obora-summer-ale/3300598",
@@ -6008,6 +6078,16 @@
       "query_used": "GRINCH SHAKE Raven",
       "description": "Grinch Shake, Milkshake IPA ochucená, má husté, krémové tělo s intenzivní chmelovou sladkostí, aromatem tropických ovoce a jemnou vanilkovou notou, střední hořkost a hladkou, krémovou texturu, hodnocení 3,50."
     },
+    "toulavapipa::Raven::GUNSLINGER": {
+      "untappd_url": "https://untappd.com/b/pivovar-raven-gunslinger/1614466",
+      "untappd_name": "Gunslinger",
+      "untappd_brewery": "Pivovar Raven",
+      "rating": 3.75,
+      "match_score": 1.0,
+      "matched_at": "2026-12-28T23:23:48Z",
+      "query_used": "GUNSLINGER Raven",
+      "description": "IPA s jasným chmelovým proфилем, vysoce hořká a hořká, s citrusovými a tropickými plody, střední plnost a suchý závěr, hodnocení POUZE 3,75."
+    },
     "toulavapipa::Raven::Gunslinger": {
       "untappd_url": "https://untappd.com/b/pivovar-raven-gunslinger/1614466",
       "untappd_name": "Gunslinger",
@@ -6037,6 +6117,16 @@
       "matched_at": "2026-08-25T13:54:39Z",
       "query_used": "Midwest IPA Raven",
       "description": "Hazy IPA s mléčným zákalem, intenzivním tropickým a ovocným aroma chmele, střední hořkostí a plnějším, sametovým tělem typickým pro New England styl. Hodnocení 3,81 naznačuje nadprůměrné přijetí na Untappd."
+    },
+    "toulavapipa::Raven::NEVER AGAIN VOL.6": {
+      "untappd_url": "https://untappd.com/b/pivovar-raven-never-again-vol-6-cryo-centennial-and-wakatu/6919456",
+      "untappd_name": "Never Again! Vol. 6 - CRYO Centennial & Wakatu",
+      "untappd_brewery": "Pivovar Raven",
+      "rating": 3.77,
+      "match_score": 1.0,
+      "matched_at": "2026-12-28T23:23:44Z",
+      "query_used": "<llm>",
+      "description": "Silně chmelená NEIPA s výrazným aroma exotického ovoce, mandarinky a tropických plodů a jemnou, téměř neexistující hořkostí. Plné, šťavnaté tělo s hladkou, mléčnou texturou a nízkým, ale cítitelným alkoholem. 3,77."
     },
     "toulavapipa::Raven::NEVER AGAIN vol.6": {
       "untappd_url": "https://untappd.com/b/pivovar-raven-never-again-vol-6-cryo-centennial-and-wakatu/6919456",
@@ -8410,8 +8500,8 @@
       "reason": "no_candidates_above_threshold"
     },
     "uzamastilu::Obora::Hruškový Koláč Pastry": {
-      "attempts": 1,
-      "last_tried_at": "2026-12-21T21:40:31Z",
+      "attempts": 2,
+      "last_tried_at": "2026-12-28T23:24:00Z",
       "reason": "no_candidates_above_threshold"
     },
     "uzamastilu::Pioneer Beer::Dočesná 2025": {

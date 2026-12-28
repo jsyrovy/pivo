@@ -1,6 +1,55 @@
 {
   "version": 1,
   "fixtures": {
+    "ambasada::10° alc. piv. Agent, Olešnice::Toasted Marshmallow Cloud": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "10° alc. piv. Agent, Olešnice",
+        "name": "Toasted Marshmallow Cloud",
+        "style": "Imperial pastry stout",
+        "degree_plato": 22.0
+      },
+      "captured_at": "2026-12-28T23:23:31Z",
+      "candidates": [
+        {
+          "name": "Toasted Marshmallow Cloud",
+          "brewery": "Pivovar Agent",
+          "url": "/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
+          "rating": 4.03
+        },
+        {
+          "name": "Chocolate Cloud Toasted Marshmallow Cider",
+          "brewery": "Accomplice Ciderworks",
+          "url": "/b/accomplice-ciderworks-chocolate-cloud-toasted-marshmallow-cider/4042894",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Toasted Marshmallow Cloud 22° 10° alc. piv. Agent",
+          "hits": []
+        },
+        {
+          "query": "Toasted Marshmallow Cloud 10° alc. piv. Agent",
+          "hits": []
+        },
+        {
+          "query": "Toasted Marshmallow Cloud 22°",
+          "hits": []
+        },
+        {
+          "query": "Toasted Marshmallow Cloud",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
+        "source": "llm"
+      }
+    },
     "ambasada::Agent, Olešnice::Hněv Kremlu": {
       "beer": {
         "source": "ambasada",
@@ -20854,6 +20903,36 @@
         "score": 1.0
       }
     },
+    "toulavapipa::Beskydský pivovárek::VIŠŇOVÝ LEŽÁK": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Beskydský pivovárek",
+        "name": "VIŠŇOVÝ LEŽÁK",
+        "style": "Ochucený ležák",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-28T23:23:51Z",
+      "candidates": [
+        {
+          "name": "Višňový ležák",
+          "brewery": "Beskydský pivovárek",
+          "url": "/b/beskydsky-pivovarek-visnovy-lezak/650714",
+          "rating": 3.41
+        }
+      ],
+      "attempts": [
+        {
+          "query": "VIŠŇOVÝ LEŽÁK Beskydský pivovárek",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/beskydsky-pivovarek-visnovy-lezak/650714",
+        "score": 1.0
+      }
+    },
     "toulavapipa::Bratři v pivu::Dark": {
       "beer": {
         "source": "toulavapipa",
@@ -21700,6 +21779,124 @@
       "outcome": {
         "matched": "/b/fenek-craft-beer-tmavy-lezak-12-deg/6458763",
         "score": 1.0
+      }
+    },
+    "toulavapipa::Fenek::VÁNOČNÍ POLOTMAVÝ LEŽÁK": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Fenek",
+        "name": "VÁNOČNÍ POLOTMAVÝ LEŽÁK",
+        "style": "Polotmavý ležák",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-28T23:23:34Z",
+      "candidates": [
+        {
+          "name": "Vánoční Ležák Polotmavý",
+          "brewery": "Pivovar Mazák",
+          "url": "/b/pivovar-mazak-vanocni-polotmavy-lezak/904824",
+          "rating": 3.53
+        },
+        {
+          "name": "Ježíšek 13°",
+          "brewery": "Němý Medvěd",
+          "url": "/b/nemy-medved-jezisek-13-deg/2994682",
+          "rating": 3.41
+        },
+        {
+          "name": "Vánoční polotmavá 11°",
+          "brewery": "Minipivovar Jeseník",
+          "url": "/b/minipivovar-jesenik-vanocni-polotmava-11-deg/1883805",
+          "rating": null
+        },
+        {
+          "name": "Reichenberg 13 Vánoční Polotmavý Ležák",
+          "brewery": "Pivovar Reichenberg",
+          "url": "/b/pivovar-reichenberg-reichenberg-13-vanocni-polotmavy-lezak/4123659",
+          "rating": null
+        },
+        {
+          "name": "Vanoční Polotmavý Ležák 12 (2021)",
+          "brewery": "Přátelský pivovar Malešov",
+          "url": "/b/pratelsky-pivovar-malesov-vanocni-polotmavy-lezak-12-2021/4623450",
+          "rating": 3.16
+        },
+        {
+          "name": "Svijanský Máz",
+          "brewery": "Svijany",
+          "url": "/b/svijany-svijansky-maz/64891",
+          "rating": 3.14
+        },
+        {
+          "name": "Vánoční speciál 14°",
+          "brewery": "Krakonoš",
+          "url": "/b/krakonos-vanocni-special-14-deg/291248",
+          "rating": 3.19
+        },
+        {
+          "name": "Vánoční ležák",
+          "brewery": "Pivovar Clock",
+          "url": "/b/pivovar-clock-vanocni-lezak/2985967",
+          "rating": 3.61
+        },
+        {
+          "name": "Vánoční 19°",
+          "brewery": "Pivovar Matuška",
+          "url": "/b/pivovar-matuska-vanocni-19/282575",
+          "rating": 3.7
+        },
+        {
+          "name": "Vánoční Ležák Světlý",
+          "brewery": "Pivovar Mazák",
+          "url": "/b/pivovar-mazak-vanocni-svetly-lezak/5146882",
+          "rating": 3.55
+        },
+        {
+          "name": "Vánoční 12° Polotmavé",
+          "brewery": "Fenek Craft Beer",
+          "url": "/b/fenek-craft-beer-fenek-polotmavy-vanocni-lezak/7738238",
+          "rating": 3.87
+        }
+      ],
+      "attempts": [
+        {
+          "query": "VÁNOČNÍ POLOTMAVÝ LEŽÁK Fenek",
+          "hits": []
+        },
+        {
+          "query": "VÁNOČNÍ POLOTMAVÝ LEŽÁK",
+          "hits": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "query": "VÁNOČNÍ LEŽÁK Fenek",
+          "hits": []
+        },
+        {
+          "query": "VÁNOČNÍ LEŽÁK",
+          "hits": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "query": "VÁNOČNÍ Fenek",
+          "hits": [
+            10
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/fenek-craft-beer-fenek-polotmavy-vanocni-lezak/7738238",
+        "score": 0.7647
       }
     },
     "toulavapipa::Fracek::Original ležák": {
@@ -22800,6 +22997,64 @@
         "reason": "no_candidates_above_threshold"
       }
     },
+    "toulavapipa::Kynšperský pivovar::ZAJIC": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Kynšperský pivovar",
+        "name": "ZAJIC",
+        "style": "Světlý ležák",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-28T23:23:34Z",
+      "candidates": [
+        {
+          "name": "Kynšperský Zajíc 11° světlý ležák",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-kynspersky-zajic-11-deg-svetly-lezak/1936006",
+          "rating": 3.41
+        },
+        {
+          "name": "Kynšperský Zajíc 11° medový ležák",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-kynspersky-zajic-11-deg-medovy-lezak/890985",
+          "rating": 3.29
+        },
+        {
+          "name": "Císařský speciál 11°",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-cisarsky-special-11-deg/3205213",
+          "rating": 3.5
+        },
+        {
+          "name": "Red Ipl 11°",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-red-ipl-11-deg/4882805",
+          "rating": null
+        },
+        {
+          "name": "Dejvický šakal 11°",
+          "brewery": "Kynšperský pivovar",
+          "url": "/b/kynspersky-pivovar-dejvicky-sakal-11-deg/923796",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "ZAJIC 11° Kynšperský",
+          "hits": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/kynspersky-pivovar-kynspersky-zajic-11-deg-svetly-lezak/1936006",
+        "score": 1.0
+      }
+    },
     "toulavapipa::Kynšperský pivovar::ZAJÍC": {
       "beer": {
         "source": "toulavapipa",
@@ -23071,6 +23326,36 @@
       ],
       "outcome": {
         "matched": "/b/pivovar-loutkar-lodni-sroub-12-apa/3940224",
+        "score": 1.0
+      }
+    },
+    "toulavapipa::Loutkář::MYDLÁŘOVA": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Loutkář",
+        "name": "MYDLÁŘOVA",
+        "style": "Red ale",
+        "degree_plato": 13.0
+      },
+      "captured_at": "2026-12-28T23:23:39Z",
+      "candidates": [
+        {
+          "name": "Mydlářova 13",
+          "brewery": "Pivovar Loutkář",
+          "url": "/b/pivovar-loutkar-mydlarova-13/4668220",
+          "rating": 3.53
+        }
+      ],
+      "attempts": [
+        {
+          "query": "MYDLÁŘOVA 13° Loutkář",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-loutkar-mydlarova-13/4668220",
         "score": 1.0
       }
     },
@@ -24351,6 +24636,36 @@
         "score": 1.0
       }
     },
+    "toulavapipa::Mordýř::SPASITEL": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Mordýř",
+        "name": "SPASITEL",
+        "style": "Světlý ležák",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-28T23:23:35Z",
+      "candidates": [
+        {
+          "name": "Spasitel 12",
+          "brewery": "Pivovar Mordýř",
+          "url": "/b/pivovar-mordyr-spasitel-12/2081039",
+          "rating": 3.37
+        }
+      ],
+      "attempts": [
+        {
+          "query": "SPASITEL Mordýř",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-mordyr-spasitel-12/2081039",
+        "score": 1.0
+      }
+    },
     "toulavapipa::Mordýř::SVATOVÁCLAVSKÝ LEŽÁK": {
       "beer": {
         "source": "toulavapipa",
@@ -24649,6 +24964,36 @@
       "outcome": {
         "matched": null,
         "reason": "no_candidates_above_threshold"
+      }
+    },
+    "toulavapipa::Obora::HRUŠKOVÝ KOLÁČ": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Obora",
+        "name": "HRUŠKOVÝ KOLÁČ",
+        "style": "Pastry sour ale",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-28T23:23:53Z",
+      "candidates": [
+        {
+          "name": "Hruškový Koláč",
+          "brewery": "Pivovar Obora",
+          "url": "/b/pivovar-obora-hruskovy-kolac/7714774",
+          "rating": 4.05
+        }
+      ],
+      "attempts": [
+        {
+          "query": "HRUŠKOVÝ KOLÁČ Obora",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-obora-hruskovy-kolac/7714774",
+        "score": 1.0
       }
     },
     "toulavapipa::Obora::Summer ale": {
@@ -25119,6 +25464,57 @@
         "score": 1.0
       }
     },
+    "toulavapipa::Raven::GUNSLINGER": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Raven",
+        "name": "GUNSLINGER",
+        "style": "IPA",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-28T23:23:48Z",
+      "candidates": [
+        {
+          "name": "Gunslinger",
+          "brewery": "Pivovar Raven",
+          "url": "/b/pivovar-raven-gunslinger/1614466",
+          "rating": 3.75
+        },
+        {
+          "name": "Cryo Gunslinger",
+          "brewery": "Pivovar Raven",
+          "url": "/b/pivovar-raven-cryo-gunslinger/6752751",
+          "rating": 3.76
+        },
+        {
+          "name": "Grapefruit Gunslinger",
+          "brewery": "Pivovar Raven",
+          "url": "/b/pivovar-raven-grapefruit-gunslinger/5588553",
+          "rating": 3.7
+        },
+        {
+          "name": "Raven Gunslinger IPA",
+          "brewery": "KJ Brewing Company",
+          "url": "/b/kj-brewing-company-raven-gunslinger-ipa/4885135",
+          "rating": 3.7
+        }
+      ],
+      "attempts": [
+        {
+          "query": "GUNSLINGER Raven",
+          "hits": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-raven-gunslinger/1614466",
+        "score": 1.0
+      }
+    },
     "toulavapipa::Raven::Gunslinger": {
       "beer": {
         "source": "toulavapipa",
@@ -25235,6 +25631,64 @@
       "outcome": {
         "matched": "/b/pivovar-raven-midwest-ipa/6792354",
         "score": 1.0
+      }
+    },
+    "toulavapipa::Raven::NEVER AGAIN VOL.6": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Raven",
+        "name": "NEVER AGAIN VOL.6",
+        "style": "NEIPA",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-28T23:23:44Z",
+      "candidates": [
+        {
+          "name": "Never Again! Vol. 6 - CRYO Centennial & Wakatu",
+          "brewery": "Pivovar Raven",
+          "url": "/b/pivovar-raven-never-again-vol-6-cryo-centennial-and-wakatu/6919456",
+          "rating": 3.77
+        },
+        {
+          "name": "Never Again! Vol. 5 - CRYO Motueka & Alora",
+          "brewery": "Pivovar Raven",
+          "url": "/b/pivovar-raven-never-again-vol-5-cryo-motueka-and-alora/6590075",
+          "rating": 3.89
+        },
+        {
+          "name": "Never Again! Vol. 2 - CRYO Krush (HBC 586) & Bru-1",
+          "brewery": "Pivovar Raven",
+          "url": "/b/pivovar-raven-never-again-vol-2-cryo-krush-hbc-586-and-bru-1/6117606",
+          "rating": 3.96
+        },
+        {
+          "name": "Never Again! Vol. 3 - CRYO Nelson Sauvin & Superdelic",
+          "brewery": "Pivovar Raven",
+          "url": "/b/pivovar-raven-never-again-vol-3-cryo-nelson-sauvin-and-superdelic/6204339",
+          "rating": 3.97
+        },
+        {
+          "name": "Never Again! Vol. 4 - CRYO Idaho 7 & Lotus",
+          "brewery": "Pivovar Raven",
+          "url": "/b/pivovar-raven-never-again-vol-4-cryo-idaho-7-and-lotus/6350971",
+          "rating": 3.86
+        }
+      ],
+      "attempts": [
+        {
+          "query": "NEVER AGAIN Raven",
+          "hits": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-raven-never-again-vol-6-cryo-centennial-and-wakatu/6919456",
+        "source": "llm"
       }
     },
     "toulavapipa::Raven::NEVER AGAIN vol.6": {
@@ -31147,7 +31601,7 @@
         "style": "Sour",
         "degree_plato": 23.0
       },
-      "captured_at": "2026-12-21T21:40:31Z",
+      "captured_at": "2026-12-28T23:24:00Z",
       "candidates": [],
       "attempts": [
         {
