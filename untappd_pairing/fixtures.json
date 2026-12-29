@@ -28016,6 +28016,40 @@
         "reason": "no_candidates_above_threshold"
       }
     },
+    "uzamastilu::Castellum::Svařák": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Castellum",
+        "name": "Svařák",
+        "style": "Sour",
+        "degree_plato": 11.0
+      },
+      "captured_at": "2026-12-29T20:47:14Z",
+      "candidates": [
+        {
+          "name": "Svařák",
+          "brewery": "Castellum Brewery",
+          "url": "/b/castellum-brewery-svarak/6105956",
+          "rating": 3.89
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Svařák 11° Castellum",
+          "hits": []
+        },
+        {
+          "query": "Svařák Castellum",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/castellum-brewery-svarak/6105956",
+        "score": 1.0
+      }
+    },
     "uzamastilu::Chroust::Age of Krush": {
       "beer": {
         "source": "uzamastilu",

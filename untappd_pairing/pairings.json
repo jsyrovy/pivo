@@ -6627,6 +6627,16 @@
       "query_used": "Birgo Mango-Limetka Budvar",
       "description": "BirGo Mango - Limetka od Budvaru je osvěžující, lehké pivo s nulovou stupňovitostí, ideální pro letní posezení a neformální setkání."
     },
+    "uzamastilu::Castellum::Svařák": {
+      "untappd_url": "https://untappd.com/b/castellum-brewery-svarak/6105956",
+      "untappd_name": "Svařák",
+      "untappd_brewery": "Castellum Brewery",
+      "rating": 3.89,
+      "match_score": 1.0,
+      "matched_at": "2026-12-29T20:47:14Z",
+      "query_used": "Svařák Castellum",
+      "description": "Nadprůměrně hodnocené kyselé pivo se svrchním kvašením, ostrou citronovou kyselinkou a lehkým tělem; název Svařák naznačuje přidání koření jako cimetu, hřebíčků nebo pomeranče, která dávají teplé, kořeněné a citrusové tóny v aroma i chuti."
+    },
     "uzamastilu::Chroust::Age of Krush": {
       "untappd_url": "https://untappd.com/b/chroust-fresh-hop-age-of-krush/6911456",
       "untappd_name": "Fresh Hop Age of Krush",
