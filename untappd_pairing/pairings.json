@@ -1,16 +1,6 @@
 {
   "version": 1,
   "pairings": {
-    "ambasada::10° alc. piv. Agent, Olešnice::Toasted Marshmallow Cloud": {
-      "untappd_url": "https://untappd.com/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
-      "untappd_name": "Toasted Marshmallow Cloud",
-      "untappd_brewery": "Pivovar Agent",
-      "rating": 4.03,
-      "match_score": 1.0,
-      "matched_at": "2026-12-28T23:23:31Z",
-      "query_used": "<llm>",
-      "description": "Silné svrchně kvašené stoutové pivo s plným, hustým tělem a vysokou sladovou sladkostí. Hodnocení 4,03 je nadprůměrné."
-    },
     "ambasada::Agent, Olešnice::Hněv Kremlu": {
       "untappd_url": "https://untappd.com/b/pivovar-agent-hnev-kremlu/4021343",
       "untappd_name": "Hněv Kremlu",
@@ -68,6 +58,16 @@
       "match_score": 1.0,
       "matched_at": "2026-05-25T18:56:47Z",
       "query_used": "Stylish Girl 13° Agent"
+    },
+    "ambasada::Agent, Olešnice::Toasted Marshmallow Cloud": {
+      "untappd_url": "https://untappd.com/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
+      "untappd_name": "Toasted Marshmallow Cloud",
+      "untappd_brewery": "Pivovar Agent",
+      "rating": 4.03,
+      "match_score": 1.0,
+      "matched_at": "2026-12-28T23:23:31Z",
+      "query_used": "<llm>",
+      "description": "Silné svrchně kvašené stoutové pivo s plným, hustým tělem a vysokou sladovou sladkostí. Hodnocení 4,03 je nadprůměrné."
     },
     "ambasada::Beskdydský pivovárek, Ostravice::White Magic": {
       "untappd_url": "https://untappd.com/b/beskydsky-pivovarek-white-magic/6678189",

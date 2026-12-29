@@ -1,55 +1,6 @@
 {
   "version": 1,
   "fixtures": {
-    "ambasada::10° alc. piv. Agent, Olešnice::Toasted Marshmallow Cloud": {
-      "beer": {
-        "source": "ambasada",
-        "brewery": "10° alc. piv. Agent, Olešnice",
-        "name": "Toasted Marshmallow Cloud",
-        "style": "Imperial pastry stout",
-        "degree_plato": 22.0
-      },
-      "captured_at": "2026-12-28T23:23:31Z",
-      "candidates": [
-        {
-          "name": "Toasted Marshmallow Cloud",
-          "brewery": "Pivovar Agent",
-          "url": "/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
-          "rating": 4.03
-        },
-        {
-          "name": "Chocolate Cloud Toasted Marshmallow Cider",
-          "brewery": "Accomplice Ciderworks",
-          "url": "/b/accomplice-ciderworks-chocolate-cloud-toasted-marshmallow-cider/4042894",
-          "rating": null
-        }
-      ],
-      "attempts": [
-        {
-          "query": "Toasted Marshmallow Cloud 22° 10° alc. piv. Agent",
-          "hits": []
-        },
-        {
-          "query": "Toasted Marshmallow Cloud 10° alc. piv. Agent",
-          "hits": []
-        },
-        {
-          "query": "Toasted Marshmallow Cloud 22°",
-          "hits": []
-        },
-        {
-          "query": "Toasted Marshmallow Cloud",
-          "hits": [
-            0,
-            1
-          ]
-        }
-      ],
-      "outcome": {
-        "matched": "/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
-        "source": "llm"
-      }
-    },
     "ambasada::Agent, Olešnice::Hněv Kremlu": {
       "beer": {
         "source": "ambasada",
@@ -276,6 +227,55 @@
       "outcome": {
         "matched": "/b/pivovar-agent-stylish-girl-milkshake-neipa-13deg-blackberry/5988268",
         "score": 1.0
+      }
+    },
+    "ambasada::Agent, Olešnice::Toasted Marshmallow Cloud": {
+      "beer": {
+        "source": "ambasada",
+        "brewery": "Agent, Olešnice",
+        "name": "Toasted Marshmallow Cloud",
+        "style": "Imperial pastry stout",
+        "degree_plato": 22.0
+      },
+      "captured_at": "2026-12-28T23:23:31Z",
+      "candidates": [
+        {
+          "name": "Toasted Marshmallow Cloud",
+          "brewery": "Pivovar Agent",
+          "url": "/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
+          "rating": 4.03
+        },
+        {
+          "name": "Chocolate Cloud Toasted Marshmallow Cider",
+          "brewery": "Accomplice Ciderworks",
+          "url": "/b/accomplice-ciderworks-chocolate-cloud-toasted-marshmallow-cider/4042894",
+          "rating": null
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Toasted Marshmallow Cloud 22° 10° alc. piv. Agent",
+          "hits": []
+        },
+        {
+          "query": "Toasted Marshmallow Cloud 10° alc. piv. Agent",
+          "hits": []
+        },
+        {
+          "query": "Toasted Marshmallow Cloud 22°",
+          "hits": []
+        },
+        {
+          "query": "Toasted Marshmallow Cloud",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-agent-toasted-marshmallow-cloud/7694349",
+        "source": "llm"
       }
     },
     "ambasada::Beskdydský, Ostravice::Svatomartinský": {

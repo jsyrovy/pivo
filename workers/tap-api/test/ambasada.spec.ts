@@ -130,6 +130,22 @@ describe("parseDescription", () => {
     });
   });
 
+  it("reads an ABV mistyped with a degree sign (Toasted Marshmallow Cloud case)", () => {
+    expect(parseDescription("10° alc. piv. Agent, Olešnice, Imperial Pastry Stout, 0,25l")).toEqual({
+      abv: 10,
+      brewery: "Agent, Olešnice",
+      style: "Imperial Pastry Stout",
+    });
+  });
+
+  it("does not read a degree without 'alc' as an ABV", () => {
+    expect(parseDescription("7° Stupňů, IPA")).toEqual({ abv: null, brewery: "7° Stupňů", style: "IPA" });
+    expect(parseDescription("0° alcohol free, Pivovar ABC")).toMatchObject({
+      abv: null,
+      brewery: "0° alcohol free",
+    });
+  });
+
   it("does not bite 'alc' out of a longer word", () => {
     expect(parseDescription("5% alcohol free, Pivovar ABC")).toMatchObject({
       abv: null,

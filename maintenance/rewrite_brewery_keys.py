@@ -16,6 +16,7 @@ logger = logging.getLogger(__name__)
 # beers instead of pairing them from scratch under the new key. Maps (source, old brewery) to the
 # brewery the fixed parsers produce for the same menu entry.
 BREWERY_REWRITES: dict[tuple[str, str], str] = {
+    ("ambasada", "10° alc. piv. Agent, Olešnice"): "Agent, Olešnice",
     ("ambasada", "6, 2% Sibeeria/Čierny Kameň"): "Sibeeria/Čierny Kameň",
     ("ambasada", "Fenetra, Potštejn, Rustical Wild Sour Ale, 0"): "Fenetra, Potštejn",
     ("ambasada", "Haksna, Ostrava, Stout s laktozou"): "Haksna, Ostrava",

@@ -11,8 +11,9 @@ const SEPARATED_TRAILING_VOLUME = /[,\s]+\d+(?:[,.]\s*\d+)?\s*l\s*$/;
 // Neither the abbreviation dot nor "alc" itself is reliable -- menus have "4,2% alc piv. Clock",
 // "6, 2% Sibeeria/..." with a space after the decimal comma, and "4.3% alc Loutkář" leaked into a
 // brewery field. The lookahead keeps "5% alcohol free" whole rather than reading it as an ABV
-// followed by "alcohol free".
-const ABV_PREFIX = /^(\d+(?:[,.]\s*\d+)?)\s*%(?:\s*alc\b\.?)?(?!\s*alc)\s*/i;
+// followed by "alcohol free". The percent sign itself gets mistyped as a degree ("10° alc. piv.
+// Agent"); there "alc" is required, because a bare "7° Stupňů" is a name, not an ABV.
+const ABV_PREFIX = /^(\d+(?:[,.]\s*\d+)?)\s*(?:%(?:\s*alc\b\.?)?(?!\s*alc)|°\s*alc\b\.?)\s*/i;
 
 export function halfLiterFrom(priceCzk: number, volumeLiters: number): number {
   return Math.round((priceCzk / volumeLiters) * 0.5);
