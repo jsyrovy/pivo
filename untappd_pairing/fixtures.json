@@ -30171,6 +30171,36 @@
         "score": 1.0
       }
     },
+    "uzamastilu::Kočovný Kozi::Summer": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Kočovný Kozi",
+        "name": "Summer",
+        "style": "Ale",
+        "degree_plato": 10.0
+      },
+      "captured_at": "2026-12-30T20:15:13Z",
+      "candidates": [
+        {
+          "name": "Summer Kozi",
+          "brewery": "Kočovný Kozi",
+          "url": "/b/kocovny-kozi-summer-kozi/3836620",
+          "rating": 3.54
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Summer 10° Kočovný Kozi",
+          "hits": [
+            0
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/kocovny-kozi-summer-kozi/3836620",
+        "score": 1.0
+      }
+    },
     "uzamastilu::Kujebák::Ležák": {
       "beer": {
         "source": "uzamastilu",

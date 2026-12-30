@@ -7077,6 +7077,16 @@
       "query_used": "Riwakulous Kosmix",
       "description": "APA s jasným chmeleným profilem, střední hořkostí a čistým, chutným závěrem. Léhké tělo s mírnou plností, typické pro tento styl."
     },
+    "uzamastilu::Kočovný Kozi::Summer": {
+      "untappd_url": "https://untappd.com/b/kocovny-kozi-summer-kozi/3836620",
+      "untappd_name": "Summer Kozi",
+      "untappd_brewery": "Kočovný Kozi",
+      "rating": 3.54,
+      "match_score": 1.0,
+      "matched_at": "2026-12-30T20:15:13Z",
+      "query_used": "Summer 10° Kočovný Kozi",
+      "description": "Svrchně kvašené ale se sladovým základem a střední hořkostí, lehce plným tělem a vyváženou chutí. Mírně podprůměrné hodnocení na Untappd."
+    },
     "uzamastilu::Kynšperk::Ležák": {
       "untappd_url": "https://untappd.com/b/kynspersky-pivovar-kynspersky-zajic-12-deg-svetly-lezak/850661",
       "untappd_name": "Kynšperský Zajíc 12° světlý ležák",
