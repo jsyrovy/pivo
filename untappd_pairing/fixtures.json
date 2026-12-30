@@ -24194,6 +24194,43 @@
         "score": 1.0
       }
     },
+    "toulavapipa::Mazák::Vánoční ležák": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Mazák",
+        "name": "Vánoční ležák",
+        "style": "Sv. lezak",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-30T01:52:47Z",
+      "candidates": [
+        {
+          "name": "Vánoční Ležák Světlý",
+          "brewery": "Pivovar Mazák",
+          "url": "/b/pivovar-mazak-vanocni-svetly-lezak/5146882",
+          "rating": 3.55
+        },
+        {
+          "name": "Vánoční Ležák Polotmavý",
+          "brewery": "Pivovar Mazák",
+          "url": "/b/pivovar-mazak-vanocni-polotmavy-lezak/904824",
+          "rating": 3.53
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Vánoční ležák Mazák",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/pivovar-mazak-vanocni-svetly-lezak/5146882",
+        "source": "llm"
+      }
+    },
     "toulavapipa::Mazák::ZERO HERO": {
       "beer": {
         "source": "toulavapipa",
@@ -26777,6 +26814,64 @@
       ],
       "outcome": {
         "matched": "/b/pivovar-zichovec-jezisek-20/2438968",
+        "score": 1.0
+      }
+    },
+    "toulavapipa::Zichovec::Mosaic": {
+      "beer": {
+        "source": "toulavapipa",
+        "brewery": "Zichovec",
+        "name": "Mosaic",
+        "style": "APA",
+        "degree_plato": null
+      },
+      "captured_at": "2026-12-30T01:53:08Z",
+      "candidates": [
+        {
+          "name": "Mosaic Ale 12",
+          "brewery": "Pivovar ZICHOVEC",
+          "url": "/b/pivovar-zichovec-mosaic-ale-12/1737004",
+          "rating": 3.65
+        },
+        {
+          "name": "Fresh Mosaic 15",
+          "brewery": "Pivovar ZICHOVEC",
+          "url": "/b/pivovar-zichovec-fresh-mosaic-15/4638396",
+          "rating": 3.91
+        },
+        {
+          "name": "NEIPA 17 Mosaic + Amarillo",
+          "brewery": "Pivovar ZICHOVEC",
+          "url": "/b/pivovar-zichovec-neipa-17-mosaic-amarillo/3617327",
+          "rating": 4.15
+        },
+        {
+          "name": "Dip Me Into Mosaic 20",
+          "brewery": "Rodinný pivovar Zichovec",
+          "url": "/b/rodinny-pivovar-zichovec-dip-me-into-mosaic-20/3058890",
+          "rating": 4.04
+        },
+        {
+          "name": "NEIPA 17 Mosaic",
+          "brewery": "Rodinný pivovar Zichovec",
+          "url": "/b/rodinny-pivovar-zichovec-neipa-17-mosaic/3169483",
+          "rating": 4.02
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Mosaic Zichovec",
+          "hits": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/rodinny-pivovar-zichovec-neipa-17-mosaic/3169483",
         "score": 1.0
       }
     },

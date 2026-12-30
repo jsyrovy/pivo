@@ -5798,6 +5798,16 @@
       "query_used": "Vánoční IPA Mazák",
       "description": "IPA s vánočním názvem, kde z něj nevyplývá žádná konkrétní surovina ani postup. Typický IPA profil s chmelovou hořkostí, citrusovým nebo pryskyřičným aroma a středně plným tělem."
     },
+    "toulavapipa::Mazák::Vánoční ležák": {
+      "untappd_url": "https://untappd.com/b/pivovar-mazak-vanocni-svetly-lezak/5146882",
+      "untappd_name": "Vánoční Ležák Světlý",
+      "untappd_brewery": "Pivovar Mazák",
+      "rating": 3.55,
+      "match_score": 1.0,
+      "matched_at": "2026-12-30T01:52:47Z",
+      "query_used": "<llm>",
+      "description": "Klasický světlý ležák: sladový základ, jemná chmelová hořkost a lehčí tělo, spodně kvašený a čistý v chuti."
+    },
     "toulavapipa::Mazák::ZERO HERO": {
       "untappd_url": "https://untappd.com/b/pivovar-mazak-zero-hero/6249467",
       "untappd_name": "Zero Hero",
@@ -6407,6 +6417,16 @@
       "matched_at": "2026-12-03T15:53:58Z",
       "query_used": "JEŽÍŠEK Zichovec",
       "description": "Silně chmelené a silnější Double IPA s výraznou hořkostí, intenzivním citrusovým, tropským a pryskyřičným aroma a plným, sladově podloženým tělem; nadprůměrně hodnocené."
+    },
+    "toulavapipa::Zichovec::Mosaic": {
+      "untappd_url": "https://untappd.com/b/rodinny-pivovar-zichovec-neipa-17-mosaic/3169483",
+      "untappd_name": "NEIPA 17 Mosaic",
+      "untappd_brewery": "Rodinný pivovar Zichovec",
+      "rating": 4.02,
+      "match_score": 1.0,
+      "matched_at": "2026-12-30T01:53:08Z",
+      "query_used": "Mosaic Zichovec",
+      "description": "Výrazně chmelená APA s intenzivním tropickým a citrusovým aroma po mangu, ananásu a grapefruitu. Plná, šťavnatá chuť s nízkou, ovocnou hořkostí a hladkým závěrem. Pivo je nadprůměrně hodnocené."
     },
     "toulavapipa::Zichovec::Mosaic Ale": {
       "untappd_url": "https://untappd.com/b/pivovar-zichovec-mosaic-ale-12/1737004",
