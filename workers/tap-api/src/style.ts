@@ -240,18 +240,18 @@ export function formatStyle(raw: string): string {
     .join("");
 }
 
+// Pubs drop diacritics at will ("Sv. lezak"), so category matching ignores them on both sides.
+function foldWord(word: string): string {
+  return word.toLocaleLowerCase("cs-CZ").normalize("NFD").replace(/\p{M}/gu, "");
+}
+
 // The style field is free text typed by the pub, so the only reliable signal is which style words it
 // contains -- a typo in the qualifier ("Ležák světiý", "Sessiin NEIPA") leaves the core word intact.
 export function categorizeStyle(style: string): StyleCategory {
-  const tokens = new Set(
-    style
-      .split(NON_ALPHANUMERIC)
-      .map((word) => word.toLocaleLowerCase("cs-CZ"))
-      .filter(Boolean),
-  );
+  const tokens = new Set(style.split(NON_ALPHANUMERIC).map(foldWord).filter(Boolean));
 
   return (
-    STYLE_CATEGORY_RULES.find((rule) => rule.keywords.some((keyword) => tokens.has(keyword)))?.key ??
+    STYLE_CATEGORY_RULES.find((rule) => rule.keywords.some((keyword) => tokens.has(foldWord(keyword))))?.key ??
     "other"
   );
 }

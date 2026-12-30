@@ -151,6 +151,14 @@ describe("categorizeStyle", () => {
     expect(categorizeStyle("Singl hop ale")).toBe("ale");
   });
 
+  it("ignores missing diacritics", () => {
+    expect(categorizeStyle("Sv. lezak")).toBe("lezak");
+    expect(categorizeStyle("Svetle vycepni")).toBe("lezak");
+    expect(categorizeStyle("Polotmavy lezak")).toBe("dark");
+    expect(categorizeStyle("Psenicne svetle")).toBe("other");
+    expect(categorizeStyle("Nealkoholicke")).toBe("nealko");
+  });
+
   it("splits on punctuation, not just spaces", () => {
     expect(categorizeStyle("Ipa/dipa")).toBe("ale");
     expect(categorizeStyle("Gose sour - ibišek+koriandr+limeta+yuzu")).toBe("sour");
