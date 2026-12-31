@@ -7567,6 +7567,16 @@
       "query_used": "Dobrušská Nefiltr",
       "description": "Klasický český nefiltrovaný ležák: plnější sladové tělo s jemnou chmelovou hořkostí, zakalený vzhled a bohatší pivní charakter díky přítomnosti kvasnic. Spodně kvašený, svěží a vyvážený s mírně nasládlým dozvukem."
     },
+    "uzamastilu::Rampušák::Prostě": {
+      "untappd_url": "https://untappd.com/b/rodinny-pivovar-rampusak-proste-ipa-14-magnum-citra-mosaic/7640968",
+      "untappd_name": "Prostě IPA 14 (Magnum, Citra, Mosaic)",
+      "untappd_brewery": "Rodinný pivovar Rampušák",
+      "rating": 3.55,
+      "match_score": 1.0,
+      "matched_at": "2026-12-31T20:32:40Z",
+      "query_used": "Prostě 14° Rampušák",
+      "description": "Svrchně kvašené pivo s výraznou chmelovou hořkostí, citrusovým a ovocným aroma a středně plným tělem. Chmel Magnum přidává čistou hořkost, Citra a Mosaic ovocné a citrusové tóny."
+    },
     "uzamastilu::Raven::Autumn 2026": {
       "untappd_url": "https://untappd.com/b/pivovar-raven-autumn-pale-ale-2026/6905514",
       "untappd_name": "Autumn Pale Ale 2026",

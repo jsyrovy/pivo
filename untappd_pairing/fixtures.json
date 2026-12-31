@@ -32722,6 +32722,43 @@
         "score": 1.0
       }
     },
+    "uzamastilu::Rampušák::Prostě": {
+      "beer": {
+        "source": "uzamastilu",
+        "brewery": "Rampušák",
+        "name": "Prostě",
+        "style": "IPA",
+        "degree_plato": 14.0
+      },
+      "captured_at": "2026-12-31T20:32:40Z",
+      "candidates": [
+        {
+          "name": "Prostě IPA 14 (Magnum, Citra, Mosaic)",
+          "brewery": "Rodinný pivovar Rampušák",
+          "url": "/b/rodinny-pivovar-rampusak-proste-ipa-14-magnum-citra-mosaic/7640968",
+          "rating": 3.55
+        },
+        {
+          "name": "Prostě IPA 14 (El Dorado a Galaxy)",
+          "brewery": "Rodinný pivovar Rampušák",
+          "url": "/b/rodinny-pivovar-rampusak-proste-ipa-14-el-dorado-a-galaxy/6198521",
+          "rating": 3.79
+        }
+      ],
+      "attempts": [
+        {
+          "query": "Prostě 14° Rampušák",
+          "hits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "outcome": {
+        "matched": "/b/rodinny-pivovar-rampusak-proste-ipa-14-magnum-citra-mosaic/7640968",
+        "score": 1.0
+      }
+    },
     "uzamastilu::Raven::Aurora Northern": {
       "beer": {
         "source": "uzamastilu",
