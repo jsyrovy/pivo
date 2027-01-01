@@ -2139,6 +2139,7 @@ INSERT INTO "archive" VALUES(1623610486,'2026-12-23 17:08:25.000000','sejrik','S
 INSERT INTO "archive" VALUES(1624623339,'2026-12-26 17:08:31.000000','sejrik','11 Farm APA','Zlatá kráva','Untappd at Home');
 INSERT INTO "archive" VALUES(1624651046,'2026-12-26 18:04:59.000000','sejrik','Solar Pulse','Mléčná Dráha','Untappd at Home');
 INSERT INTO "archive" VALUES(1625464476,'2026-12-29 17:33:22.000000','sejrik','Poutník Světlý Ležák 11°','Pivovar Pelhřimov','Untappd at Home');
+INSERT INTO "archive" VALUES(1626297247,'2026-12-31 23:38:28.000000','sejrik','X','Rohozec','Untappd at Home');
 CREATE TABLE [pivni_valka] (
 	[id] integer PRIMARY KEY,
 	[date] text,
